@@ -1,0 +1,28 @@
+# Secrets & Local Env
+.env
+.env.*
+!.env.example
+
+# Python Virtual Environments & Caches
+.venv/
+backend/.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Local Binary (103MB Windows Stockfish — installed via apt on GitHub Actions)
+backend/bin/
+
+# Temporary Render Artifacts
+*.render.html
+
+# Node / Dashboard Build Artifacts
+dashboard/node_modules/
+dashboard/dist/
+dashboard/public/generated/
+dashboard/public/data/
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
