@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <link rel="stylesheet" href="{{ fonts_css_uri }}" />
+  <link rel="stylesheet" href="{{ base_css_uri }}" />
+  <style>
+    .t08-stage {
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 16px;
+      flex: 1;
+    }
+    .opening-top {
+      display: flex;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 18px;
+    }
+    .opening-title {
+      margin-top: 8px;
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-weight: 800;
+      font-size: 56px;
+      line-height: 1.08;
+      color: #1A365D;
+      letter-spacing: -0.025em;
+    }
+    .moves-pill {
+      flex-shrink: 0;
+      background: #1A365D;
+      color: #FFE58A;
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-weight: 800;
+      font-size: 20px;
+      padding: 12px 20px;
+      border-radius: 16px;
+      white-space: nowrap;
+    }
+    .opening-mid {
+      display: grid;
+      grid-template-columns: 495px 1fr;
+      gap: 22px;
+      align-items: center;
+      flex: 1;
+      min-height: 0;
+    }
+    .opening-board-box {
+      background: #F6F8FA;
+      border: 2.5px solid #E2E8F0;
+      border-radius: 24px;
+      padding: 14px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+    }
+    .opening-notes {
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 14px;
+    }
+    .note-box {
+      background: #FFFFFF;
+      border: 2.5px solid #1A365D;
+      border-radius: 22px;
+      padding: 20px 22px;
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+    }
+    .note-box.accent {
+      background: #F1F5F9;
+      border-color: #CBD5E1;
+      border-left: 6px solid #F5A623;
+    }
+    .note-head {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-weight: 800;
+      font-size: 22px;
+      color: #1A365D;
+      margin-bottom: 6px;
+    }
+    .note-text {
+      font-size: 21px;
+      line-height: 1.4;
+      color: #1C2434;
+    }
+    .principles-row {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 14px;
+    }
+    .prin-card {
+      background: #1A365D;
+      color: #FFFFFF;
+      border-radius: 18px;
+      padding: 16px 18px;
+    }
+    .prin-label {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-weight: 800;
+      font-size: 16px;
+      color: #F5A623;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+    }
+    .prin-desc {
+      margin-top: 4px;
+      font-size: 18px;
+      font-weight: 600;
+      line-height: 1.32;
+    }
+  </style>
+</head>
+<body>
+  <div class="canvas">
+    <div class="bg-soft-glow"></div>
+    <div class="bg-gold-tint-right"></div>
+
+    <svg class="corner-wave-bottom" viewBox="0 0 210 130" fill="none">
+      <path d="M210 130H18C68 96 138 62 210 18V130Z" fill="#F5A623"/>
+      <path d="M210 130H54C108 100 162 74 210 38V130Z" fill="#1A365D"/>
+    </svg>
+
+    <header class="poster-header">
+      <div class="brand-logo-wrap">
+        <img src="{{ logo_uri }}" alt="Morphy Chess Academy" class="brand-logo-img" />
+      </div>
+      <div class="tagline-top">
+        <span>Think</span><span class="dot">•</span><span>Plan</span><span class="dot">•</span><span>Move</span>
+      </div>
+    </header>
+
+    <main class="main-stage t08-stage">
+      <section class="opening-top">
+        <div>
+          <span class="gold-badge-pill">Opening Strategy</span>
+          <h1 class="opening-title">
+            {{ title_prefix }} <span class="gold-word-pill">{{ title_highlight }}</span>
+          </h1>
+        </div>
+        <div class="moves-pill">{{ opening_moves }}</div>
+      </section>
+
+      <section class="opening-mid">
+        <div class="opening-board-box">
+          {{ board_svg | safe }}
+        </div>
+        <div class="opening-notes">
+          <div class="note-box">
+            <div class="note-head">Main Strategic Goal</div>
+            <p class="note-text">{{ main_goal }}</p>
+          </div>
+          <div class="note-box accent">
+            <div class="note-head">Coach Watch-Out</div>
+            <p class="note-text">{{ watch_out }}</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="principles-row">
+        {% for pr in principles %}
+        <div class="prin-card">
+          <div class="prin-label">{{ pr.label }}</div>
+          <div class="prin-desc">{{ pr.desc }}</div>
+        </div>
+        {% endfor %}
+      </section>
+    </main>
+
+    <footer class="poster-footer">
+      <div class="footer-line"></div>
+      <div class="footer-text"><span>{{ footer_text }}</span></div>
+      <div class="footer-line"></div>
+    </footer>
+  </div>
+</body>
+</html>

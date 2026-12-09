@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <link rel="stylesheet" href="{{ fonts_css_uri }}" />
+  <link rel="stylesheet" href="{{ base_css_uri }}" />
+  <style>
+    .t04-stage {
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 18px;
+      flex: 1;
+    }
+    .fact-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 18px;
+    }
+    .fact-title {
+      margin-top: 8px;
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-weight: 800;
+      font-size: 62px;
+      line-height: 1.08;
+      color: #1A365D;
+      letter-spacing: -0.025em;
+    }
+    .hero-fact-banner {
+      background: #1A365D;
+      color: #FFFFFF;
+      border-radius: 26px;
+      padding: 26px 32px;
+      display: grid;
+      grid-template-columns: 76px 1fr;
+      align-items: center;
+      gap: 22px;
+      box-shadow: 0 14px 30px rgba(26, 54, 93, 0.16);
+    }
+    .fact-icon-box {
+      width: 76px;
+      height: 76px;
+      border-radius: 20px;
+      background: #F5A623;
+      color: #112A4A;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-weight: 800;
+      font-size: 38px;
+    }
+    .fact-lead {
+      font-family: 'Inter', sans-serif;
+      font-weight: 500;
+      font-size: 27px;
+      line-height: 1.4;
+      color: #FFFFFF;
+    }
+    .fact-split {
+      display: grid;
+      grid-template-columns: 0.96fr 1.04fr;
+      gap: 22px;
+      flex: 1;
+      min-height: 0;
+    }
+    .fact-visual-card {
+      border-radius: 26px;
+      overflow: hidden;
+      border: 3px solid #E2E8F0;
+      background: #F6F8FA;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 14px 28px rgba(26, 54, 93, 0.1);
+    }
+    .fact-visual-card img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+    .points-panel {
+      background: #FFFFFF;
+      border: 3px solid #1A365D;
+      border-radius: 26px;
+      padding: 24px 26px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 14px;
+    }
+    .points-head {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-weight: 800;
+      font-size: 26px;
+      color: #1A365D;
+      border-bottom: 2px solid #F1F5F9;
+      padding-bottom: 10px;
+    }
+    .point-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 14px;
+      background: #F6F8FA;
+      border-radius: 16px;
+      padding: 14px 16px;
+    }
+    .point-num {
+      flex-shrink: 0;
+      width: 34px;
+      height: 34px;
+      border-radius: 10px;
+      background: #1A365D;
+      color: #FFE58A;
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-weight: 800;
+      font-size: 18px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .point-text {
+      font-size: 21px;
+      font-weight: 600;
+      line-height: 1.35;
+      color: #1C2434;
+    }
+    .cta-row {
+      display: flex;
+      justify-content: center;
+    }
+  </style>
+</head>
+<body>
+  <div class="canvas">
+    <div class="bg-soft-glow"></div>
+    <div class="bg-gold-tint-right"></div>
+
+    <svg class="corner-wave-bottom" viewBox="0 0 210 130" fill="none">
+      <path d="M210 130H18C68 96 138 62 210 18V130Z" fill="#F5A623"/>
+      <path d="M210 130H54C108 100 162 74 210 38V130Z" fill="#1A365D"/>
+    </svg>
+
+    <header class="poster-header">
+      <div class="brand-logo-wrap">
+        <img src="{{ logo_uri }}" alt="Morphy Chess Academy" class="brand-logo-img" />
+      </div>
+      <div class="tagline-top">
+        <span>Think</span><span class="dot">•</span><span>Plan</span><span class="dot">•</span><span>Move</span>
+      </div>
+    </header>
+
+    <main class="main-stage t04-stage">
+      <div>
+        <div class="fact-header">
+          <span class="gold-badge-pill">Chess Fact • {{ fact_topic }}</span>
+        </div>
+        <h1 class="fact-title">
+          {{ title_prefix }} <span class="gold-word-pill">{{ title_highlight }}</span>
+        </h1>
+      </div>
+
+      <section class="hero-fact-banner">
+        <div class="fact-icon-box">?</div>
+        <p class="fact-lead">{{ fact_body }}</p>
+      </section>
+
+      <section class="fact-split">
+        <div class="fact-visual-card">
+          {% if board_svg %}
+            <div style="padding: 14px;">{{ board_svg | safe }}</div>
+          {% else %}
+            <img src="{{ visual_uri }}" alt="Chess Fact Visual" />
+          {% endif %}
+        </div>
+
+        <div class="points-panel">
+          <div class="points-head">3 Fascinating Takeaways</div>
+          {% for pt in key_points %}
+          <div class="point-item">
+            <div class="point-num">{{ loop.index }}</div>
+            <div class="point-text">{{ pt }}</div>
+          </div>
+          {% endfor %}
+        </div>
+      </section>
+
+      <div class="cta-row">
+        <div class="navy-capsule">
+          <svg width="34" height="34" viewBox="0 0 38 38" fill="none">
+            <path d="M19 6C12.92 6 8 10.92 8 17C8 20.88 10.02 24.3 13.06 26.24C13.7 26.64 14.12 27.32 14.2 28.08L14.34 29.5H23.66L23.8 28.08C23.88 27.32 24.3 26.64 24.94 26.24C27.98 24.3 30 20.88 30 17C30 10.92 25.08 6 19 6Z" stroke="#FFE58A" stroke-width="2.5" stroke-linejoin="round"/>
+            <path d="M15 33.5H23" stroke="#FFE58A" stroke-width="2.5" stroke-linecap="round"/>
+          </svg>
+          <div class="divider"></div>
+          <span>{{ takeaway_prefix }} <span class="text-gold">{{ takeaway_highlight }}</span></span>
+        </div>
+      </div>
+    </main>
+
+    <footer class="poster-footer">
+      <div class="footer-line"></div>
+      <div class="footer-text"><span>{{ footer_text }}</span></div>
+      <div class="footer-line"></div>
+    </footer>
+  </div>
+</body>
+</html>

@@ -1,0 +1,332 @@
+{
+  "entries": [
+    {
+      "timestamp_utc": "2026-12-06T17:02:16.074384+00:00",
+      "level": "INFO",
+      "stage": "content_generation",
+      "post_uid": "5b86e26db6b9",
+      "message": "Generated T10 post 'Myth vs Fact: Chess is a learnable skill anyone aged 5+ can enjoy.' (5b86e26db6b9) — QA 100/100",
+      "details": {
+        "category": "myth_vs_fact",
+        "source": "verified_curriculum",
+        "failures": []
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-06T17:00:54.788621+00:00",
+      "level": "INFO",
+      "stage": "content_generation",
+      "post_uid": "cfbb4b9c046f",
+      "message": "Generated T10 post 'Myth vs Fact: Chess is a learnable skill anyone aged 5+ can enjoy.' (cfbb4b9c046f) — QA 100/100",
+      "details": {
+        "category": "myth_vs_fact",
+        "source": "verified_curriculum",
+        "failures": []
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-06T16:59:41.744229+00:00",
+      "level": "INFO",
+      "stage": "content_generation",
+      "post_uid": "ad41602e6a38",
+      "message": "Generated T10 post 'Myth vs Fact: Chess is a learnable skill anyone aged 5+ can enjoy.' (ad41602e6a38) — QA 100/100",
+      "details": {
+        "category": "myth_vs_fact",
+        "source": "verified_curriculum",
+        "failures": []
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-06T16:53:43.336648+00:00",
+      "level": "INFO",
+      "stage": "content_generation",
+      "post_uid": "b3a8ed0d1361",
+      "message": "Generated T03 post 'Control the Centre!' (b3a8ed0d1361) — QA 100/100",
+      "details": {
+        "category": "chess_tips",
+        "source": "verified_curriculum",
+        "failures": []
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-06T16:52:16.348246+00:00",
+      "level": "INFO",
+      "stage": "content_generation",
+      "post_uid": "b9fa13d78fea",
+      "message": "Generated T03 post 'Control the Centre!' (b9fa13d78fea) — QA 100/100",
+      "details": {
+        "category": "chess_tips",
+        "source": "verified_curriculum",
+        "failures": []
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-06T16:50:59.622125+00:00",
+      "level": "INFO",
+      "stage": "content_generation",
+      "post_uid": "fd9f74043661",
+      "message": "Generated T03 post 'Control the Centre!' (fd9f74043661) — QA 100/100",
+      "details": {
+        "category": "chess_tips",
+        "source": "verified_curriculum",
+        "failures": []
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-06T16:48:21.230051+00:00",
+      "level": "INFO",
+      "stage": "content_generation",
+      "post_uid": "87937c445c19",
+      "message": "Generated T03 post 'Control the Centre!' (87937c445c19) — QA 100/100",
+      "details": {
+        "category": "chess_tips",
+        "source": "verified_curriculum",
+        "failures": []
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-06T16:47:44.541667+00:00",
+      "level": "INFO",
+      "stage": "content_generation",
+      "post_uid": "5a3a6e09626a",
+      "message": "Generated T03 post 'Control the Centre!' (5a3a6e09626a) — QA 100/100",
+      "details": {
+        "category": "chess_tips",
+        "source": "verified_curriculum",
+        "failures": []
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-06T16:42:02.191846+00:00",
+      "level": "INFO",
+      "stage": "content_generation",
+      "post_uid": "2f4371602d4a",
+      "message": "Generated T03 post 'Control the Centre!' (2f4371602d4a) — QA 100/100",
+      "details": {
+        "category": "chess_tips",
+        "source": "verified_curriculum",
+        "failures": []
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-06T16:38:54.083334+00:00",
+      "level": "INFO",
+      "stage": "content_generation",
+      "post_uid": "bb03d1e7b617",
+      "message": "Generated T03 post 'Develop Your Pieces!' (bb03d1e7b617) — QA 100/100",
+      "details": {
+        "category": "chess_tips",
+        "source": "verified_curriculum",
+        "failures": []
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-06T16:38:51.952906+00:00",
+      "level": "WARNING",
+      "stage": "gemini_api",
+      "post_uid": null,
+      "message": "Gemini free-tier polish skipped (fallback to verified curriculum): 404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-started).', 'status': 'NOT_FOUND'}}",
+      "details": {}
+    },
+    {
+      "timestamp_utc": "2026-12-06T16:36:02.093851+00:00",
+      "level": "INFO",
+      "stage": "content_generation",
+      "post_uid": "cb36e6b7971d",
+      "message": "Generated T03 post 'Control the Centre!' (cb36e6b7971d) — QA 100/100",
+      "details": {
+        "category": "chess_tips",
+        "source": "verified_curriculum",
+        "failures": []
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-06T16:36:00.059878+00:00",
+      "level": "WARNING",
+      "stage": "gemini_api",
+      "post_uid": null,
+      "message": "Gemini free-tier polish skipped (fallback to verified curriculum): 404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-started).', 'status': 'NOT_FOUND'}}",
+      "details": {}
+    },
+    {
+      "timestamp_utc": "2026-12-06T16:21:53.157954+00:00",
+      "level": "INFO",
+      "stage": "content_generation",
+      "post_uid": "43f64855870e",
+      "message": "Generated T14 post 'Can You Spot the Winning Move?' (43f64855870e) — QA 100/100",
+      "details": {
+        "category": "chess_challenge",
+        "source": "verified_curriculum",
+        "failures": []
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-06T16:20:23.417041+00:00",
+      "level": "INFO",
+      "stage": "content_generation",
+      "post_uid": "75d49eb207ec",
+      "message": "Generated T15 post 'Your Child's Chess Journey!' (75d49eb207ec) — QA 100/100",
+      "details": {
+        "category": "learning_journey",
+        "source": "verified_curriculum",
+        "failures": []
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-06T16:20:20.866127+00:00",
+      "level": "INFO",
+      "stage": "content_generation",
+      "post_uid": "8998bea04a89",
+      "message": "Generated T14 post 'Can You Spot the Winning Move?' (8998bea04a89) — QA 100/100",
+      "details": {
+        "category": "chess_challenge",
+        "source": "verified_curriculum",
+        "failures": []
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-06T16:20:17.854853+00:00",
+      "level": "INFO",
+      "stage": "content_generation",
+      "post_uid": "80cc1b5f3ccc",
+      "message": "Generated T13 post 'Why Chess Helps Kids Thrive!' (80cc1b5f3ccc) — QA 100/100",
+      "details": {
+        "category": "parent_education",
+        "source": "verified_curriculum",
+        "failures": []
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-06T16:20:14.681623+00:00",
+      "level": "INFO",
+      "stage": "content_generation",
+      "post_uid": "69bf37dd51a3",
+      "message": "Generated T12 post 'Promote Your Passed Pawn!' (69bf37dd51a3) — QA 100/100",
+      "details": {
+        "category": "endgame_masterclass",
+        "source": "verified_curriculum",
+        "failures": []
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-06T16:20:11.278785+00:00",
+      "level": "INFO",
+      "stage": "content_generation",
+      "post_uid": "924a22803b33",
+      "message": "Generated T11 post 'Chess Vocabulary: Fork' (924a22803b33) — QA 100/100",
+      "details": {
+        "category": "chess_vocabulary",
+        "source": "verified_curriculum",
+        "failures": []
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-06T16:20:08.206304+00:00",
+      "level": "INFO",
+      "stage": "content_generation",
+      "post_uid": "039be0f4ec65",
+      "message": "Generated T10 post 'Myth vs Fact: Chess is a learnable skill anyone aged 5+ can enjoy.' (039be0f4ec65) — QA 100/100",
+      "details": {
+        "category": "myth_vs_fact",
+        "source": "verified_curriculum",
+        "failures": []
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-06T16:20:05.613988+00:00",
+      "level": "INFO",
+      "stage": "content_generation",
+      "post_uid": "281adffca573",
+      "message": "Generated T09 post 'Win Material Using a Pin!' (281adffca573) — QA 100/100",
+      "details": {
+        "category": "tactical_puzzle",
+        "source": "verified_curriculum",
+        "failures": []
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-06T16:20:02.289465+00:00",
+      "level": "INFO",
+      "stage": "content_generation",
+      "post_uid": "9957699cb382",
+      "message": "Generated T08 post 'Master the Italian Game!' (9957699cb382) — QA 100/100",
+      "details": {
+        "category": "opening_strategy",
+        "source": "verified_curriculum",
+        "failures": []
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-06T16:19:59.204502+00:00",
+      "level": "INFO",
+      "stage": "content_generation",
+      "post_uid": "4bbfb058ddca",
+      "message": "Generated T06 post 'Don't Make This Mistake!' (4bbfb058ddca) — QA 100/100",
+      "details": {
+        "category": "chess_mistakes",
+        "source": "verified_curriculum",
+        "failures": []
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-06T16:19:55.838859+00:00",
+      "level": "INFO",
+      "stage": "content_generation",
+      "post_uid": "fed278a5ab49",
+      "message": "Generated T05 post 'The 3-Step Thinking Check!' (fed278a5ab49) — QA 100/100",
+      "details": {
+        "category": "chess_learning",
+        "source": "verified_curriculum",
+        "failures": []
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-06T16:19:52.719081+00:00",
+      "level": "INFO",
+      "stage": "content_generation",
+      "post_uid": "03b1f2a939e1",
+      "message": "Generated T04 post 'Chess Began in Ancient India!' (03b1f2a939e1) — QA 100/100",
+      "details": {
+        "category": "chess_facts",
+        "source": "verified_curriculum",
+        "failures": []
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-06T16:19:50.007750+00:00",
+      "level": "INFO",
+      "stage": "content_generation",
+      "post_uid": "6abf5ff22204",
+      "message": "Generated T03 post 'Control the Centre!' (6abf5ff22204) — QA 100/100",
+      "details": {
+        "category": "chess_tips",
+        "source": "verified_curriculum",
+        "failures": []
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-06T16:19:46.652904+00:00",
+      "level": "INFO",
+      "stage": "content_generation",
+      "post_uid": "be6d6fd81f82",
+      "message": "Generated T02 post 'You may learn much more from a game you lose than from a game you win.' (be6d6fd81f82) — QA 100/100",
+      "details": {
+        "category": "chess_quotes",
+        "source": "verified_curriculum",
+        "failures": []
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-06T16:19:43.993580+00:00",
+      "level": "INFO",
+      "stage": "content_generation",
+      "post_uid": "30a81d782b9e",
+      "message": "Generated T01 post 'What's Your Move?' (30a81d782b9e) — QA 100/100",
+      "details": {
+        "category": "whats_your_move",
+        "source": "verified_curriculum",
+        "failures": []
+      }
+    }
+  ]
+}

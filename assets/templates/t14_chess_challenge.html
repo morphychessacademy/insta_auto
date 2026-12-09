@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <link rel="stylesheet" href="{{ fonts_css_uri }}" />
+  <link rel="stylesheet" href="{{ base_css_uri }}" />
+  <style>
+    .t14-stage {
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 14px;
+      flex: 1;
+    }
+    .ch-hero {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+    .ch-title {
+      margin-top: 8px;
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-weight: 800;
+      font-size: 58px;
+      line-height: 1.06;
+      color: #1A365D;
+      letter-spacing: -0.025em;
+    }
+    .ch-turn-badge {
+      background: #1A365D;
+      color: #FFE58A;
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-weight: 800;
+      font-size: 22px;
+      padding: 14px 24px;
+      border-radius: 18px;
+      text-align: center;
+      flex-shrink: 0;
+    }
+    .ch-board-wrap {
+      display: flex;
+      justify-content: center;
+      filter: drop-shadow(0 16px 32px rgba(26, 54, 93, 0.16));
+    }
+    .options-row {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 16px;
+    }
+    .option-card {
+      background: #F6F8FA;
+      border: 2.5px solid #1A365D;
+      border-radius: 18px;
+      padding: 14px 18px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 12px;
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-weight: 800;
+      font-size: 28px;
+      color: #1A365D;
+    }
+    .option-letter {
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      background: #F5A623;
+      color: #112A4A;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 22px;
+    }
+    .cta-row {
+      display: flex;
+      justify-content: center;
+    }
+  </style>
+</head>
+<body>
+  <div class="canvas">
+    <div class="bg-soft-glow"></div>
+
+    <svg class="corner-wave-bottom" viewBox="0 0 210 130" fill="none">
+      <path d="M210 130H18C68 96 138 62 210 18V130Z" fill="#F5A623"/>
+      <path d="M210 130H54C108 100 162 74 210 38V130Z" fill="#1A365D"/>
+    </svg>
+
+    <header class="poster-header">
+      <div class="brand-logo-wrap">
+        <img src="{{ logo_uri }}" alt="Morphy Chess Academy" class="brand-logo-img" />
+      </div>
+      <div class="tagline-top">
+        <span>Think</span><span class="dot">•</span><span>Plan</span><span class="dot">•</span><span>Move</span>
+      </div>
+    </header>
+
+    <main class="main-stage t14-stage">
+      <section class="ch-hero">
+        <div>
+          <span class="gold-badge-pill">{{ challenge_type }}</span>
+          <h1 class="ch-title">
+            {{ title_prefix }} <span class="gold-word-pill">{{ title_highlight }}</span>
+          </h1>
+        </div>
+        <div class="ch-turn-badge">{{ side_to_move }} to Move</div>
+      </section>
+
+      <section class="ch-board-wrap">
+        {{ board_svg | safe }}
+      </section>
+
+      <section class="options-row">
+        {% for opt in options %}
+        <div class="option-card">
+          <span class="option-letter">{{ opt.label }}</span>
+          <span>{{ opt.move_san }}</span>
+        </div>
+        {% endfor %}
+      </section>
+
+      <div class="cta-row">
+        <div class="navy-capsule">
+          <span>Which move wins? <span class="text-gold">Comment A, B, or C!</span></span>
+        </div>
+      </div>
+    </main>
+
+    <footer class="poster-footer">
+      <div class="footer-line"></div>
+      <div class="footer-text"><span>{{ footer_text }}</span></div>
+      <div class="footer-line"></div>
+    </footer>
+  </div>
+</body>
+</html>

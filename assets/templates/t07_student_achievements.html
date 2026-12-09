@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <link rel="stylesheet" href="{{ fonts_css_uri }}" />
+  <link rel="stylesheet" href="{{ base_css_uri }}" />
+  <style>
+    .t07-stage {
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 18px;
+      flex: 1;
+    }
+    .ach-hero {
+      text-align: center;
+    }
+    .ach-title {
+      margin-top: 12px;
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-weight: 800;
+      font-size: 64px;
+      line-height: 1.08;
+      color: #1A365D;
+      letter-spacing: -0.025em;
+    }
+    .ach-stage {
+      display: grid;
+      grid-template-columns: 0.94fr 1.06fr;
+      gap: 24px;
+      align-items: stretch;
+      flex: 1;
+      min-height: 0;
+    }
+    .student-frame {
+      border-radius: 30px;
+      overflow: hidden;
+      border: 4px solid #1A365D;
+      box-shadow: 0 20px 44px rgba(26, 54, 93, 0.16);
+      position: relative;
+      background: #F6F8FA;
+    }
+    .student-frame img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center top;
+    }
+    .medal-seal {
+      position: absolute;
+      bottom: 18px;
+      right: 18px;
+      width: 72px;
+      height: 72px;
+      border-radius: 50%;
+      background: #F5A623;
+      border: 4px solid #FFFFFF;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 8px 18px rgba(17, 42, 74, 0.25);
+    }
+    .milestone-card {
+      background: #FFFFFF;
+      border: 3px solid #1A365D;
+      border-radius: 26px;
+      overflow: hidden;
+      box-shadow: 0 14px 30px rgba(26, 54, 93, 0.1);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+    .milestone-head {
+      background: #1A365D;
+      color: #FFFFFF;
+      padding: 20px 26px;
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-weight: 800;
+      font-size: 28px;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+    .milestone-body {
+      padding: 26px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 18px;
+      flex: 1;
+    }
+    .milestone-text {
+      font-family: 'Inter', sans-serif;
+      font-weight: 500;
+      font-size: 26px;
+      line-height: 1.44;
+      color: #1C2434;
+    }
+    .milestone-meta {
+      background: #F1F5F9;
+      border-left: 5px solid #F5A623;
+      border-radius: 14px;
+      padding: 18px 20px;
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-weight: 700;
+      font-size: 21px;
+      color: #1A365D;
+    }
+    .cta-row {
+      display: flex;
+      justify-content: center;
+    }
+  </style>
+</head>
+<body>
+  <div class="canvas">
+    <div class="bg-soft-glow"></div>
+    <div class="bg-gold-tint-right"></div>
+
+    <svg class="corner-wave-bottom" viewBox="0 0 210 130" fill="none">
+      <path d="M210 130H18C68 96 138 62 210 18V130Z" fill="#F5A623"/>
+      <path d="M210 130H54C108 100 162 74 210 38V130Z" fill="#1A365D"/>
+    </svg>
+
+    <header class="poster-header">
+      <div class="brand-logo-wrap">
+        <img src="{{ logo_uri }}" alt="Morphy Chess Academy" class="brand-logo-img" />
+      </div>
+      <div class="tagline-top">
+        <span>Think</span><span class="dot">•</span><span>Plan</span><span class="dot">•</span><span>Move</span>
+      </div>
+    </header>
+
+    <main class="main-stage t07-stage">
+      <section class="ach-hero">
+        <span class="gold-badge-pill">Authorized Student Spotlight</span>
+        <h1 class="ach-title">
+          {{ title_prefix }} <span class="gold-word-pill">{{ title_highlight }}</span>
+        </h1>
+      </section>
+
+      <section class="ach-stage">
+        <div class="student-frame">
+          <img src="{{ visual_uri }}" alt="Authorized Morphy Chess Academy Student" />
+          <div class="medal-seal">
+            <svg width="36" height="36" viewBox="0 0 36 36" fill="none">
+              <path d="M11 8H25V16C25 20.4 21.9 24 18 24C14.1 24 11 20.4 11 16V8ZM11 10H7C7 14 8.5 16.5 11 17M25 10H29C29 14 27.5 16.5 25 17M18 24V29M13 29H23" stroke="#112A4A" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </div>
+        </div>
+
+        <div class="milestone-card">
+          <div class="milestone-head">
+            <span style="color:#F5A623;">★</span>
+            <span>{{ milestone_badge }}</span>
+          </div>
+          <div class="milestone-body">
+            <p class="milestone-text">{{ description }}</p>
+            <div class="milestone-meta">{{ coach_note }}</div>
+          </div>
+        </div>
+      </section>
+
+      <div class="cta-row">
+        <div class="navy-capsule">
+          <span>{{ takeaway_prefix }} <span class="text-gold">{{ takeaway_highlight }}</span></span>
+        </div>
+      </div>
+    </main>
+
+    <footer class="poster-footer">
+      <div class="footer-line"></div>
+      <div class="footer-text"><span>{{ footer_text }}</span></div>
+      <div class="footer-line"></div>
+    </footer>
+  </div>
+</body>
+</html>

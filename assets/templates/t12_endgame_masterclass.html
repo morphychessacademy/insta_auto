@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <link rel="stylesheet" href="{{ fonts_css_uri }}" />
+  <link rel="stylesheet" href="{{ base_css_uri }}" />
+  <style>
+    .t12-stage {
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 16px;
+      flex: 1;
+    }
+    .end-head {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 8px;
+    }
+    .end-title {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-weight: 800;
+      font-size: 58px;
+      line-height: 1.06;
+      color: #1A365D;
+      letter-spacing: -0.025em;
+    }
+    .end-grid {
+      display: grid;
+      grid-template-columns: 550px 1fr;
+      gap: 22px;
+      align-items: center;
+      flex: 1;
+      min-height: 0;
+    }
+    .end-board-panel {
+      background: #F6F8FA;
+      border: 2.5px solid #E2E8F0;
+      border-radius: 26px;
+      padding: 16px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 14px;
+    }
+    .end-pos-note {
+      width: 100%;
+      background: #FFFFFF;
+      border: 2px solid #1A365D;
+      border-radius: 14px;
+      padding: 12px 16px;
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-weight: 700;
+      font-size: 20px;
+      color: #1A365D;
+      text-align: center;
+    }
+    .end-sidebar {
+      background: #1A365D;
+      color: #FFFFFF;
+      border-radius: 26px;
+      padding: 26px 24px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 14px;
+    }
+    .golden-rule-box {
+      background: #F5A623;
+      color: #112A4A;
+      border-radius: 18px;
+      padding: 16px 18px;
+    }
+    .golden-rule-label {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-weight: 800;
+      font-size: 15px;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+    }
+    .golden-rule-text {
+      margin-top: 4px;
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-weight: 800;
+      font-size: 22px;
+      line-height: 1.3;
+    }
+    .plan-list {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      flex: 1;
+      justify-content: space-evenly;
+    }
+    .plan-step {
+      background: rgba(255, 255, 255, 0.11);
+      border-radius: 14px;
+      padding: 14px 16px;
+      font-size: 20px;
+      line-height: 1.36;
+      color: #FFFFFF;
+    }
+    .cta-row {
+      display: flex;
+      justify-content: center;
+    }
+  </style>
+</head>
+<body>
+  <div class="canvas">
+    <div class="bg-soft-glow"></div>
+
+    <svg class="corner-wave-bottom" viewBox="0 0 210 130" fill="none">
+      <path d="M210 130H18C68 96 138 62 210 18V130Z" fill="#F5A623"/>
+      <path d="M210 130H54C108 100 162 74 210 38V130Z" fill="#1A365D"/>
+    </svg>
+
+    <header class="poster-header">
+      <div class="brand-logo-wrap">
+        <img src="{{ logo_uri }}" alt="Morphy Chess Academy" class="brand-logo-img" />
+      </div>
+      <div class="tagline-top">
+        <span>Think</span><span class="dot">•</span><span>Plan</span><span class="dot">•</span><span>Move</span>
+      </div>
+    </header>
+
+    <main class="main-stage t12-stage">
+      <section class="end-head">
+        <span class="gold-badge-pill">Endgame Masterclass • {{ concept_tag }}</span>
+        <h1 class="end-title">
+          {{ title_prefix }} <span class="gold-word-pill">{{ title_highlight }}</span>
+        </h1>
+      </section>
+
+      <section class="end-grid">
+        <div class="end-board-panel">
+          <div>{{ board_svg | safe }}</div>
+          <div class="end-pos-note">{{ position_caption }}</div>
+        </div>
+
+        <div class="end-sidebar">
+          <div class="golden-rule-box">
+            <div class="golden-rule-label">The Golden Rule</div>
+            <div class="golden-rule-text">{{ golden_rule }}</div>
+          </div>
+
+          <div class="plan-list">
+            {% for step in plan_steps %}
+            <div class="plan-step"><strong>{{ loop.index }}.</strong> {{ step }}</div>
+            {% endfor %}
+          </div>
+        </div>
+      </section>
+
+      <div class="cta-row">
+        <div class="navy-capsule">
+          <span>{{ takeaway_prefix }} <span class="text-gold">{{ takeaway_highlight }}</span></span>
+        </div>
+      </div>
+    </main>
+
+    <footer class="poster-footer">
+      <div class="footer-line"></div>
+      <div class="footer-text"><span>{{ footer_text }}</span></div>
+      <div class="footer-line"></div>
+    </footer>
+  </div>
+</body>
+</html>

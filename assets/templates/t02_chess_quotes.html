@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <link rel="stylesheet" href="{{ fonts_css_uri }}" />
+  <link rel="stylesheet" href="{{ base_css_uri }}" />
+  <style>
+    .t02-stage {
+      display: grid;
+      grid-template-columns: 1.18fr 0.82fr;
+      align-items: center;
+      gap: 18px;
+      flex: 1;
+      position: relative;
+    }
+    .quote-col {
+      position: relative;
+      z-index: 6;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      gap: 20px;
+    }
+    .quote-open-row {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      width: 100%;
+    }
+    .quote-rule {
+      flex: 1;
+      height: 2.5px;
+      background: #F5A623;
+      opacity: 0.8;
+    }
+    .quote-body {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-weight: 800;
+      font-size: {{ quote_font_size | default(58) }}px;
+      line-height: 1.2;
+      color: #1A365D;
+      letter-spacing: -0.025em;
+    }
+    .quote-body .thin {
+      font-weight: 500;
+    }
+    .quote-attr {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-style: italic;
+      font-weight: 700;
+      font-size: 31px;
+      color: #1C2434;
+    }
+    .attr-dash {
+      width: 72px;
+      height: 3px;
+      background: #F5A623;
+    }
+    .reflection-card {
+      background: #F6F8FA;
+      border-left: 5px solid #F5A623;
+      border-radius: 16px;
+      padding: 18px 22px;
+      font-family: 'Inter', sans-serif;
+      font-weight: 500;
+      font-size: 22px;
+      line-height: 1.42;
+      color: #2C5282;
+    }
+    .pillar-strip {
+      background: #F1F5F9;
+      border: 1.5px solid #E2E8F0;
+      border-radius: 20px;
+      padding: 18px 20px;
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 10px;
+      width: 100%;
+    }
+    .pillar-item {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      gap: 8px;
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-weight: 700;
+      font-size: 17px;
+      line-height: 1.2;
+      color: #1A365D;
+      border-right: 1.5px solid #CBD5E1;
+      padding: 0 6px;
+    }
+    .pillar-item:last-child {
+      border-right: none;
+    }
+    .join-cta {
+      display: inline-flex;
+      align-items: center;
+      align-self: flex-start;
+      gap: 16px;
+      background: #1A365D;
+      color: #FFFFFF;
+      padding: 16px 32px;
+      border-radius: 999px;
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-weight: 700;
+      font-size: 26px;
+      box-shadow: 0 12px 26px rgba(26, 54, 93, 0.18);
+    }
+    .cta-arrow {
+      width: 38px;
+      height: 38px;
+      border-radius: 50%;
+      background: #F5A623;
+      color: #112A4A;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 900;
+      font-size: 24px;
+    }
+    .visual-col {
+      position: relative;
+      height: 100%;
+      min-height: 980px;
+    }
+    .photo-stage {
+      position: absolute;
+      right: -50px;
+      top: 10px;
+      bottom: -10px;
+      width: 470px;
+      overflow: hidden;
+      border-radius: 28px 0 0 28px;
+      -webkit-mask-image: linear-gradient(to right, rgba(0,0,0,0) 0%, rgba(0,0,0,0.88) 26%, rgba(0,0,0,1) 58%),
+                          linear-gradient(to bottom, rgba(0,0,0,0) 0%, rgba(0,0,0,1) 8%, rgba(0,0,0,1) 92%, rgba(0,0,0,0) 100%);
+      -webkit-mask-composite: source-in;
+      mask-image: linear-gradient(to right, rgba(0,0,0,0) 0%, rgba(0,0,0,0.88) 26%, rgba(0,0,0,1) 58%);
+    }
+    .photo-stage img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: 74% center;
+    }
+    .king-rays {
+      position: absolute;
+      right: 12px;
+      top: 180px;
+      z-index: 8;
+    }
+  </style>
+</head>
+<body>
+  <div class="canvas">
+    <svg class="corner-accent-top" viewBox="0 0 120 84" fill="none">
+      <path d="M0 0H112C72 26 36 54 0 84V0Z" fill="#F5A623"/>
+      <path d="M0 0H86C54 22 26 44 0 68V0Z" fill="#1A365D"/>
+    </svg>
+
+    <svg class="corner-wave-bottom" viewBox="0 0 210 130" fill="none">
+      <path d="M210 130H18C68 96 138 62 210 18V130Z" fill="#F5A623"/>
+      <path d="M210 130H54C108 100 162 74 210 38V130Z" fill="#1A365D"/>
+    </svg>
+
+    <header class="poster-header" style="padding-left: 16px;">
+      <div class="brand-logo-wrap">
+        <img src="{{ logo_uri }}" alt="Morphy Chess Academy" class="brand-logo-img" />
+      </div>
+      <div class="tagline-top">
+        <span>Think</span><span class="dot">•</span><span>Plan</span><span class="dot">•</span><span>Move</span>
+      </div>
+    </header>
+
+    <main class="main-stage t02-stage">
+      <div class="quote-col">
+        <div class="quote-open-row">
+          <svg width="72" height="52" viewBox="0 0 74 54" fill="none">
+            <path d="M18 6C8 14 4 24 4 36C4 45 10 51 18 51C25 51 30 45 30 38C30 31 25 27 19 27C16 27 14 28 13 29C14 21 19 15 26 11L18 6ZM54 6C44 14 40 24 40 36C40 45 46 51 54 51C61 51 66 45 66 38C66 31 61 27 55 27C52 27 50 28 49 29C50 21 55 15 62 11L54 6Z" fill="#F5A623"/>
+          </svg>
+          <div class="quote-rule"></div>
+        </div>
+
+        <div class="quote-body">
+          {% if quote_before %}<span class="thin">{{ quote_before }} </span>{% endif %}
+          {% if quote_highlight %}<span class="gold-word-pill">{{ quote_highlight }}</span> {% endif %}
+          {% if quote_after %}<span>{{ quote_after }}</span>{% endif %}
+          <span style="color:#1A365D;">”</span>
+        </div>
+
+        <div class="quote-attr">
+          <span class="attr-dash"></span>
+          <span>{{ attribution }}</span>
+        </div>
+
+        {% if quote_reflection %}
+        <div class="reflection-card">{{ quote_reflection }}</div>
+        {% endif %}
+
+        <div class="pillar-strip">
+          <div class="pillar-item">
+            <svg width="34" height="34" viewBox="0 0 36 36" fill="none">
+              <path d="M18 7C14 7 11 10 11 14C9 14.5 7.5 16.5 7.5 19C7.5 21.5 9.2 23.5 11.5 24C12 27 14.5 29 18 29V7ZM18 7C22 7 25 10 25 14C27 14.5 28.5 16.5 28.5 19C28.5 21.5 26.8 23.5 24.5 24C24 27 21.5 29 18 29V7Z" stroke="#1A365D" stroke-width="2.1"/>
+            </svg>
+            <span>Sharpen<br/>Your Mind</span>
+          </div>
+          <div class="pillar-item">
+            <svg width="34" height="34" viewBox="0 0 36 36" fill="none">
+              <circle cx="17" cy="19" r="11" stroke="#1A365D" stroke-width="2.1"/>
+              <circle cx="17" cy="19" r="6" stroke="#1A365D" stroke-width="2.1"/>
+              <circle cx="17" cy="19" r="2" fill="#1A365D"/>
+              <path d="M17 19L29 7M29 7H23M29 7V13" stroke="#1A365D" stroke-width="2.1" stroke-linecap="round"/>
+            </svg>
+            <span>Think<br/>Ahead</span>
+          </div>
+          <div class="pillar-item">
+            <svg width="34" height="34" viewBox="0 0 36 36" fill="none">
+              <path d="M11 8H25V16C25 20.4 21.9 24 18 24C14.1 24 11 20.4 11 16V8ZM11 10H7C7 14 8.5 16.5 11 17M25 10H29C29 14 27.5 16.5 25 17M18 24V29M13 29H23" stroke="#1A365D" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+            <span>Grow<br/>With Chess</span>
+          </div>
+        </div>
+
+        <div class="join-cta">
+          <span class="cta-arrow">›</span>
+          <span>{{ cta_text }}</span>
+        </div>
+      </div>
+
+      <div class="visual-col">
+        <svg class="king-rays" width="60" height="60" viewBox="0 0 66 66" fill="none">
+          <path d="M14 28L10 6" stroke="#F5A623" stroke-width="6" stroke-linecap="round"/>
+          <path d="M30 34L48 14" stroke="#F5A623" stroke-width="6" stroke-linecap="round"/>
+          <path d="M36 48L60 44" stroke="#F5A623" stroke-width="6" stroke-linecap="round"/>
+        </svg>
+        <div class="photo-stage">
+          <img src="{{ visual_uri }}" alt="Chess Wisdom" />
+        </div>
+      </div>
+    </main>
+
+    <footer class="poster-footer">
+      <div class="footer-line"></div>
+      <div class="footer-text"><span>{{ footer_text }}</span></div>
+      <div class="footer-line"></div>
+    </footer>
+  </div>
+</body>
+</html>

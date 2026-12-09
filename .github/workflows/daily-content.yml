@@ -1,0 +1,154 @@
+name: Daily Morphy Chess Content & Publish
+
+on:
+  schedule:
+    # 12:30 UTC == 18:00 IST (6:00 PM Asia/Kolkata, no DST)
+    - cron: "30 12 * * *"
+  workflow_dispatch:
+    inputs:
+      category:
+        description: "Content category to generate"
+        required: true
+        default: "auto"
+        type: choice
+        options:
+          - auto
+          - whats_your_move
+          - chess_quotes
+          - chess_tips
+          - chess_facts
+          - chess_learning
+          - chess_mistakes
+          - opening_strategy
+          - tactical_puzzle
+          - myth_vs_fact
+          - chess_vocabulary
+          - endgame_masterclass
+          - parent_education
+          - chess_challenge
+          - learning_journey
+      publish_mode:
+        description: "Publish to Instagram after passing checks? (false = safe test-only)"
+        required: true
+        default: false
+        type: boolean
+      force_generate:
+        description: "Generate even if a post was already generated today (IST)"
+        required: true
+        default: false
+        type: boolean
+
+concurrency:
+  group: morphy-automation-state
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+jobs:
+  generate-and-publish:
+    runs-on: ubuntu-latest
+    outputs:
+      post_uid: ${{ steps.gen.outputs.post_uid }}
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: "pip"
+          cache-dependency-path: backend/requirements.txt
+
+      - name: Install Stockfish chess engine
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y stockfish
+
+      - name: Install Python dependencies & Playwright Chromium
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r backend/requirements.txt
+          playwright install chromium --with-deps
+
+      - name: Generate and render verified post
+        id: gen
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_TEXT_MODEL: ${{ vars.GEMINI_TEXT_MODEL || 'gemini-2.5-flash' }}
+        run: |
+          SKIP_FLAG=""
+          if [ "${{ inputs.force_generate }}" != "true" ] && [ "${{ github.event_name }}" = "schedule" ]; then
+            SKIP_FLAG="--skip-if-generated-today"
+          fi
+          python backend/scripts/generate_content.py --category "${{ inputs.category || 'auto' }}" $SKIP_FLAG
+
+      - name: Validate chess positions, image dimensions, and QA checks
+        run: |
+          python backend/scripts/validate_content.py --post-uid "${{ steps.gen.outputs.post_uid }}"
+
+      - name: Commit generated image & updated history before publishing
+        run: |
+          git config user.name "morphy-automation-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add data/ generated/
+          if ! git diff --cached --quiet; then
+            git commit -m "chore(content): generate post ${{ steps.gen.outputs.post_uid }}"
+            for i in 1 2 3; do
+              git pull --rebase origin "${{ github.ref_name }}" && git push origin "${{ github.ref_name }}" && break
+              sleep 3
+            done
+          fi
+
+      - name: Publish to Instagram Graph API (if enabled) & sync Insights
+        env:
+          IG_API_MODE: ${{ vars.IG_API_MODE || 'instagram_login' }}
+          IG_GRAPH_VERSION: ${{ vars.IG_GRAPH_VERSION || 'v22.0' }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+          IMAGE_HOST_MODE: ${{ vars.IMAGE_HOST_MODE || 'auto' }}
+          GITHUB_REPOSITORY: ${{ github.repository }}
+          GITHUB_BRANCH: ${{ github.ref_name }}
+          IMAGE_PUBLIC_BASE_URL: ${{ vars.IMAGE_PUBLIC_BASE_URL }}
+          CLOUDINARY_CLOUD_NAME: ${{ secrets.CLOUDINARY_CLOUD_NAME }}
+          CLOUDINARY_API_KEY: ${{ secrets.CLOUDINARY_API_KEY }}
+          CLOUDINARY_API_SECRET: ${{ secrets.CLOUDINARY_API_SECRET }}
+        run: |
+          SHOULD_PUBLISH="false"
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ] && [ "${{ inputs.publish_mode }}" = "true" ]; then
+            SHOULD_PUBLISH="true"
+          elif [ "${{ github.event_name }}" = "schedule" ] && [ "${{ vars.AUTO_PUBLISH_ENABLED }}" = "true" ]; then
+            SHOULD_PUBLISH="true"
+          fi
+          python backend/scripts/publish_content.py \
+            --post-uid "${{ steps.gen.outputs.post_uid }}" \
+            --publish-enabled "$SHOULD_PUBLISH" \
+            --sync-analytics
+
+      - name: Commit publishing history & analytics updates
+        if: always()
+        run: |
+          git config user.name "morphy-automation-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add data/
+          if ! git diff --cached --quiet; then
+            git commit -m "chore(publish): update state for ${{ steps.gen.outputs.post_uid }}"
+            for i in 1 2 3; do
+              git pull --rebase origin "${{ github.ref_name }}" && git push origin "${{ github.ref_name }}" && break
+              sleep 3
+            done
+          fi
+
+  deploy-pages:
+    needs: generate-and-publish
+    if: always()
+    uses: ./.github/workflows/deploy-dashboard.yml
+    permissions:
+      contents: read
+      pages: write
+      id-token: write

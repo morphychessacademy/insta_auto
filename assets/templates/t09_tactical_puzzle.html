@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <link rel="stylesheet" href="{{ fonts_css_uri }}" />
+  <link rel="stylesheet" href="{{ base_css_uri }}" />
+  <style>
+    .t09-stage {
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 14px;
+      flex: 1;
+    }
+    .tac-banner {
+      background: #1A365D;
+      color: #FFFFFF;
+      border-radius: 24px;
+      padding: 20px 28px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 18px;
+      box-shadow: 0 12px 26px rgba(26, 54, 93, 0.16);
+    }
+    .tac-kicker {
+      display: inline-block;
+      background: #F5A623;
+      color: #112A4A;
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-weight: 800;
+      font-size: 17px;
+      padding: 5px 16px;
+      border-radius: 999px;
+      text-transform: uppercase;
+    }
+    .tac-title {
+      margin-top: 8px;
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-weight: 800;
+      font-size: 46px;
+      line-height: 1.08;
+      color: #FFFFFF;
+    }
+    .tac-meta-col {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-end;
+      gap: 8px;
+      flex-shrink: 0;
+    }
+    .tac-meta-chip {
+      background: rgba(255, 255, 255, 0.14);
+      border: 1.5px solid rgba(255, 229, 138, 0.55);
+      color: #FFE58A;
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-weight: 700;
+      font-size: 19px;
+      padding: 7px 18px;
+      border-radius: 999px;
+    }
+    .tac-board-center {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      filter: drop-shadow(0 16px 32px rgba(26, 54, 93, 0.16));
+    }
+    .tac-bottom-grid {
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      gap: 16px;
+      align-items: stretch;
+    }
+    .tac-question-card {
+      background: #F6F8FA;
+      border: 2px solid #E2E8F0;
+      border-left: 6px solid #F5A623;
+      border-radius: 18px;
+      padding: 14px 20px;
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-weight: 700;
+      font-size: 22px;
+      color: #1A365D;
+      display: flex;
+      align-items: center;
+    }
+    .tac-sol-card {
+      background: #FFE58A;
+      border: 2px solid #F5A623;
+      border-radius: 18px;
+      padding: 14px 20px;
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-weight: 800;
+      font-size: 21px;
+      color: #112A4A;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+  <div class="canvas">
+    <div class="bg-soft-glow"></div>
+
+    <svg class="corner-wave-bottom" viewBox="0 0 210 130" fill="none">
+      <path d="M210 130H18C68 96 138 62 210 18V130Z" fill="#F5A623"/>
+      <path d="M210 130H54C108 100 162 74 210 38V130Z" fill="#1A365D"/>
+    </svg>
+
+    <header class="poster-header">
+      <div class="brand-logo-wrap">
+        <img src="{{ logo_uri }}" alt="Morphy Chess Academy" class="brand-logo-img" />
+      </div>
+      <div class="tagline-top">
+        <span>Think</span><span class="dot">•</span><span>Plan</span><span class="dot">•</span><span>Move</span>
+      </div>
+    </header>
+
+    <main class="main-stage t09-stage">
+      <section class="tac-banner">
+        <div>
+          <span class="tac-kicker">Tactical Puzzle • {{ theme }}</span>
+          <h1 class="tac-title">{{ headline }}</h1>
+        </div>
+        <div class="tac-meta-col">
+          <div class="tac-meta-chip">{{ side_to_move }} to Move</div>
+          <div class="tac-meta-chip">Level: {{ difficulty }}</div>
+        </div>
+      </section>
+
+      <section class="tac-board-center">
+        {{ board_svg | safe }}
+      </section>
+
+      <section class="tac-bottom-grid">
+        <div class="tac-question-card">{{ puzzle_question }}</div>
+        <div class="tac-sol-card">{{ solution_teaser | default('Answer & full line in caption ↓') }}</div>
+      </section>
+    </main>
+
+    <footer class="poster-footer">
+      <div class="footer-line"></div>
+      <div class="footer-text"><span>{{ footer_text }}</span></div>
+      <div class="footer-line"></div>
+    </footer>
+  </div>
+</body>
+</html>

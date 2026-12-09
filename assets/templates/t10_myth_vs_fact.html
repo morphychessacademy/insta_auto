@@ -1,0 +1,451 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <link rel="stylesheet" href="{{ fonts_css_uri }}" />
+  <link rel="stylesheet" href="{{ base_css_uri }}" />
+  <style>
+    .canvas {
+      background: #FFFFFF;
+      padding: 36px 50px 26px 50px;
+    }
+
+    /* Soft atmospheric Morphy background shapes */
+    .bg-slate-orb {
+      position: absolute;
+      top: 110px;
+      left: -140px;
+      width: 680px;
+      height: 540px;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(226, 232, 240, 0.58) 0%, rgba(226, 232, 240, 0) 72%);
+      z-index: 0;
+      pointer-events: none;
+    }
+    .bg-gold-orb {
+      position: absolute;
+      right: -130px;
+      top: 165px;
+      width: 460px;
+      height: 460px;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(255, 229, 138, 0.42) 0%, rgba(255, 229, 138, 0) 72%);
+      z-index: 0;
+      pointer-events: none;
+    }
+
+    .t10-stage {
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 18px;
+      flex: 1;
+      min-height: 0;
+    }
+
+    /* Editorial Headline Zone */
+    .mvf-hero {
+      text-align: center;
+      margin-top: 6px;
+    }
+    .pill-wrap {
+      position: relative;
+      display: inline-block;
+    }
+    .pill-rays {
+      position: absolute;
+      right: -54px;
+      top: -16px;
+    }
+    .mvf-title {
+      margin-top: 12px;
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-weight: 800;
+      font-size: 72px;
+      line-height: 1.06;
+      color: #112A4A;
+      letter-spacing: -0.025em;
+    }
+
+    /* Band 1: Full-Width Horizontal Myth Debunk Card */
+    .mvf-stack {
+      display: flex;
+      flex-direction: column;
+      flex: 1;
+      min-height: 0;
+      justify-content: center;
+    }
+    .myth-banner {
+      position: relative;
+      background: #FFFBF8;
+      border: 2.5px solid #E2E8F0;
+      border-radius: 26px;
+      padding: 32px 36px 40px 44px;
+      box-shadow: 0 12px 30px rgba(26, 54, 93, 0.08);
+      z-index: 4;
+      overflow: hidden;
+    }
+    .myth-accent-bar {
+      position: absolute;
+      left: 0;
+      top: 0;
+      bottom: 0;
+      width: 11px;
+      background: #DC2626;
+      z-index: 3;
+    }
+    .myth-watermark {
+      position: absolute;
+      right: 26px;
+      top: 10px;
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-weight: 800;
+      font-size: 175px;
+      line-height: 1;
+      color: rgba(220, 38, 38, 0.055);
+      pointer-events: none;
+      user-select: none;
+    }
+    .myth-top-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 14px;
+      position: relative;
+      z-index: 2;
+    }
+    .myth-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 9px;
+      background: #DC2626;
+      color: #FFFFFF;
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-weight: 800;
+      font-size: 20px;
+      letter-spacing: 0.03em;
+      padding: 7px 19px;
+      border-radius: 999px;
+      text-transform: uppercase;
+    }
+    .myth-warning-chip {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: #FEE2E2;
+      color: #991B1B;
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-weight: 700;
+      font-size: 18px;
+      padding: 6px 16px;
+      border-radius: 999px;
+    }
+    .myth-statement {
+      position: relative;
+      z-index: 2;
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-weight: 800;
+      font-size: 36px;
+      line-height: 1.18;
+      color: #1A365D;
+      margin-bottom: 12px;
+    }
+    .myth-reason {
+      position: relative;
+      z-index: 2;
+      font-family: 'Inter', sans-serif;
+      font-weight: 500;
+      font-size: 23px;
+      line-height: 1.44;
+      color: #334155;
+      max-width: 870px;
+    }
+
+    /* Overlapping Truth Bridge Pill */
+    .truth-bridge {
+      position: relative;
+      z-index: 9;
+      align-self: center;
+      margin: -22px 0 -22px 0;
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      background: #F5A623;
+      color: #112A4A;
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-weight: 800;
+      font-size: 21px;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      padding: 11px 30px;
+      border-radius: 999px;
+      border: 4px solid #FFFFFF;
+      box-shadow: 0 8px 20px rgba(26, 54, 93, 0.16);
+    }
+
+    /* Band 2: Rich Navy Reality / Fact Showcase with Warm Gold Spotlight + Thinking Child Illustration */
+    .fact-showcase {
+      position: relative;
+      background: linear-gradient(135deg, #112A4A 0%, #1A365D 62%, #234876 100%);
+      border-radius: 28px;
+      padding: 40px 22px 14px 38px;
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      gap: 14px;
+      align-items: center;
+      box-shadow: 0 18px 40px rgba(17, 42, 74, 0.22);
+      z-index: 4;
+      flex: 1;
+      min-height: 0;
+      overflow: hidden;
+    }
+    .fact-watermark {
+      position: absolute;
+      left: -18px;
+      bottom: -24px;
+      width: 240px;
+      opacity: 0.055;
+      pointer-events: none;
+    }
+    .fact-left {
+      position: relative;
+      z-index: 3;
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      justify-content: center;
+      gap: 20px;
+      padding-bottom: 18px;
+    }
+    .fact-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 9px;
+      background: #FFE58A;
+      color: #112A4A;
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-weight: 800;
+      font-size: 21px;
+      letter-spacing: 0.03em;
+      padding: 8px 22px;
+      border-radius: 999px;
+      text-transform: uppercase;
+    }
+    .fact-statement {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-weight: 800;
+      font-size: 42px;
+      line-height: 1.15;
+      color: #FFFFFF;
+      letter-spacing: -0.015em;
+    }
+    .fact-reason {
+      font-family: 'Inter', sans-serif;
+      font-weight: 400;
+      font-size: 25px;
+      line-height: 1.46;
+      color: #E2E8F0;
+    }
+    .fact-badge-strip {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      background: rgba(255, 229, 138, 0.14);
+      border: 1.5px solid rgba(245, 166, 35, 0.55);
+      color: #FFE58A;
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-weight: 700;
+      font-size: 21px;
+      padding: 10px 22px;
+      border-radius: 14px;
+      margin-top: 4px;
+    }
+
+    /* Right Illustrated Visual Spotlight */
+    .fact-right {
+      position: relative;
+      z-index: 3;
+      display: flex;
+      align-items: flex-end;
+      justify-content: center;
+      height: 100%;
+    }
+    .gold-spotlight {
+      position: absolute;
+      width: 416px;
+      height: 446px;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -48%);
+      border-radius: 52% 48% 44% 56% / 48% 42% 58% 52%;
+      background: radial-gradient(circle at 50% 42%, #FFF7D6 0%, #FFE58A 58%, #F5A623 100%);
+      box-shadow: 0 12px 32px rgba(0, 0, 0, 0.18);
+      z-index: 1;
+    }
+    .fact-visual-img {
+      position: relative;
+      z-index: 2;
+      width: 430px;
+      max-height: 525px;
+      object-fit: contain;
+      filter: drop-shadow(0 12px 22px rgba(17, 42, 74, 0.25));
+    }
+
+    /* High-Contrast Takeaway Capsule below Navy Card */
+    .cta-row {
+      display: flex;
+      justify-content: center;
+    }
+    .light-takeaway-capsule {
+      position: relative;
+      z-index: 5;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 14px;
+      background: #FFFFFF;
+      border: 2.5px solid #1A365D;
+      color: #112A4A;
+      padding: 13px 32px;
+      border-radius: 999px;
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-weight: 800;
+      font-size: 24px;
+      box-shadow: 0 8px 22px rgba(26, 54, 93, 0.12);
+    }
+    .bulb-circle {
+      width: 38px;
+      height: 38px;
+      border-radius: 50%;
+      background: #F5A623;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+    .takeaway-hl {
+      background: #FFE58A;
+      color: #112A4A;
+      padding: 2px 10px 3px 10px;
+      border-radius: 10px;
+    }
+  </style>
+</head>
+<body>
+  <div class="canvas">
+    <div class="bg-slate-orb"></div>
+    <div class="bg-gold-orb"></div>
+
+    <svg class="corner-wave-bottom" viewBox="0 0 210 130" fill="none">
+      <path d="M210 130H18C68 96 138 62 210 18V130Z" fill="#F5A623"/>
+      <path d="M210 130H54C108 100 162 74 210 38V130Z" fill="#1A365D"/>
+    </svg>
+
+    <header class="poster-header">
+      <div class="brand-logo-wrap">
+        <img src="{{ logo_uri }}" alt="Morphy Chess Academy" class="brand-logo-img" />
+      </div>
+      <div class="tagline-top">
+        <span>Think</span><span class="dot">•</span><span>Plan</span><span class="dot">•</span><span>Move</span>
+      </div>
+    </header>
+
+    <main class="main-stage t10-stage">
+      <section class="mvf-hero">
+        <div class="pill-wrap">
+          <span class="gold-badge-pill">Chess Truths</span>
+          <svg class="pill-rays" width="44" height="40" viewBox="0 0 54 50" fill="none">
+            <path d="M8 22L18 4" stroke="#F5A623" stroke-width="5.5" stroke-linecap="round"/>
+            <path d="M18 32L42 16" stroke="#F5A623" stroke-width="5.5" stroke-linecap="round"/>
+            <path d="M22 44L48 42" stroke="#F5A623" stroke-width="5.5" stroke-linecap="round"/>
+          </svg>
+        </div>
+        <h1 class="mvf-title">
+          Chess <span class="gold-word-pill">Myth vs Fact</span>
+        </h1>
+      </section>
+
+      <div class="mvf-stack">
+        <!-- Band 1: Common Myth Card -->
+        <section class="myth-banner">
+          <div class="myth-accent-bar"></div>
+          <div class="myth-watermark">?</div>
+          <div class="myth-top-row">
+            <span class="myth-badge">
+              <svg width="18" height="18" viewBox="0 0 20 20" fill="none">
+                <path d="M5 5L15 15M15 5L5 15" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round"/>
+              </svg>
+              Common Myth
+            </span>
+            <span class="myth-warning-chip">Don’t fall for this!</span>
+          </div>
+          <div class="myth-statement">“{{ myth_statement }}”</div>
+          <div class="myth-reason">{{ myth_reason }}</div>
+        </section>
+
+        <!-- Interlocking Golden Truth Check Bridge -->
+        <div class="truth-bridge">
+          <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+            <path d="M10 3V16M10 16L4.5 10.5M10 16L15.5 10.5" stroke="#112A4A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+          <span>Myth Busted — Coach Verified</span>
+        </div>
+
+        <!-- Band 2: Rich Navy Fact Showcase + Thinking Child Illustration -->
+        <section class="fact-showcase">
+          <svg class="fact-watermark" viewBox="0 0 60 90" fill="#FFFFFF">
+            <circle cx="30" cy="18" r="10"/><path d="M20 32C20 26 40 26 40 32L44 74H16L20 32ZM12 78H48V88H12V78Z"/>
+          </svg>
+
+          <div class="fact-left">
+            <span class="fact-pill">
+              <svg width="19" height="19" viewBox="0 0 20 20" fill="none">
+                <path d="M4.5 10.5L8.2 14.2L15.5 6.5" stroke="#112A4A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+              Reality / Fact
+            </span>
+            <div class="fact-statement">{{ fact_statement }}</div>
+            <div class="fact-reason">{{ fact_reason }}</div>
+            <div class="fact-badge-strip">
+              <svg width="20" height="20" viewBox="0 0 20 20" fill="#F5A623">
+                <path d="M10 1.5L12.6 6.8L18.5 7.6L14.2 11.7L15.2 17.5L10 14.8L4.8 17.5L5.8 11.7L1.5 7.6L7.4 6.8L10 1.5Z"/>
+              </svg>
+              <span>{{ fact_badge | default('Verified Chess Principle') }}</span>
+            </div>
+          </div>
+
+          <div class="fact-right">
+            <div class="gold-spotlight"></div>
+            <img src="{{ visual_uri }}" alt="Happy chess student thinking at board" class="fact-visual-img" />
+          </div>
+        </section>
+      </div>
+
+      <!-- Takeaway Capsule -->
+      <div class="cta-row">
+        <div class="light-takeaway-capsule">
+          <span class="bulb-circle">
+            <svg width="22" height="22" viewBox="0 0 38 38" fill="none">
+              <path d="M19 6C12.92 6 8 10.92 8 17C8 20.88 10.02 24.3 13.06 26.24C13.7 26.64 14.12 27.32 14.2 28.08L14.34 29.5H23.66L23.8 28.08C23.88 27.32 24.3 26.64 24.94 26.24C27.98 24.3 30 20.88 30 17C30 10.92 25.08 6 19 6Z" stroke="#112A4A" stroke-width="3" stroke-linejoin="round"/>
+              <path d="M15 33.5H23" stroke="#112A4A" stroke-width="3" stroke-linecap="round"/>
+            </svg>
+          </span>
+          <span>{{ takeaway_prefix }} <span class="takeaway-hl">{{ takeaway_highlight }}</span></span>
+        </div>
+      </div>
+    </main>
+
+    <footer class="poster-footer">
+      <div class="footer-line"></div>
+      <div class="footer-text">
+        <span>{{ footer_text }}</span>
+        <svg width="22" height="26" viewBox="0 0 24 28" fill="none">
+          <path d="M6 25H19V22H6V25ZM8 21C8.5 16 13 15.5 12.2 10.5C15.5 11.2 18.2 14.5 18 21H8ZM11.5 5.5C9 6.5 6.5 10.5 6.5 12C6.5 13.5 8 13.5 9.2 12.8C10.4 12.1 12.5 10.5 13.5 9.5C13.8 11 11.5 12.8 10.5 14L17 15C17 11 16 7.5 12.5 5.2L12.2 3.2L10.8 4.4L11.5 5.5Z" fill="#1A365D"/>
+        </svg>
+      </div>
+      <div class="footer-line"></div>
+    </footer>
+  </div>
+</body>
+</html>

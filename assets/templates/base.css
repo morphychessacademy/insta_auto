@@ -1,0 +1,239 @@
+/* Shared Morphy Chess Academy 1080x1350 Instagram Poster Stylesheet */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html, body {
+  width: 1080px;
+  height: 1350px;
+  overflow: hidden;
+  background: #FFFFFF;
+  color: #1A365D;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+.canvas {
+  position: relative;
+  width: 1080px;
+  height: 1350px;
+  background: #FFFFFF;
+  display: flex;
+  flex-direction: column;
+  padding: 36px 50px 28px 50px;
+  overflow: hidden;
+  gap: 18px;
+}
+
+/* Subtle restrained background accents (no clutter) */
+.bg-soft-glow {
+  position: absolute;
+  top: 160px;
+  left: -140px;
+  width: 520px;
+  height: 520px;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(241, 245, 249, 0.85) 0%, rgba(241, 245, 249, 0) 72%);
+  z-index: 0;
+  pointer-events: none;
+}
+
+.bg-gold-tint-right {
+  position: absolute;
+  right: -130px;
+  bottom: 90px;
+  width: 440px;
+  height: 400px;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(255, 229, 138, 0.48) 0%, rgba(255, 229, 138, 0) 72%);
+  z-index: 0;
+  pointer-events: none;
+}
+
+.corner-accent-top {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 120px;
+  height: 84px;
+  z-index: 1;
+  pointer-events: none;
+}
+
+.corner-wave-bottom {
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  width: 210px;
+  height: 130px;
+  z-index: 1;
+  pointer-events: none;
+}
+
+/* Header */
+.poster-header {
+  position: relative;
+  z-index: 5;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-height: 64px;
+  flex-shrink: 0;
+}
+
+.brand-logo-wrap {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.brand-logo-img {
+  height: 62px;
+  width: auto;
+  object-fit: contain;
+  mix-blend-mode: multiply;
+  display: block;
+}
+
+.tagline-top {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-weight: 700;
+  font-size: 21px;
+  letter-spacing: 0.01em;
+  color: #1A365D;
+  padding-bottom: 7px;
+  border-bottom: 2.5px solid #F5A623;
+}
+
+.tagline-top .dot {
+  color: #F5A623;
+  font-size: 22px;
+  line-height: 1;
+}
+
+/* Main Content Area fills 75-90% of available canvas naturally */
+.main-stage {
+  position: relative;
+  z-index: 5;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  min-height: 0;
+}
+
+/* Signature Pills, Highlights & Flourishes */
+.gold-badge-pill {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: #FFE58A;
+  border: 2px solid #F5A623;
+  color: #1A365D;
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-weight: 800;
+  font-size: 25px;
+  padding: 8px 28px;
+  border-radius: 999px;
+  letter-spacing: 0.01em;
+}
+
+.gold-word-pill {
+  display: inline-block;
+  background: #F5A623;
+  color: #112A4A;
+  padding: 2px 22px 6px 22px;
+  border-radius: 20px;
+  line-height: 1.08;
+}
+
+.soft-gold-pill {
+  display: inline-block;
+  background: #FFE58A;
+  color: #1A365D;
+  padding: 2px 20px 5px 20px;
+  border-radius: 18px;
+  line-height: 1.1;
+}
+
+.text-gold {
+  color: #F5A623;
+  font-weight: 700;
+}
+
+.swoop-wrap {
+  position: relative;
+  display: inline-block;
+  font-weight: 800;
+}
+
+.swoop-svg {
+  position: absolute;
+  left: -4%;
+  bottom: -11px;
+  width: 108%;
+  height: 14px;
+  overflow: visible;
+}
+
+.navy-capsule {
+  position: relative;
+  z-index: 5;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+  background: #1A365D;
+  color: #FFFFFF;
+  padding: 16px 34px;
+  border-radius: 999px;
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-weight: 700;
+  font-size: 25px;
+  box-shadow: 0 10px 24px rgba(26, 54, 93, 0.16);
+  max-width: 960px;
+}
+
+.navy-capsule .divider {
+  width: 2px;
+  height: 30px;
+  background: rgba(255, 255, 255, 0.32);
+}
+
+/* Footer */
+.poster-footer {
+  position: relative;
+  z-index: 5;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+  padding-top: 4px;
+  padding-right: 92px;
+  flex-shrink: 0;
+}
+
+.footer-line {
+  flex: 1;
+  height: 2px;
+  background: #1A365D;
+  opacity: 0.72;
+}
+
+.footer-text {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-weight: 700;
+  font-size: 19px;
+  letter-spacing: 0.11em;
+  color: #1A365D;
+  text-transform: uppercase;
+  white-space: nowrap;
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+}

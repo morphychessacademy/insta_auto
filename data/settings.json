@@ -1,0 +1,180 @@
+{
+  "brand": {
+    "brand_name": "Morphy Chess Academy",
+    "website_url": "https://www.morphychessacademy.com/",
+    "instagram_handle": "@morphychessacademy",
+    "primary_navy": "#1A365D",
+    "secondary_blue": "#2C5282",
+    "accent_gold": "#F5A623",
+    "warm_yellow": "#FFE58A",
+    "light_bg": "#E2E8F0",
+    "main_bg": "#FFFFFF",
+    "heading_font": "Plus Jakarta Sans",
+    "body_font": "Inter",
+    "tagline_top": "Think • Plan • Move",
+    "tagline_footer": "BUILD BETTER THINKERS, ONE MOVE AT A TIME."
+  },
+  "automation": {
+    "enabled": true,
+    "publish_mode_default": false,
+    "timezone": "Asia/Kolkata",
+    "posting_time_ist": "18:00",
+    "cron_utc": "30 12 * * *",
+    "topic_cooldown_days": 7,
+    "max_publish_retries": 3,
+    "category_weights": {
+      "whats_your_move": 14,
+      "chess_quotes": 8,
+      "chess_tips": 12,
+      "chess_facts": 8,
+      "chess_learning": 8,
+      "chess_mistakes": 10,
+      "opening_strategy": 7,
+      "tactical_puzzle": 8,
+      "myth_vs_fact": 5,
+      "chess_vocabulary": 5,
+      "endgame_masterclass": 5,
+      "parent_education": 4,
+      "chess_challenge": 4,
+      "learning_journey": 2
+    }
+  },
+  "templates": [
+    {
+      "code": "T01",
+      "name": "What's Your Move? / Chess Puzzle",
+      "category": "whats_your_move",
+      "html_filename": "t01_whats_your_move.html",
+      "default_cta": "Can you find the winning move?",
+      "default_footer": "FOLLOW FOR DAILY CHESS PUZZLES",
+      "dimensions": "1080x1350"
+    },
+    {
+      "code": "T02",
+      "name": "Chess Quotes",
+      "category": "chess_quotes",
+      "html_filename": "t02_chess_quotes.html",
+      "default_cta": "Join Morphy Chess Academy",
+      "default_footer": "BUILD BETTER THINKERS, ONE MOVE AT A TIME.",
+      "dimensions": "1080x1350"
+    },
+    {
+      "code": "T03",
+      "name": "Chess Tips",
+      "category": "chess_tips",
+      "html_filename": "t03_chess_tips.html",
+      "default_cta": "Book a Free Trial Class",
+      "default_footer": "FOLLOW FOR MORE CHESS TIPS",
+      "dimensions": "1080x1350"
+    },
+    {
+      "code": "T04",
+      "name": "Chess Facts",
+      "category": "chess_facts",
+      "html_filename": "t04_chess_facts.html",
+      "default_cta": "Did you know?",
+      "default_footer": "FOLLOW FOR MORE CHESS FACTS",
+      "dimensions": "1080x1350"
+    },
+    {
+      "code": "T05",
+      "name": "Chess Learning / Educational",
+      "category": "chess_learning",
+      "html_filename": "t05_chess_learning.html",
+      "default_cta": "Learn step by step!",
+      "default_footer": "FOLLOW FOR CHESS LESSONS",
+      "dimensions": "1080x1350"
+    },
+    {
+      "code": "T06",
+      "name": "Chess Mistake Comparison",
+      "category": "chess_mistakes",
+      "html_filename": "t06_chess_mistakes.html",
+      "default_cta": "Pause and check threats before you move!",
+      "default_footer": "FOLLOW FOR MORE CHESS TIPS",
+      "dimensions": "1080x1350"
+    },
+    {
+      "code": "T07",
+      "name": "Student Achievements",
+      "category": "student_achievements",
+      "html_filename": "t07_student_achievements.html",
+      "default_cta": "Proudly training at Morphy Chess Academy!",
+      "default_footer": "BUILD BETTER THINKERS, ONE MOVE AT A TIME.",
+      "dimensions": "1080x1350"
+    },
+    {
+      "code": "T08",
+      "name": "Opening Strategy",
+      "category": "opening_strategy",
+      "html_filename": "t08_opening_strategy.html",
+      "default_cta": "Master opening principles step by step!",
+      "default_footer": "FOLLOW FOR OPENING STRATEGY",
+      "dimensions": "1080x1350"
+    },
+    {
+      "code": "T09",
+      "name": "Tactical Puzzle",
+      "category": "tactical_puzzle",
+      "html_filename": "t09_tactical_puzzle.html",
+      "default_cta": "Comment the winning tactical move!",
+      "default_footer": "FOLLOW FOR DAILY CHESS TACTICS",
+      "dimensions": "1080x1350"
+    },
+    {
+      "code": "T10",
+      "name": "Chess Myth vs Fact",
+      "category": "myth_vs_fact",
+      "html_filename": "t10_myth_vs_fact.html",
+      "default_cta": "Know the truth behind the 64 squares!",
+      "default_footer": "FOLLOW FOR SMART CHESS TRUTHS",
+      "dimensions": "1080x1350"
+    },
+    {
+      "code": "T11",
+      "name": "Chess Vocabulary",
+      "category": "chess_vocabulary",
+      "html_filename": "t11_chess_vocabulary.html",
+      "default_cta": "Save this chess term to build your vocabulary!",
+      "default_footer": "FOLLOW FOR CHESS VOCABULARY",
+      "dimensions": "1080x1350"
+    },
+    {
+      "code": "T12",
+      "name": "Endgame Masterclass",
+      "category": "endgame_masterclass",
+      "html_filename": "t12_endgame_masterclass.html",
+      "default_cta": "Master endgames to win more close games!",
+      "default_footer": "FOLLOW FOR ENDGAME LESSONS",
+      "dimensions": "1080x1350"
+    },
+    {
+      "code": "T13",
+      "name": "Parent Education",
+      "category": "parent_education",
+      "html_filename": "t13_parent_education.html",
+      "default_cta": "Book a Free Trial Class",
+      "default_footer": "BUILD BETTER THINKERS, ONE MOVE AT A TIME.",
+      "dimensions": "1080x1350"
+    },
+    {
+      "code": "T14",
+      "name": "Chess Challenge",
+      "category": "chess_challenge",
+      "html_filename": "t14_chess_challenge.html",
+      "default_cta": "Comment A, B, or C below!",
+      "default_footer": "FOLLOW FOR DAILY CHESS CHALLENGES",
+      "dimensions": "1080x1350"
+    },
+    {
+      "code": "T15",
+      "name": "Academy / Learning Journey",
+      "category": "learning_journey",
+      "html_filename": "t15_learning_journey.html",
+      "default_cta": "Book a Free Trial Class",
+      "default_footer": "BUILD BETTER THINKERS, ONE MOVE AT A TIME.",
+      "dimensions": "1080x1350"
+    }
+  ],
+  "authorized_student_achievements": []
+}

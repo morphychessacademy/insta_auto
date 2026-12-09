@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <link rel="stylesheet" href="{{ fonts_css_uri }}" />
+  <link rel="stylesheet" href="{{ base_css_uri }}" />
+  <style>
+    .t15-stage {
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 16px;
+      flex: 1;
+    }
+    .lj-hero {
+      text-align: center;
+    }
+    .lj-title {
+      margin-top: 10px;
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-weight: 800;
+      font-size: 62px;
+      line-height: 1.06;
+      color: #1A365D;
+      letter-spacing: -0.025em;
+    }
+    .lj-sub {
+      margin: 10px auto 0 auto;
+      max-width: 860px;
+      font-size: 23px;
+      font-weight: 500;
+      color: #2C5282;
+      line-height: 1.38;
+    }
+    .roadmap-stack {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+      flex: 1;
+      justify-content: space-between;
+    }
+    .stage-card {
+      background: #FFFFFF;
+      border: 2.5px solid #1A365D;
+      border-radius: 24px;
+      padding: 20px 24px;
+      display: grid;
+      grid-template-columns: 160px 1fr;
+      align-items: center;
+      gap: 20px;
+      flex: 1;
+      box-shadow: 0 10px 24px rgba(26, 54, 93, 0.08);
+    }
+    .stage-card.highlight {
+      background: #F6F8FA;
+    }
+    .stage-pill {
+      background: #1A365D;
+      color: #FFE58A;
+      border-radius: 16px;
+      padding: 14px 12px;
+      text-align: center;
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-weight: 800;
+    }
+    .stage-num {
+      font-size: 15px;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: #F5A623;
+    }
+    .stage-level {
+      margin-top: 4px;
+      font-size: 23px;
+      color: #FFFFFF;
+    }
+    .stage-title {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-weight: 800;
+      font-size: 25px;
+      color: #1A365D;
+    }
+    .stage-desc {
+      margin-top: 4px;
+      font-size: 20px;
+      line-height: 1.38;
+      color: #1C2434;
+    }
+    .academy-strip {
+      background: #F1F5F9;
+      border: 2px solid #E2E8F0;
+      border-radius: 18px;
+      padding: 14px 20px;
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 12px;
+      text-align: center;
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-weight: 800;
+      font-size: 19px;
+      color: #1A365D;
+    }
+    .cta-row {
+      display: flex;
+      justify-content: center;
+    }
+  </style>
+</head>
+<body>
+  <div class="canvas">
+    <div class="bg-soft-glow"></div>
+    <div class="bg-gold-tint-right"></div>
+
+    <svg class="corner-wave-bottom" viewBox="0 0 210 130" fill="none">
+      <path d="M210 130H18C68 96 138 62 210 18V130Z" fill="#F5A623"/>
+      <path d="M210 130H54C108 100 162 74 210 38V130Z" fill="#1A365D"/>
+    </svg>
+
+    <header class="poster-header">
+      <div class="brand-logo-wrap">
+        <img src="{{ logo_uri }}" alt="Morphy Chess Academy" class="brand-logo-img" />
+      </div>
+      <div class="tagline-top">
+        <span>Think</span><span class="dot">•</span><span>Plan</span><span class="dot">•</span><span>Move</span>
+      </div>
+    </header>
+
+    <main class="main-stage t15-stage">
+      <section class="lj-hero">
+        <span class="gold-badge-pill">Structured Curriculum • Ages 5–15</span>
+        <h1 class="lj-title">
+          {{ title_prefix }} <span class="gold-word-pill">{{ title_highlight }}</span>
+        </h1>
+        <p class="lj-sub">{{ subtitle }}</p>
+      </section>
+
+      <section class="roadmap-stack">
+        {% for st in stages %}
+        <div class="stage-card {% if loop.index == 2 %}highlight{% endif %}">
+          <div class="stage-pill">
+            <div class="stage-num">Stage 0{{ loop.index }}</div>
+            <div class="stage-level">{{ st.level }}</div>
+          </div>
+          <div>
+            <div class="stage-title">{{ st.title }}</div>
+            <div class="stage-desc">{{ st.desc }}</div>
+          </div>
+        </div>
+        {% endfor %}
+      </section>
+
+      <section class="academy-strip">
+        <div>✓ Max 1:6 Small Batches</div>
+        <div>✓ 100% Live Zoom Classes</div>
+        <div>✓ FIDE Certified Coaches</div>
+      </section>
+
+      <div class="cta-row">
+        <div class="navy-capsule">
+          <span>{{ cta_text }}</span>
+          <div class="divider"></div>
+          <span class="text-gold">morphychessacademy.com</span>
+        </div>
+      </div>
+    </main>
+
+    <footer class="poster-footer">
+      <div class="footer-line"></div>
+      <div class="footer-text"><span>{{ footer_text }}</span></div>
+      <div class="footer-line"></div>
+    </footer>
+  </div>
+</body>
+</html>
