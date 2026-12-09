@@ -1,13 +1,14 @@
 {
-  "last_run_utc": "2026-12-09T20:30:05.475429+00:00",
-  "last_run_ist": "2026-12-10T02:00:05.475429+05:30",
+  "last_run_utc": "2026-12-09T20:40:45.979183+00:00",
+  "last_run_ist": "2026-12-10T02:10:45.979183+05:30",
   "last_generated_date_ist": "2026-12-10",
-  "last_generated_post_uid": "aeda8b2832b7",
+  "last_generated_post_uid": "36d000853912",
   "last_published_post_uid": "aeda8b2832b7",
   "last_published_at_utc": "2026-12-09T20:30:36.087087+00:00",
-  "last_status": "published",
+  "last_status": "generated",
   "consecutive_failures": 0,
   "pending_publish_uids": [
+    "36d000853912",
     "5b86e26db6b9",
     "cfbb4b9c046f",
     "ad41602e6a38",

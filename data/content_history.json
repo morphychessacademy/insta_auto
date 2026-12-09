@@ -1,6 +1,90 @@
 {
   "posts": [
     {
+      "post_uid": "36d000853912",
+      "category": "chess_tips",
+      "template_code": "T03",
+      "template_name": "Chess Tips",
+      "topic_key": "tip_develop_knights_bishops",
+      "headline": "Develop Your Pieces!",
+      "subheadline": "Bring Knights and Bishops out toward the centre early so your whole team can join the game.",
+      "caption": "♟️ Chess Tip for Young Players: Develop Your Pieces!\n\nBring Knights and Bishops out toward the centre early so your whole team can join the game.\n\nQuick checklist:\n• Bring out Knights before Bishops in most openings.\n• Develop each minor piece once to an active square.\n• Keep your Queen safe until minor pieces are active.\n\nWhich of these opening habits does your child remember in every game?\n\nHelp your child master the fundamentals — Book a Free Trial Class at morphychessacademy.com!\n\n#MorphyChessAcademy #LearnChess #BeginnerChess #ChessForKids #ChessStrategy #ChessCoaching",
+      "caption_parts": {
+        "hook": "♟️ Chess Tip for Young Players: Develop Your Pieces!",
+        "message": "Bring Knights and Bishops out toward the centre early so your whole team can join the game.\n\nQuick checklist:\n• Bring out Knights before Bishops in most openings.\n• Develop each minor piece once to an active square.\n• Keep your Queen safe until minor pieces are active.",
+        "question": "Which of these opening habits does your child remember in every game?",
+        "cta": "Help your child master the fundamentals — Book a Free Trial Class at morphychessacademy.com!"
+      },
+      "hashtags": [
+        "#MorphyChessAcademy",
+        "#LearnChess",
+        "#BeginnerChess",
+        "#ChessForKids",
+        "#ChessStrategy",
+        "#ChessCoaching"
+      ],
+      "hashtags_text": "#MorphyChessAcademy #LearnChess #BeginnerChess #ChessForKids #ChessStrategy #ChessCoaching",
+      "image_repo_path": "generated/posts/2026-12/20261210_36d000853912_T03.jpg",
+      "image_public_url": null,
+      "chess_verification": null,
+      "quality_report": {
+        "passed": true,
+        "score": 100,
+        "checks": {
+          "correct_image_dimensions": {
+            "passed": true,
+            "detail": "(1080, 1350) format=JPEG (expected 1080x1350 JPEG)"
+          },
+          "correct_brand_colors": {
+            "passed": true,
+            "detail": "Verified navy, gold/yellow, and clean white canvas presence"
+          },
+          "correct_logo": {
+            "passed": true,
+            "detail": "Logo asset verified (logo.png) and rendered in header"
+          },
+          "readable_text": {
+            "passed": true,
+            "detail": "Headline length=20 chars, clean typography"
+          },
+          "valid_chess_content": {
+            "passed": true,
+            "detail": "Verified via python-chess & Stockfish"
+          },
+          "correct_caption": {
+            "passed": true,
+            "detail": "580 chars, 6 hashtags, unique=True"
+          },
+          "no_duplicate_content": {
+            "passed": true,
+            "detail": "Unique topic/content hash"
+          },
+          "correct_template": {
+            "passed": true,
+            "detail": "Template T03 matches category chess_tips"
+          },
+          "proper_cta": {
+            "passed": true,
+            "detail": "CTA='Help your child master the fundamentals — Book a Free Trial Class at morphychessacademy.com!', no fabricated claims"
+          },
+          "image_quality": {
+            "passed": true,
+            "detail": "JPEG size=343941 bytes (<= 8MB Meta limit)"
+          }
+        },
+        "failures": []
+      },
+      "status": "ready_to_publish",
+      "generation_source": "verified_curriculum",
+      "content_hash": "7b30a124ad65df318bc77b344806055ff96ed7b760e165d5ba85d8de0baa835d",
+      "caption_hash": "276a804fe491068399a49955328a6dfd892221d8ee1d581a5378efa04e3f4ab4",
+      "created_at_utc": "2026-12-09T20:40:45.979183+00:00",
+      "created_at_ist": "2026-12-10T02:10:45.979183+05:30",
+      "created_date_ist": "2026-12-10",
+      "ig_media_id": null,
+      "ig_permalink": null
+    },
+    {
       "post_uid": "aeda8b2832b7",
       "category": "tactical_puzzle",
       "template_code": "T09",
