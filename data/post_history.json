@@ -1,3 +1,20 @@
 {
-  "publications": []
+  "publications": [
+    {
+      "post_uid": "aeda8b2832b7",
+      "category": "tactical_puzzle",
+      "template_code": "T09",
+      "headline": "Spot the Knight Fork!",
+      "api_mode": "facebook_login",
+      "host_mode": "cloudinary",
+      "image_public_url": "https://res.cloudinary.com/f26abjgz/image/upload/v1796848224/morphy_chess_posts/aeda8b2832b7.jpg",
+      "container_id": "17979908192998070",
+      "ig_media_id": "18203800177381207",
+      "permalink": "https://www.instagram.com/p/DgvcP9Rl1Yf/",
+      "status": "published",
+      "published_at_utc": "2026-12-09T20:30:36.087087+00:00",
+      "attempted_at_utc": "2026-12-09T20:30:36.087087+00:00",
+      "error_message": null
+    }
+  ]
 }
