@@ -1,6 +1,107 @@
 {
   "posts": [
     {
+      "post_uid": "aeda8b2832b7",
+      "category": "tactical_puzzle",
+      "template_code": "T09",
+      "template_name": "Tactical Puzzle",
+      "topic_key": "tactic_double_attack_fork",
+      "headline": "Spot the Knight Fork!",
+      "subheadline": "Where can the White Knight jump to attack two valuable targets at once?",
+      "caption": "⚡ Tactical Puzzle (Double Attack): Spot the Knight Fork!\n\nWhere can the White Knight jump to attack two valuable targets at once?\n\n💡 Verified Solution: Nc7+ — Nc7+ forks the Black King on e8 and the Rook on a8, winning the Rook cleanly!\n\nCan you calculate White's winning shot? Drop your move below!\n\nPractice tactical puzzles live with FIDE-certified coaches at morphychessacademy.com!\n\n#MorphyChessAcademy #ChessTactics #ChessPuzzle #TacticalVision #ChessTraining #ChessForKids",
+      "caption_parts": {
+        "hook": "⚡ Tactical Puzzle (Double Attack): Spot the Knight Fork!",
+        "message": "Where can the White Knight jump to attack two valuable targets at once?\n\n💡 Verified Solution: Nc7+ — Nc7+ forks the Black King on e8 and the Rook on a8, winning the Rook cleanly!",
+        "question": "Can you calculate White's winning shot? Drop your move below!",
+        "cta": "Practice tactical puzzles live with FIDE-certified coaches at morphychessacademy.com!"
+      },
+      "hashtags": [
+        "#MorphyChessAcademy",
+        "#ChessTactics",
+        "#ChessPuzzle",
+        "#TacticalVision",
+        "#ChessTraining",
+        "#ChessForKids"
+      ],
+      "hashtags_text": "#MorphyChessAcademy #ChessTactics #ChessPuzzle #TacticalVision #ChessTraining #ChessForKids",
+      "image_repo_path": "generated/posts/2026-12/20261210_aeda8b2832b7_T09.jpg",
+      "image_public_url": null,
+      "chess_verification": {
+        "fen": "r3k3/8/8/3N4/8/8/4PPP1/4K3 w q - 0 1",
+        "side_to_move": "White",
+        "theme": "Double Attack",
+        "best_move_uci": "d5c7",
+        "best_move_san": "Nc7+",
+        "pv_san": [
+          "Nc7+",
+          "Ke7",
+          "Nxa8",
+          "Ke6",
+          "Nc7+",
+          "Ke5"
+        ],
+        "eval_cp": 597,
+        "mate_in": null,
+        "engine": "Stockfish 17.1"
+      },
+      "quality_report": {
+        "passed": true,
+        "score": 100,
+        "checks": {
+          "correct_image_dimensions": {
+            "passed": true,
+            "detail": "(1080, 1350) format=JPEG (expected 1080x1350 JPEG)"
+          },
+          "correct_brand_colors": {
+            "passed": true,
+            "detail": "Verified navy, gold/yellow, and clean white canvas presence"
+          },
+          "correct_logo": {
+            "passed": true,
+            "detail": "Logo asset verified (logo.png) and rendered in header"
+          },
+          "readable_text": {
+            "passed": true,
+            "detail": "Headline length=21 chars, clean typography"
+          },
+          "valid_chess_content": {
+            "passed": true,
+            "detail": "Verified via python-chess & Stockfish"
+          },
+          "correct_caption": {
+            "passed": true,
+            "detail": "479 chars, 6 hashtags, unique=True"
+          },
+          "no_duplicate_content": {
+            "passed": true,
+            "detail": "Unique topic/content hash"
+          },
+          "correct_template": {
+            "passed": true,
+            "detail": "Template T09 matches category tactical_puzzle"
+          },
+          "proper_cta": {
+            "passed": true,
+            "detail": "CTA='Practice tactical puzzles live with FIDE-certified coaches at morphychessacademy.com!', no fabricated claims"
+          },
+          "image_quality": {
+            "passed": true,
+            "detail": "JPEG size=247056 bytes (<= 8MB Meta limit)"
+          }
+        },
+        "failures": []
+      },
+      "status": "ready_to_publish",
+      "generation_source": "verified_curriculum",
+      "content_hash": "77f8d20fd8c65777d6d8cccdf33ac2942b51c83d63b9e43717d97b8252a51d57",
+      "caption_hash": "80550fc1c8a5f4ef15aa42bdb8b6b4bd9b649b594c09b2ccd5f6a32679098e85",
+      "created_at_utc": "2026-12-09T20:30:05.475429+00:00",
+      "created_at_ist": "2026-12-10T02:00:05.475429+05:30",
+      "created_date_ist": "2026-12-10",
+      "ig_media_id": null,
+      "ig_permalink": null
+    },
+    {
       "post_uid": "5b86e26db6b9",
       "category": "myth_vs_fact",
       "template_code": "T10",
