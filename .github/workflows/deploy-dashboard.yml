@@ -1,13 +1,6 @@
 name: Deploy Static Dashboard to GitHub Pages
 
 on:
-  push:
-    branches: ["main"]
-    paths:
-      - "dashboard/**"
-      - "data/**"
-      - "generated/**"
-      - "assets/**"
   workflow_dispatch:
   workflow_call:
 

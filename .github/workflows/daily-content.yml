@@ -144,11 +144,3 @@ jobs:
             done
           fi
 
-  deploy-pages:
-    needs: generate-and-publish
-    if: always()
-    uses: ./.github/workflows/deploy-dashboard.yml
-    permissions:
-      contents: read
-      pages: write
-      id-token: write
