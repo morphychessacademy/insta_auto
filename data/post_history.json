@@ -1,6 +1,18 @@
 {
   "publications": [
     {
+      "post_uid": "36d000853912",
+      "category": "chess_tips",
+      "template_code": "T03",
+      "headline": "Develop Your Pieces!",
+      "api_mode": "facebook_login",
+      "image_public_url": "https://res.cloudinary.com/f26abjgz/image/upload/v1796848886/morphy_chess_posts/36d000853912.jpg",
+      "ig_media_id": null,
+      "status": "failed",
+      "attempted_at_utc": "2026-12-10T14:27:22.433415+00:00",
+      "error_message": "Container creation failed (400): {\"error\":{\"message\":\"Error validating access token: Session has expired on Wednesday, 09-Dec-26 13:00:00 PST. The current time is Thursday, 10-Dec-26 06:27:22 PST.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":463,\"fbtrace_id\":\"AnhT3B7WCRnfxJOG-VbIISe\"}}"
+    },
+    {
       "post_uid": "aeda8b2832b7",
       "category": "tactical_puzzle",
       "template_code": "T09",

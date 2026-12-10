@@ -5,8 +5,8 @@
   "last_generated_post_uid": "36d000853912",
   "last_published_post_uid": "aeda8b2832b7",
   "last_published_at_utc": "2026-12-09T20:30:36.087087+00:00",
-  "last_status": "generated",
-  "consecutive_failures": 0,
+  "last_status": "publish_failed",
+  "consecutive_failures": 1,
   "pending_publish_uids": [
     "36d000853912",
     "5b86e26db6b9",
@@ -36,6 +36,6 @@
     "be6d6fd81f82",
     "30a81d782b9e"
   ],
-  "token_status": "valid",
-  "last_error": null
+  "token_status": "expired_or_invalid",
+  "last_error": "Container creation failed (400): {\"error\":{\"message\":\"Error validating access token: Session has expired on Wednesday, 09-Dec-26 13:00:00 PST. The current time is Thursday, 10-Dec-26 06:27:22 PST.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":463,\"fbtrace_id\":\"AnhT3B7WCRnfxJOG-VbIISe\"}}"
 }

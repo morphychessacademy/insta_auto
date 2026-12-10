@@ -1,6 +1,14 @@
 {
   "entries": [
     {
+      "timestamp_utc": "2026-12-10T14:27:22.435996+00:00",
+      "level": "ERROR",
+      "stage": "instagram_publish",
+      "post_uid": "36d000853912",
+      "message": "Publish failed for 36d000853912: Container creation failed (400): {\"error\":{\"message\":\"Error validating access token: Session has expired on Wednesday, 09-Dec-26 13:00:00 PST. The current time is Thursday, 10-Dec-26 06:27:22 PST.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":463,\"fbtrace_id\":\"AnhT3B7WCRnfxJOG-VbIISe\"}}",
+      "details": {}
+    },
+    {
       "timestamp_utc": "2026-12-09T20:41:22.992167+00:00",
       "level": "INFO",
       "stage": "content_generation",

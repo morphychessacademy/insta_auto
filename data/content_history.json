@@ -25,7 +25,7 @@
       ],
       "hashtags_text": "#MorphyChessAcademy #LearnChess #BeginnerChess #ChessForKids #ChessStrategy #ChessCoaching",
       "image_repo_path": "generated/posts/2026-12/20261210_36d000853912_T03.jpg",
-      "image_public_url": null,
+      "image_public_url": "https://res.cloudinary.com/f26abjgz/image/upload/v1796848886/morphy_chess_posts/36d000853912.jpg",
       "chess_verification": null,
       "quality_report": {
         "passed": true,
@@ -74,7 +74,7 @@
         },
         "failures": []
       },
-      "status": "ready_to_publish",
+      "status": "failed",
       "generation_source": "verified_curriculum",
       "content_hash": "7b30a124ad65df318bc77b344806055ff96ed7b760e165d5ba85d8de0baa835d",
       "caption_hash": "276a804fe491068399a49955328a6dfd892221d8ee1d581a5378efa04e3f4ab4",
