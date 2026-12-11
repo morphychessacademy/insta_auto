@@ -1,6 +1,26 @@
 {
   "entries": [
     {
+      "timestamp_utc": "2026-12-11T14:12:59.968366+00:00",
+      "level": "INFO",
+      "stage": "content_generation",
+      "post_uid": "c7836da97be1",
+      "message": "Generated T04 post 'What Does Checkmate Mean?' (c7836da97be1) — QA 100/100",
+      "details": {
+        "category": "chess_facts",
+        "source": "verified_curriculum",
+        "failures": []
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-11T14:12:39.320864+00:00",
+      "level": "WARNING",
+      "stage": "gemini_api",
+      "post_uid": null,
+      "message": "Gemini free-tier polish skipped (fallback to verified curriculum): 404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-started).', 'status': 'NOT_FOUND'}}",
+      "details": {}
+    },
+    {
       "timestamp_utc": "2026-12-10T14:27:22.435996+00:00",
       "level": "ERROR",
       "stage": "instagram_publish",

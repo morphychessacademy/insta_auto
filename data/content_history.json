@@ -1,6 +1,90 @@
 {
   "posts": [
     {
+      "post_uid": "c7836da97be1",
+      "category": "chess_facts",
+      "template_code": "T04",
+      "template_name": "Chess Facts",
+      "topic_key": "fact_checkmate_persian",
+      "headline": "What Does Checkmate Mean?",
+      "subheadline": "The word 'Checkmate' comes from the Persian phrase 'Shah Mat', which translates to 'the King is helpless' or 'ambushed.'",
+      "caption": "🧠 Chess Fact: What Does Checkmate Mean?\n\nThe word 'Checkmate' comes from the Persian phrase 'Shah Mat', which translates to 'the King is helpless' or 'ambushed.'\n\n• A King is never captured in chess — it is checkmated.\n• Checkmate means the King is in check with zero legal escapes.\n• If the King is NOT in check and has no legal moves, it's a Stalemate draw!\n\nDid you already know this chess fact, or was it something new today?\n\nInspire curious young minds — Book a Free Trial Class at morphychessacademy.com!\n\n#MorphyChessAcademy #DidYouKnow #ChessKnowledge #ChessForKids #LearnChess #ChessEducation",
+      "caption_parts": {
+        "hook": "🧠 Chess Fact: What Does Checkmate Mean?",
+        "message": "The word 'Checkmate' comes from the Persian phrase 'Shah Mat', which translates to 'the King is helpless' or 'ambushed.'\n\n• A King is never captured in chess — it is checkmated.\n• Checkmate means the King is in check with zero legal escapes.\n• If the King is NOT in check and has no legal moves, it's a Stalemate draw!",
+        "question": "Did you already know this chess fact, or was it something new today?",
+        "cta": "Inspire curious young minds — Book a Free Trial Class at morphychessacademy.com!"
+      },
+      "hashtags": [
+        "#MorphyChessAcademy",
+        "#DidYouKnow",
+        "#ChessKnowledge",
+        "#ChessForKids",
+        "#LearnChess",
+        "#ChessEducation"
+      ],
+      "hashtags_text": "#MorphyChessAcademy #DidYouKnow #ChessKnowledge #ChessForKids #LearnChess #ChessEducation",
+      "image_repo_path": "generated/posts/2026-12/20261211_c7836da97be1_T04.jpg",
+      "image_public_url": null,
+      "chess_verification": null,
+      "quality_report": {
+        "passed": true,
+        "score": 100,
+        "checks": {
+          "correct_image_dimensions": {
+            "passed": true,
+            "detail": "(1080, 1350) format=JPEG (expected 1080x1350 JPEG)"
+          },
+          "correct_brand_colors": {
+            "passed": true,
+            "detail": "Verified navy, gold/yellow, and clean white canvas presence"
+          },
+          "correct_logo": {
+            "passed": true,
+            "detail": "Logo asset verified (logo.png) and rendered in header"
+          },
+          "readable_text": {
+            "passed": true,
+            "detail": "Headline length=25 chars, clean typography"
+          },
+          "valid_chess_content": {
+            "passed": true,
+            "detail": "Verified via python-chess & Stockfish"
+          },
+          "correct_caption": {
+            "passed": true,
+            "detail": "602 chars, 6 hashtags, unique=True"
+          },
+          "no_duplicate_content": {
+            "passed": true,
+            "detail": "Unique topic/content hash"
+          },
+          "correct_template": {
+            "passed": true,
+            "detail": "Template T04 matches category chess_facts"
+          },
+          "proper_cta": {
+            "passed": true,
+            "detail": "CTA='Inspire curious young minds — Book a Free Trial Class at morphychessacademy.com!', no fabricated claims"
+          },
+          "image_quality": {
+            "passed": true,
+            "detail": "JPEG size=378141 bytes (<= 8MB Meta limit)"
+          }
+        },
+        "failures": []
+      },
+      "status": "ready_to_publish",
+      "generation_source": "verified_curriculum",
+      "content_hash": "826e803683312a988cdcaa299be4513d7d6a484c721cec3bd817189a458e8c28",
+      "caption_hash": "0e07c5c158106963d4f19807526d03ad75790eef64489ec67451398ace87e87c",
+      "created_at_utc": "2026-12-11T14:12:39.323769+00:00",
+      "created_at_ist": "2026-12-11T19:42:39.323769+05:30",
+      "created_date_ist": "2026-12-11",
+      "ig_media_id": null,
+      "ig_permalink": null
+    },
+    {
       "post_uid": "36d000853912",
       "category": "chess_tips",
       "template_code": "T03",
