@@ -25,7 +25,7 @@
       ],
       "hashtags_text": "#MorphyChessAcademy #ChessPuzzle #ChessForKids #LearnChess #ThinkPlanMove #ChessChallenge",
       "image_repo_path": "generated/posts/2026-12/20261212_dbbde00973f4_T14.jpg",
-      "image_public_url": null,
+      "image_public_url": "https://res.cloudinary.com/f26abjgz/image/upload/v1797083582/morphy_chess_posts/dbbde00973f4.jpg",
       "chess_verification": {
         "fen": "4r1k1/5ppp/8/8/8/8/5PPP/6K1 b - - 0 1",
         "side_to_move": "Black",
@@ -94,15 +94,15 @@
         },
         "failures": []
       },
-      "status": "ready_to_publish",
+      "status": "published",
       "generation_source": "verified_curriculum",
       "content_hash": "6421570f8a186860114173b9acce5635b0c4f22e4a7e8aab5c7049a860408b34",
       "caption_hash": "14f1c6c22b1caa9682fc9bfc3cb920681afb7df5734827df940f9688a8da5d95",
       "created_at_utc": "2026-12-12T13:52:49.459284+00:00",
       "created_at_ist": "2026-12-12T19:22:49.459284+05:30",
       "created_date_ist": "2026-12-12",
-      "ig_media_id": null,
-      "ig_permalink": null
+      "ig_media_id": "18123128846045382",
+      "ig_permalink": "https://www.instagram.com/p/Dg2dKBPjtnB/"
     },
     {
       "post_uid": "c7836da97be1",

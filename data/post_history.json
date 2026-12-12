@@ -1,6 +1,22 @@
 {
   "publications": [
     {
+      "post_uid": "dbbde00973f4",
+      "category": "chess_challenge",
+      "template_code": "T14",
+      "headline": "Black to Play — Find the Mate!",
+      "api_mode": "facebook_login",
+      "host_mode": "cloudinary",
+      "image_public_url": "https://res.cloudinary.com/f26abjgz/image/upload/v1797083582/morphy_chess_posts/dbbde00973f4.jpg",
+      "container_id": "17980464209998070",
+      "ig_media_id": "18123128846045382",
+      "permalink": "https://www.instagram.com/p/Dg2dKBPjtnB/",
+      "status": "published",
+      "published_at_utc": "2026-12-12T13:53:13.228067+00:00",
+      "attempted_at_utc": "2026-12-12T13:53:13.228067+00:00",
+      "error_message": null
+    },
+    {
       "post_uid": "c7836da97be1",
       "category": "chess_facts",
       "template_code": "T04",
