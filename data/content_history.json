@@ -25,7 +25,7 @@
       ],
       "hashtags_text": "#MorphyChessAcademy #GrowthMindset #StrategicThinking #BuildBetterThinkers #ChessQuotes #ChessWisdom",
       "image_repo_path": "generated/posts/2026-12/20261213_63731899d35e_T02.jpg",
-      "image_public_url": null,
+      "image_public_url": "https://res.cloudinary.com/f26abjgz/image/upload/v1797170178/morphy_chess_posts/63731899d35e.jpg",
       "chess_verification": null,
       "quality_report": {
         "passed": true,
@@ -74,15 +74,15 @@
         },
         "failures": []
       },
-      "status": "ready_to_publish",
+      "status": "published",
       "generation_source": "verified_curriculum",
       "content_hash": "9f5d33e763f61d1859d61c806be3411c377ea42355dd6f205501334ec9437762",
       "caption_hash": "bc32b054e4b5cc7a0ada97b2ea3be0ba839029638c9d21421f53e67cf289c25a",
       "created_at_utc": "2026-12-13T13:56:05.389173+00:00",
       "created_at_ist": "2026-12-13T19:26:05.389173+05:30",
       "created_date_ist": "2026-12-13",
-      "ig_media_id": null,
-      "ig_permalink": null
+      "ig_media_id": "18349854352262014",
+      "ig_permalink": "https://www.instagram.com/p/Dg5CU0ViUn9/"
     },
     {
       "post_uid": "dbbde00973f4",

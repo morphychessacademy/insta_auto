@@ -1,6 +1,17 @@
 {
   "entries": [
     {
+      "timestamp_utc": "2026-12-13T13:56:33.117649+00:00",
+      "level": "INFO",
+      "stage": "instagram_publish",
+      "post_uid": "63731899d35e",
+      "message": "Published 63731899d35e to Instagram (ig_media_id=18349854352262014)",
+      "details": {
+        "permalink": "https://www.instagram.com/p/Dg5CU0ViUn9/",
+        "host_mode": "cloudinary"
+      }
+    },
+    {
       "timestamp_utc": "2026-12-13T13:56:15.795454+00:00",
       "level": "INFO",
       "stage": "content_generation",
