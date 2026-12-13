@@ -1,6 +1,90 @@
 {
   "posts": [
     {
+      "post_uid": "63731899d35e",
+      "category": "chess_quotes",
+      "template_code": "T02",
+      "template_name": "Chess Quotes",
+      "topic_key": "quote_lasker_better_move",
+      "headline": "When you see a good move, look for a better one.",
+      "subheadline": "— Emanuel Lasker",
+      "caption": "✨ \"When you see a good move, look for a better one.\" — Emanuel Lasker\n\nPausing for 10 extra seconds teaches young players patience, calculation, and impulse control.\n\nWhich chess habit has helped your child most — patience, focus, or resilience?\n\nStart your child's chess journey — Book a Free Trial Class at morphychessacademy.com!\n\n#MorphyChessAcademy #GrowthMindset #StrategicThinking #BuildBetterThinkers #ChessQuotes #ChessWisdom",
+      "caption_parts": {
+        "hook": "✨ \"When you see a good move, look for a better one.\" — Emanuel Lasker",
+        "message": "Pausing for 10 extra seconds teaches young players patience, calculation, and impulse control.",
+        "question": "Which chess habit has helped your child most — patience, focus, or resilience?",
+        "cta": "Start your child's chess journey — Book a Free Trial Class at morphychessacademy.com!"
+      },
+      "hashtags": [
+        "#MorphyChessAcademy",
+        "#GrowthMindset",
+        "#StrategicThinking",
+        "#BuildBetterThinkers",
+        "#ChessQuotes",
+        "#ChessWisdom"
+      ],
+      "hashtags_text": "#MorphyChessAcademy #GrowthMindset #StrategicThinking #BuildBetterThinkers #ChessQuotes #ChessWisdom",
+      "image_repo_path": "generated/posts/2026-12/20261213_63731899d35e_T02.jpg",
+      "image_public_url": null,
+      "chess_verification": null,
+      "quality_report": {
+        "passed": true,
+        "score": 100,
+        "checks": {
+          "correct_image_dimensions": {
+            "passed": true,
+            "detail": "(1080, 1350) format=JPEG (expected 1080x1350 JPEG)"
+          },
+          "correct_brand_colors": {
+            "passed": true,
+            "detail": "Verified navy, gold/yellow, and clean white canvas presence"
+          },
+          "correct_logo": {
+            "passed": true,
+            "detail": "Logo asset verified (logo.png) and rendered in header"
+          },
+          "readable_text": {
+            "passed": true,
+            "detail": "Headline length=48 chars, clean typography"
+          },
+          "valid_chess_content": {
+            "passed": true,
+            "detail": "Verified via python-chess & Stockfish"
+          },
+          "correct_caption": {
+            "passed": true,
+            "detail": "434 chars, 6 hashtags, unique=True"
+          },
+          "no_duplicate_content": {
+            "passed": true,
+            "detail": "Unique topic/content hash"
+          },
+          "correct_template": {
+            "passed": true,
+            "detail": "Template T02 matches category chess_quotes"
+          },
+          "proper_cta": {
+            "passed": true,
+            "detail": "CTA='Start your child's chess journey — Book a Free Trial Class at morphychessacademy.com!', no fabricated claims"
+          },
+          "image_quality": {
+            "passed": true,
+            "detail": "JPEG size=335436 bytes (<= 8MB Meta limit)"
+          }
+        },
+        "failures": []
+      },
+      "status": "ready_to_publish",
+      "generation_source": "verified_curriculum",
+      "content_hash": "9f5d33e763f61d1859d61c806be3411c377ea42355dd6f205501334ec9437762",
+      "caption_hash": "bc32b054e4b5cc7a0ada97b2ea3be0ba839029638c9d21421f53e67cf289c25a",
+      "created_at_utc": "2026-12-13T13:56:05.389173+00:00",
+      "created_at_ist": "2026-12-13T19:26:05.389173+05:30",
+      "created_date_ist": "2026-12-13",
+      "ig_media_id": null,
+      "ig_permalink": null
+    },
+    {
       "post_uid": "dbbde00973f4",
       "category": "chess_challenge",
       "template_code": "T14",
