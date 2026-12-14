@@ -1,6 +1,22 @@
 {
   "publications": [
     {
+      "post_uid": "b4ad8fdd365f",
+      "category": "whats_your_move",
+      "template_code": "T01",
+      "headline": "What's Your Move?",
+      "api_mode": "facebook_login",
+      "host_mode": "cloudinary",
+      "image_public_url": "https://res.cloudinary.com/f26abjgz/image/upload/v1797266133/morphy_chess_posts/b4ad8fdd365f.jpg",
+      "container_id": "17980884662998070",
+      "ig_media_id": "18151194151582384",
+      "permalink": "https://www.instagram.com/p/Dg75s91FGd7/",
+      "status": "published",
+      "published_at_utc": "2026-12-14T16:38:50.186999+00:00",
+      "attempted_at_utc": "2026-12-14T16:38:50.186999+00:00",
+      "error_message": null
+    },
+    {
       "post_uid": "63731899d35e",
       "category": "chess_quotes",
       "template_code": "T02",
