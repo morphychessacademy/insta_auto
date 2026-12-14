@@ -1,6 +1,108 @@
 {
   "posts": [
     {
+      "post_uid": "b4ad8fdd365f",
+      "category": "whats_your_move",
+      "template_code": "T01",
+      "template_name": "What's Your Move? / Chess Puzzle",
+      "topic_key": "puzzle_knight_captures_queen",
+      "headline": "What's Your Move?",
+      "subheadline": "Find the best move for White!",
+      "caption": "♟️ Tactical Capture Challenge! White to move — can you spot the best move?\n\nTrain pattern recognition, patience, and calculation.\n💡 Solution Check: Nxd5 — White wins the Black Queen immediately with Nxd5! Always check for undefended pieces.\n\nWhat move would you play here for White? Drop your answer below! 👇\n\nBook a Free Trial Class at morphychessacademy.com to sharpen tactical vision!\n\n#MorphyChessAcademy #ChessPuzzle #ChessTactics #ChessForKids #LearnChess #ChessTraining",
+      "caption_parts": {
+        "hook": "♟️ Tactical Capture Challenge! White to move — can you spot the best move?",
+        "message": "Train pattern recognition, patience, and calculation.\n💡 Solution Check: Nxd5 — White wins the Black Queen immediately with Nxd5! Always check for undefended pieces.",
+        "question": "What move would you play here for White? Drop your answer below! 👇",
+        "cta": "Book a Free Trial Class at morphychessacademy.com to sharpen tactical vision!"
+      },
+      "hashtags": [
+        "#MorphyChessAcademy",
+        "#ChessPuzzle",
+        "#ChessTactics",
+        "#ChessForKids",
+        "#LearnChess",
+        "#ChessTraining"
+      ],
+      "hashtags_text": "#MorphyChessAcademy #ChessPuzzle #ChessTactics #ChessForKids #LearnChess #ChessTraining",
+      "image_repo_path": "generated/posts/2026-12/20261214_b4ad8fdd365f_T01.jpg",
+      "image_public_url": null,
+      "chess_verification": {
+        "fen": "4k3/8/8/3q4/8/2N5/8/4K3 w - - 0 1",
+        "side_to_move": "White",
+        "difficulty": "Medium",
+        "theme": "Tactical Capture",
+        "best_move_uci": "c3d5",
+        "best_move_san": "Nxd5",
+        "pv_san": [
+          "Nxd5",
+          "Kd7",
+          "Kf2",
+          "Kd6",
+          "Ne3",
+          "Ke5"
+        ],
+        "eval_cp": 14,
+        "mate_in": null,
+        "engine": "Stockfish 17.1"
+      },
+      "quality_report": {
+        "passed": true,
+        "score": 100,
+        "checks": {
+          "correct_image_dimensions": {
+            "passed": true,
+            "detail": "(1080, 1350) format=JPEG (expected 1080x1350 JPEG)"
+          },
+          "correct_brand_colors": {
+            "passed": true,
+            "detail": "Verified navy, gold/yellow, and clean white canvas presence"
+          },
+          "correct_logo": {
+            "passed": true,
+            "detail": "Logo asset verified (logo.png) and rendered in header"
+          },
+          "readable_text": {
+            "passed": true,
+            "detail": "Headline length=17 chars, clean typography"
+          },
+          "valid_chess_content": {
+            "passed": true,
+            "detail": "Verified via python-chess & Stockfish"
+          },
+          "correct_caption": {
+            "passed": true,
+            "detail": "476 chars, 6 hashtags, unique=True"
+          },
+          "no_duplicate_content": {
+            "passed": true,
+            "detail": "Unique topic/content hash"
+          },
+          "correct_template": {
+            "passed": true,
+            "detail": "Template T01 matches category whats_your_move"
+          },
+          "proper_cta": {
+            "passed": true,
+            "detail": "CTA='Book a Free Trial Class at morphychessacademy.com to sharpen tactical vision!', no fabricated claims"
+          },
+          "image_quality": {
+            "passed": true,
+            "detail": "JPEG size=250043 bytes (<= 8MB Meta limit)"
+          }
+        },
+        "failures": []
+      },
+      "status": "ready_to_publish",
+      "generation_source": "verified_curriculum",
+      "content_hash": "a634351f43571b1b99cff59e18f54fcfc482a051b74731e973c5f30f915d17e3",
+      "caption_hash": "ded7e98d6ab16affaab77402ba99f0a9bf957e83e40dca34ff5f346665e54153",
+      "created_at_utc": "2026-12-14T16:35:19.384561+00:00",
+      "created_at_ist": "2026-12-14T22:05:19.384561+05:30",
+      "created_date_ist": "2026-12-14",
+      "ig_media_id": null,
+      "ig_permalink": null
+    },
+    {
       "post_uid": "6fce82d1b422",
       "category": "chess_facts",
       "template_code": "T04",
