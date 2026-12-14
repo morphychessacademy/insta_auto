@@ -1,6 +1,149 @@
 {
   "entries": [
     {
+      "timestamp_utc": "2026-12-14T14:43:14.478918+00:00",
+      "level": "ERROR",
+      "stage": "content_generation",
+      "post_uid": "b28ca13b1e8b",
+      "message": "Generated T09 post 'Win Material Using a Pin!' (b28ca13b1e8b) — QA 90/100",
+      "details": {
+        "category": "tactical_puzzle",
+        "source": "verified_curriculum",
+        "failures": [
+          "Duplicate post content detected."
+        ]
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-14T14:43:00.248156+00:00",
+      "level": "WARNING",
+      "stage": "gemini_api",
+      "post_uid": null,
+      "message": "Gemini free-tier polish skipped (fallback to verified curriculum): 404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-started).', 'status': 'NOT_FOUND'}}",
+      "details": {}
+    },
+    {
+      "timestamp_utc": "2026-12-13T13:56:33.117649+00:00",
+      "level": "INFO",
+      "stage": "instagram_publish",
+      "post_uid": "63731899d35e",
+      "message": "Published 63731899d35e to Instagram (ig_media_id=18349854352262014)",
+      "details": {
+        "permalink": "https://www.instagram.com/p/Dg5CU0ViUn9/",
+        "host_mode": "cloudinary"
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-13T13:56:15.795454+00:00",
+      "level": "INFO",
+      "stage": "content_generation",
+      "post_uid": "63731899d35e",
+      "message": "Generated T02 post 'When you see a good move, look for a better one.' (63731899d35e) — QA 100/100",
+      "details": {
+        "category": "chess_quotes",
+        "source": "verified_curriculum",
+        "failures": []
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-13T13:56:05.386620+00:00",
+      "level": "WARNING",
+      "stage": "gemini_api",
+      "post_uid": null,
+      "message": "Gemini free-tier polish skipped (fallback to verified curriculum): 404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-started).', 'status': 'NOT_FOUND'}}",
+      "details": {}
+    },
+    {
+      "timestamp_utc": "2026-12-12T13:53:13.239977+00:00",
+      "level": "INFO",
+      "stage": "instagram_publish",
+      "post_uid": "dbbde00973f4",
+      "message": "Published dbbde00973f4 to Instagram (ig_media_id=18123128846045382)",
+      "details": {
+        "permalink": "https://www.instagram.com/p/Dg2dKBPjtnB/",
+        "host_mode": "cloudinary"
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-12T13:52:59.498394+00:00",
+      "level": "INFO",
+      "stage": "content_generation",
+      "post_uid": "dbbde00973f4",
+      "message": "Generated T14 post 'Black to Play — Find the Mate!' (dbbde00973f4) — QA 100/100",
+      "details": {
+        "category": "chess_challenge",
+        "source": "verified_curriculum",
+        "failures": []
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-12T13:52:49.458099+00:00",
+      "level": "WARNING",
+      "stage": "gemini_api",
+      "post_uid": null,
+      "message": "Gemini free-tier polish skipped (fallback to verified curriculum): 404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-started).', 'status': 'NOT_FOUND'}}",
+      "details": {}
+    },
+    {
+      "timestamp_utc": "2026-12-11T14:13:12.959005+00:00",
+      "level": "INFO",
+      "stage": "instagram_publish",
+      "post_uid": "c7836da97be1",
+      "message": "Published c7836da97be1 to Instagram (ig_media_id=18150422719598380)",
+      "details": {
+        "permalink": "https://www.instagram.com/p/Dgz6pzHDlTV/",
+        "host_mode": "cloudinary"
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-11T14:12:59.968366+00:00",
+      "level": "INFO",
+      "stage": "content_generation",
+      "post_uid": "c7836da97be1",
+      "message": "Generated T04 post 'What Does Checkmate Mean?' (c7836da97be1) — QA 100/100",
+      "details": {
+        "category": "chess_facts",
+        "source": "verified_curriculum",
+        "failures": []
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-11T14:12:39.320864+00:00",
+      "level": "WARNING",
+      "stage": "gemini_api",
+      "post_uid": null,
+      "message": "Gemini free-tier polish skipped (fallback to verified curriculum): 404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-started).', 'status': 'NOT_FOUND'}}",
+      "details": {}
+    },
+    {
+      "timestamp_utc": "2026-12-10T14:27:22.435996+00:00",
+      "level": "ERROR",
+      "stage": "instagram_publish",
+      "post_uid": "36d000853912",
+      "message": "Publish failed for 36d000853912: Container creation failed (400): {\"error\":{\"message\":\"Error validating access token: Session has expired on Wednesday, 09-Dec-26 13:00:00 PST. The current time is Thursday, 10-Dec-26 06:27:22 PST.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":463,\"fbtrace_id\":\"AnhT3B7WCRnfxJOG-VbIISe\"}}",
+      "details": {}
+    },
+    {
+      "timestamp_utc": "2026-12-09T20:41:22.992167+00:00",
+      "level": "INFO",
+      "stage": "content_generation",
+      "post_uid": "36d000853912",
+      "message": "Generated T03 post 'Develop Your Pieces!' (36d000853912) — QA 100/100",
+      "details": {
+        "category": "chess_tips",
+        "source": "verified_curriculum",
+        "failures": []
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-09T20:40:45.978005+00:00",
+      "level": "WARNING",
+      "stage": "gemini_api",
+      "post_uid": null,
+      "message": "Gemini free-tier polish skipped (fallback to verified curriculum): 404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-started).', 'status': 'NOT_FOUND'}}",
+      "details": {}
+    },
+    {
       "timestamp_utc": "2026-12-09T20:30:36.090212+00:00",
       "level": "INFO",
       "stage": "instagram_publish",

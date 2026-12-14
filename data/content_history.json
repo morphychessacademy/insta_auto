@@ -1,6 +1,465 @@
 {
   "posts": [
     {
+      "post_uid": "b28ca13b1e8b",
+      "category": "tactical_puzzle",
+      "template_code": "T09",
+      "template_name": "Tactical Puzzle",
+      "topic_key": "tactic_windmill_pin_bishop",
+      "headline": "Win Material Using a Pin!",
+      "subheadline": "Notice the Bishop on the a2–g8 diagonal! What is White's cleanest win?",
+      "caption": "⚡ Tactical Puzzle (Pin & Win): Win Material Using a Pin!\n\nNotice the Bishop on the a2–g8 diagonal! What is White's cleanest win?\n\n💡 Verified Solution: Bxe6 — Bxe6 wins the Queen right away — the Black King behind it cannot prevent the capture!\n\nCan you calculate White's winning shot? Drop your move below!\n\nPractice tactical puzzles live with FIDE-certified coaches at morphychessacademy.com!\n\n#MorphyChessAcademy #CalculateAhead #DailyChess #ChessTactics #ChessPuzzle #TacticalVision",
+      "caption_parts": {
+        "hook": "⚡ Tactical Puzzle (Pin & Win): Win Material Using a Pin!",
+        "message": "Notice the Bishop on the a2–g8 diagonal! What is White's cleanest win?\n\n💡 Verified Solution: Bxe6 — Bxe6 wins the Queen right away — the Black King behind it cannot prevent the capture!",
+        "question": "Can you calculate White's winning shot? Drop your move below!",
+        "cta": "Practice tactical puzzles live with FIDE-certified coaches at morphychessacademy.com!"
+      },
+      "hashtags": [
+        "#MorphyChessAcademy",
+        "#CalculateAhead",
+        "#DailyChess",
+        "#ChessTactics",
+        "#ChessPuzzle",
+        "#TacticalVision"
+      ],
+      "hashtags_text": "#MorphyChessAcademy #CalculateAhead #DailyChess #ChessTactics #ChessPuzzle #TacticalVision",
+      "image_repo_path": "generated/posts/2026-12/20261214_b28ca13b1e8b_T09.jpg",
+      "image_public_url": null,
+      "chess_verification": {
+        "fen": "4k3/8/4q3/8/8/1B6/8/4K3 w - - 0 1",
+        "side_to_move": "White",
+        "theme": "Pin & Win",
+        "best_move_uci": "b3e6",
+        "best_move_san": "Bxe6",
+        "pv_san": [
+          "Bxe6",
+          "Ke7",
+          "Bf5",
+          "Kf6",
+          "Bh7",
+          "Kg5"
+        ],
+        "eval_cp": 0,
+        "mate_in": null,
+        "engine": "Stockfish 17.1"
+      },
+      "quality_report": {
+        "passed": false,
+        "score": 90,
+        "checks": {
+          "correct_image_dimensions": {
+            "passed": true,
+            "detail": "(1080, 1350) format=JPEG (expected 1080x1350 JPEG)"
+          },
+          "correct_brand_colors": {
+            "passed": true,
+            "detail": "Verified navy, gold/yellow, and clean white canvas presence"
+          },
+          "correct_logo": {
+            "passed": true,
+            "detail": "Logo asset verified (logo.png) and rendered in header"
+          },
+          "readable_text": {
+            "passed": true,
+            "detail": "Headline length=25 chars, clean typography"
+          },
+          "valid_chess_content": {
+            "passed": true,
+            "detail": "Verified via python-chess & Stockfish"
+          },
+          "correct_caption": {
+            "passed": true,
+            "detail": "485 chars, 6 hashtags, unique=True"
+          },
+          "no_duplicate_content": {
+            "passed": false,
+            "detail": "Duplicate content detected"
+          },
+          "correct_template": {
+            "passed": true,
+            "detail": "Template T09 matches category tactical_puzzle"
+          },
+          "proper_cta": {
+            "passed": true,
+            "detail": "CTA='Practice tactical puzzles live with FIDE-certified coaches at morphychessacademy.com!', no fabricated claims"
+          },
+          "image_quality": {
+            "passed": true,
+            "detail": "JPEG size=241442 bytes (<= 8MB Meta limit)"
+          }
+        },
+        "failures": [
+          "Duplicate post content detected."
+        ]
+      },
+      "status": "failed",
+      "generation_source": "verified_curriculum",
+      "content_hash": "e696573506a126c9965223527f0d12ff1622f489d2db8b4d891ab5d1556d3cb0",
+      "caption_hash": "3cc2f8a6b1b077e85be8f4db367cac7c5285182415b9575cbf878c3e56e355c8",
+      "created_at_utc": "2026-12-14T14:43:00.248889+00:00",
+      "created_at_ist": "2026-12-14T20:13:00.248889+05:30",
+      "created_date_ist": "2026-12-14",
+      "ig_media_id": null,
+      "ig_permalink": null
+    },
+    {
+      "post_uid": "63731899d35e",
+      "category": "chess_quotes",
+      "template_code": "T02",
+      "template_name": "Chess Quotes",
+      "topic_key": "quote_lasker_better_move",
+      "headline": "When you see a good move, look for a better one.",
+      "subheadline": "— Emanuel Lasker",
+      "caption": "✨ \"When you see a good move, look for a better one.\" — Emanuel Lasker\n\nPausing for 10 extra seconds teaches young players patience, calculation, and impulse control.\n\nWhich chess habit has helped your child most — patience, focus, or resilience?\n\nStart your child's chess journey — Book a Free Trial Class at morphychessacademy.com!\n\n#MorphyChessAcademy #GrowthMindset #StrategicThinking #BuildBetterThinkers #ChessQuotes #ChessWisdom",
+      "caption_parts": {
+        "hook": "✨ \"When you see a good move, look for a better one.\" — Emanuel Lasker",
+        "message": "Pausing for 10 extra seconds teaches young players patience, calculation, and impulse control.",
+        "question": "Which chess habit has helped your child most — patience, focus, or resilience?",
+        "cta": "Start your child's chess journey — Book a Free Trial Class at morphychessacademy.com!"
+      },
+      "hashtags": [
+        "#MorphyChessAcademy",
+        "#GrowthMindset",
+        "#StrategicThinking",
+        "#BuildBetterThinkers",
+        "#ChessQuotes",
+        "#ChessWisdom"
+      ],
+      "hashtags_text": "#MorphyChessAcademy #GrowthMindset #StrategicThinking #BuildBetterThinkers #ChessQuotes #ChessWisdom",
+      "image_repo_path": "generated/posts/2026-12/20261213_63731899d35e_T02.jpg",
+      "image_public_url": "https://res.cloudinary.com/f26abjgz/image/upload/v1797170178/morphy_chess_posts/63731899d35e.jpg",
+      "chess_verification": null,
+      "quality_report": {
+        "passed": true,
+        "score": 100,
+        "checks": {
+          "correct_image_dimensions": {
+            "passed": true,
+            "detail": "(1080, 1350) format=JPEG (expected 1080x1350 JPEG)"
+          },
+          "correct_brand_colors": {
+            "passed": true,
+            "detail": "Verified navy, gold/yellow, and clean white canvas presence"
+          },
+          "correct_logo": {
+            "passed": true,
+            "detail": "Logo asset verified (logo.png) and rendered in header"
+          },
+          "readable_text": {
+            "passed": true,
+            "detail": "Headline length=48 chars, clean typography"
+          },
+          "valid_chess_content": {
+            "passed": true,
+            "detail": "Verified via python-chess & Stockfish"
+          },
+          "correct_caption": {
+            "passed": true,
+            "detail": "434 chars, 6 hashtags, unique=True"
+          },
+          "no_duplicate_content": {
+            "passed": true,
+            "detail": "Unique topic/content hash"
+          },
+          "correct_template": {
+            "passed": true,
+            "detail": "Template T02 matches category chess_quotes"
+          },
+          "proper_cta": {
+            "passed": true,
+            "detail": "CTA='Start your child's chess journey — Book a Free Trial Class at morphychessacademy.com!', no fabricated claims"
+          },
+          "image_quality": {
+            "passed": true,
+            "detail": "JPEG size=335436 bytes (<= 8MB Meta limit)"
+          }
+        },
+        "failures": []
+      },
+      "status": "published",
+      "generation_source": "verified_curriculum",
+      "content_hash": "9f5d33e763f61d1859d61c806be3411c377ea42355dd6f205501334ec9437762",
+      "caption_hash": "bc32b054e4b5cc7a0ada97b2ea3be0ba839029638c9d21421f53e67cf289c25a",
+      "created_at_utc": "2026-12-13T13:56:05.389173+00:00",
+      "created_at_ist": "2026-12-13T19:26:05.389173+05:30",
+      "created_date_ist": "2026-12-13",
+      "ig_media_id": "18349854352262014",
+      "ig_permalink": "https://www.instagram.com/p/Dg5CU0ViUn9/"
+    },
+    {
+      "post_uid": "dbbde00973f4",
+      "category": "chess_challenge",
+      "template_code": "T14",
+      "template_name": "Chess Challenge",
+      "topic_key": "challenge_black_rook_mate",
+      "headline": "Black to Play — Find the Mate!",
+      "subheadline": "Tactical Challenge — Black to move!",
+      "caption": "🎯 Tactical Challenge: Black to play — A, B, or C?\n\nOptions: A) Kf8 | B) Re1 | C) Re2\n\n💡 Answer: B) Re1# — Re1# delivers checkmate right away on the 1st rank!\n\nDrop A, B, or C in the comments before peeking at the answer! 👇\n\nChallenge your mind every day — Book a Free Trial Class at morphychessacademy.com!\n\n#MorphyChessAcademy #ChessPuzzle #ChessForKids #LearnChess #ThinkPlanMove #ChessChallenge",
+      "caption_parts": {
+        "hook": "🎯 Tactical Challenge: Black to play — A, B, or C?",
+        "message": "Options: A) Kf8 | B) Re1 | C) Re2\n\n💡 Answer: B) Re1# — Re1# delivers checkmate right away on the 1st rank!",
+        "question": "Drop A, B, or C in the comments before peeking at the answer! 👇",
+        "cta": "Challenge your mind every day — Book a Free Trial Class at morphychessacademy.com!"
+      },
+      "hashtags": [
+        "#MorphyChessAcademy",
+        "#ChessPuzzle",
+        "#ChessForKids",
+        "#LearnChess",
+        "#ThinkPlanMove",
+        "#ChessChallenge"
+      ],
+      "hashtags_text": "#MorphyChessAcademy #ChessPuzzle #ChessForKids #LearnChess #ThinkPlanMove #ChessChallenge",
+      "image_repo_path": "generated/posts/2026-12/20261212_dbbde00973f4_T14.jpg",
+      "image_public_url": "https://res.cloudinary.com/f26abjgz/image/upload/v1797083582/morphy_chess_posts/dbbde00973f4.jpg",
+      "chess_verification": {
+        "fen": "4r1k1/5ppp/8/8/8/8/5PPP/6K1 b - - 0 1",
+        "side_to_move": "Black",
+        "best_move_san": "Re1#",
+        "correct_option": "B",
+        "options": [
+          {
+            "label": "A",
+            "move_san": "Kf8"
+          },
+          {
+            "label": "B",
+            "move_san": "Re1"
+          },
+          {
+            "label": "C",
+            "move_san": "Re2"
+          }
+        ],
+        "engine": "Stockfish 17.1"
+      },
+      "quality_report": {
+        "passed": true,
+        "score": 100,
+        "checks": {
+          "correct_image_dimensions": {
+            "passed": true,
+            "detail": "(1080, 1350) format=JPEG (expected 1080x1350 JPEG)"
+          },
+          "correct_brand_colors": {
+            "passed": true,
+            "detail": "Verified navy, gold/yellow, and clean white canvas presence"
+          },
+          "correct_logo": {
+            "passed": true,
+            "detail": "Logo asset verified (logo.png) and rendered in header"
+          },
+          "readable_text": {
+            "passed": true,
+            "detail": "Headline length=30 chars, clean typography"
+          },
+          "valid_chess_content": {
+            "passed": true,
+            "detail": "Verified via python-chess & Stockfish"
+          },
+          "correct_caption": {
+            "passed": true,
+            "detail": "397 chars, 6 hashtags, unique=True"
+          },
+          "no_duplicate_content": {
+            "passed": true,
+            "detail": "Unique topic/content hash"
+          },
+          "correct_template": {
+            "passed": true,
+            "detail": "Template T14 matches category chess_challenge"
+          },
+          "proper_cta": {
+            "passed": true,
+            "detail": "CTA='Challenge your mind every day — Book a Free Trial Class at morphychessacademy.com!', no fabricated claims"
+          },
+          "image_quality": {
+            "passed": true,
+            "detail": "JPEG size=239781 bytes (<= 8MB Meta limit)"
+          }
+        },
+        "failures": []
+      },
+      "status": "published",
+      "generation_source": "verified_curriculum",
+      "content_hash": "6421570f8a186860114173b9acce5635b0c4f22e4a7e8aab5c7049a860408b34",
+      "caption_hash": "14f1c6c22b1caa9682fc9bfc3cb920681afb7df5734827df940f9688a8da5d95",
+      "created_at_utc": "2026-12-12T13:52:49.459284+00:00",
+      "created_at_ist": "2026-12-12T19:22:49.459284+05:30",
+      "created_date_ist": "2026-12-12",
+      "ig_media_id": "18123128846045382",
+      "ig_permalink": "https://www.instagram.com/p/Dg2dKBPjtnB/"
+    },
+    {
+      "post_uid": "c7836da97be1",
+      "category": "chess_facts",
+      "template_code": "T04",
+      "template_name": "Chess Facts",
+      "topic_key": "fact_checkmate_persian",
+      "headline": "What Does Checkmate Mean?",
+      "subheadline": "The word 'Checkmate' comes from the Persian phrase 'Shah Mat', which translates to 'the King is helpless' or 'ambushed.'",
+      "caption": "🧠 Chess Fact: What Does Checkmate Mean?\n\nThe word 'Checkmate' comes from the Persian phrase 'Shah Mat', which translates to 'the King is helpless' or 'ambushed.'\n\n• A King is never captured in chess — it is checkmated.\n• Checkmate means the King is in check with zero legal escapes.\n• If the King is NOT in check and has no legal moves, it's a Stalemate draw!\n\nDid you already know this chess fact, or was it something new today?\n\nInspire curious young minds — Book a Free Trial Class at morphychessacademy.com!\n\n#MorphyChessAcademy #DidYouKnow #ChessKnowledge #ChessForKids #LearnChess #ChessEducation",
+      "caption_parts": {
+        "hook": "🧠 Chess Fact: What Does Checkmate Mean?",
+        "message": "The word 'Checkmate' comes from the Persian phrase 'Shah Mat', which translates to 'the King is helpless' or 'ambushed.'\n\n• A King is never captured in chess — it is checkmated.\n• Checkmate means the King is in check with zero legal escapes.\n• If the King is NOT in check and has no legal moves, it's a Stalemate draw!",
+        "question": "Did you already know this chess fact, or was it something new today?",
+        "cta": "Inspire curious young minds — Book a Free Trial Class at morphychessacademy.com!"
+      },
+      "hashtags": [
+        "#MorphyChessAcademy",
+        "#DidYouKnow",
+        "#ChessKnowledge",
+        "#ChessForKids",
+        "#LearnChess",
+        "#ChessEducation"
+      ],
+      "hashtags_text": "#MorphyChessAcademy #DidYouKnow #ChessKnowledge #ChessForKids #LearnChess #ChessEducation",
+      "image_repo_path": "generated/posts/2026-12/20261211_c7836da97be1_T04.jpg",
+      "image_public_url": "https://res.cloudinary.com/f26abjgz/image/upload/v1796998382/morphy_chess_posts/c7836da97be1.jpg",
+      "chess_verification": null,
+      "quality_report": {
+        "passed": true,
+        "score": 100,
+        "checks": {
+          "correct_image_dimensions": {
+            "passed": true,
+            "detail": "(1080, 1350) format=JPEG (expected 1080x1350 JPEG)"
+          },
+          "correct_brand_colors": {
+            "passed": true,
+            "detail": "Verified navy, gold/yellow, and clean white canvas presence"
+          },
+          "correct_logo": {
+            "passed": true,
+            "detail": "Logo asset verified (logo.png) and rendered in header"
+          },
+          "readable_text": {
+            "passed": true,
+            "detail": "Headline length=25 chars, clean typography"
+          },
+          "valid_chess_content": {
+            "passed": true,
+            "detail": "Verified via python-chess & Stockfish"
+          },
+          "correct_caption": {
+            "passed": true,
+            "detail": "602 chars, 6 hashtags, unique=True"
+          },
+          "no_duplicate_content": {
+            "passed": true,
+            "detail": "Unique topic/content hash"
+          },
+          "correct_template": {
+            "passed": true,
+            "detail": "Template T04 matches category chess_facts"
+          },
+          "proper_cta": {
+            "passed": true,
+            "detail": "CTA='Inspire curious young minds — Book a Free Trial Class at morphychessacademy.com!', no fabricated claims"
+          },
+          "image_quality": {
+            "passed": true,
+            "detail": "JPEG size=378141 bytes (<= 8MB Meta limit)"
+          }
+        },
+        "failures": []
+      },
+      "status": "published",
+      "generation_source": "verified_curriculum",
+      "content_hash": "826e803683312a988cdcaa299be4513d7d6a484c721cec3bd817189a458e8c28",
+      "caption_hash": "0e07c5c158106963d4f19807526d03ad75790eef64489ec67451398ace87e87c",
+      "created_at_utc": "2026-12-11T14:12:39.323769+00:00",
+      "created_at_ist": "2026-12-11T19:42:39.323769+05:30",
+      "created_date_ist": "2026-12-11",
+      "ig_media_id": "18150422719598380",
+      "ig_permalink": "https://www.instagram.com/p/Dgz6pzHDlTV/"
+    },
+    {
+      "post_uid": "36d000853912",
+      "category": "chess_tips",
+      "template_code": "T03",
+      "template_name": "Chess Tips",
+      "topic_key": "tip_develop_knights_bishops",
+      "headline": "Develop Your Pieces!",
+      "subheadline": "Bring Knights and Bishops out toward the centre early so your whole team can join the game.",
+      "caption": "♟️ Chess Tip for Young Players: Develop Your Pieces!\n\nBring Knights and Bishops out toward the centre early so your whole team can join the game.\n\nQuick checklist:\n• Bring out Knights before Bishops in most openings.\n• Develop each minor piece once to an active square.\n• Keep your Queen safe until minor pieces are active.\n\nWhich of these opening habits does your child remember in every game?\n\nHelp your child master the fundamentals — Book a Free Trial Class at morphychessacademy.com!\n\n#MorphyChessAcademy #LearnChess #BeginnerChess #ChessForKids #ChessStrategy #ChessCoaching",
+      "caption_parts": {
+        "hook": "♟️ Chess Tip for Young Players: Develop Your Pieces!",
+        "message": "Bring Knights and Bishops out toward the centre early so your whole team can join the game.\n\nQuick checklist:\n• Bring out Knights before Bishops in most openings.\n• Develop each minor piece once to an active square.\n• Keep your Queen safe until minor pieces are active.",
+        "question": "Which of these opening habits does your child remember in every game?",
+        "cta": "Help your child master the fundamentals — Book a Free Trial Class at morphychessacademy.com!"
+      },
+      "hashtags": [
+        "#MorphyChessAcademy",
+        "#LearnChess",
+        "#BeginnerChess",
+        "#ChessForKids",
+        "#ChessStrategy",
+        "#ChessCoaching"
+      ],
+      "hashtags_text": "#MorphyChessAcademy #LearnChess #BeginnerChess #ChessForKids #ChessStrategy #ChessCoaching",
+      "image_repo_path": "generated/posts/2026-12/20261210_36d000853912_T03.jpg",
+      "image_public_url": "https://res.cloudinary.com/f26abjgz/image/upload/v1796848886/morphy_chess_posts/36d000853912.jpg",
+      "chess_verification": null,
+      "quality_report": {
+        "passed": true,
+        "score": 100,
+        "checks": {
+          "correct_image_dimensions": {
+            "passed": true,
+            "detail": "(1080, 1350) format=JPEG (expected 1080x1350 JPEG)"
+          },
+          "correct_brand_colors": {
+            "passed": true,
+            "detail": "Verified navy, gold/yellow, and clean white canvas presence"
+          },
+          "correct_logo": {
+            "passed": true,
+            "detail": "Logo asset verified (logo.png) and rendered in header"
+          },
+          "readable_text": {
+            "passed": true,
+            "detail": "Headline length=20 chars, clean typography"
+          },
+          "valid_chess_content": {
+            "passed": true,
+            "detail": "Verified via python-chess & Stockfish"
+          },
+          "correct_caption": {
+            "passed": true,
+            "detail": "580 chars, 6 hashtags, unique=True"
+          },
+          "no_duplicate_content": {
+            "passed": true,
+            "detail": "Unique topic/content hash"
+          },
+          "correct_template": {
+            "passed": true,
+            "detail": "Template T03 matches category chess_tips"
+          },
+          "proper_cta": {
+            "passed": true,
+            "detail": "CTA='Help your child master the fundamentals — Book a Free Trial Class at morphychessacademy.com!', no fabricated claims"
+          },
+          "image_quality": {
+            "passed": true,
+            "detail": "JPEG size=343941 bytes (<= 8MB Meta limit)"
+          }
+        },
+        "failures": []
+      },
+      "status": "failed",
+      "generation_source": "verified_curriculum",
+      "content_hash": "7b30a124ad65df318bc77b344806055ff96ed7b760e165d5ba85d8de0baa835d",
+      "caption_hash": "276a804fe491068399a49955328a6dfd892221d8ee1d581a5378efa04e3f4ab4",
+      "created_at_utc": "2026-12-09T20:40:45.979183+00:00",
+      "created_at_ist": "2026-12-10T02:10:45.979183+05:30",
+      "created_date_ist": "2026-12-10",
+      "ig_media_id": null,
+      "ig_permalink": null
+    },
+    {
       "post_uid": "aeda8b2832b7",
       "category": "tactical_puzzle",
       "template_code": "T09",
