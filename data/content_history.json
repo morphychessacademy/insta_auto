@@ -1,6 +1,90 @@
 {
   "posts": [
     {
+      "post_uid": "6fce82d1b422",
+      "category": "chess_facts",
+      "template_code": "T04",
+      "template_name": "Chess Facts",
+      "topic_key": "fact_paul_morphy_opera",
+      "headline": "Who Was Paul Morphy?",
+      "subheadline": "Our academy is named after Paul Morphy (1837–1884), the brilliant American chess prodigy famous for rapid piece development and open attacks.",
+      "caption": "🧠 Chess Fact: Who Was Paul Morphy?\n\nOur academy is named after Paul Morphy (1837–1884), the brilliant American chess prodigy famous for rapid piece development and open attacks.\n\n• Played his legendary 'Opera Game' in Paris in 1858.\n• Showed why developing every piece fast beats chasing pawns.\n• His timeless games remain essential lessons for young learners today.\n\nDid you already know this chess fact, or was it something new today?\n\nInspire curious young minds — Book a Free Trial Class at morphychessacademy.com!\n\n#MorphyChessAcademy #ChessEducation #ChessFacts #ChessHistory #DidYouKnow #ChessKnowledge",
+      "caption_parts": {
+        "hook": "🧠 Chess Fact: Who Was Paul Morphy?",
+        "message": "Our academy is named after Paul Morphy (1837–1884), the brilliant American chess prodigy famous for rapid piece development and open attacks.\n\n• Played his legendary 'Opera Game' in Paris in 1858.\n• Showed why developing every piece fast beats chasing pawns.\n• His timeless games remain essential lessons for young learners today.",
+        "question": "Did you already know this chess fact, or was it something new today?",
+        "cta": "Inspire curious young minds — Book a Free Trial Class at morphychessacademy.com!"
+      },
+      "hashtags": [
+        "#MorphyChessAcademy",
+        "#ChessEducation",
+        "#ChessFacts",
+        "#ChessHistory",
+        "#DidYouKnow",
+        "#ChessKnowledge"
+      ],
+      "hashtags_text": "#MorphyChessAcademy #ChessEducation #ChessFacts #ChessHistory #DidYouKnow #ChessKnowledge",
+      "image_repo_path": "generated/posts/2026-12/20261214_6fce82d1b422_T04.jpg",
+      "image_public_url": null,
+      "chess_verification": null,
+      "quality_report": {
+        "passed": true,
+        "score": 100,
+        "checks": {
+          "correct_image_dimensions": {
+            "passed": true,
+            "detail": "(1080, 1350) format=JPEG (expected 1080x1350 JPEG)"
+          },
+          "correct_brand_colors": {
+            "passed": true,
+            "detail": "Verified navy, gold/yellow, and clean white canvas presence"
+          },
+          "correct_logo": {
+            "passed": true,
+            "detail": "Logo asset verified (logo.png) and rendered in header"
+          },
+          "readable_text": {
+            "passed": true,
+            "detail": "Headline length=20 chars, clean typography"
+          },
+          "valid_chess_content": {
+            "passed": true,
+            "detail": "Verified via python-chess & Stockfish"
+          },
+          "correct_caption": {
+            "passed": true,
+            "detail": "609 chars, 6 hashtags, unique=True"
+          },
+          "no_duplicate_content": {
+            "passed": true,
+            "detail": "Unique topic/content hash"
+          },
+          "correct_template": {
+            "passed": true,
+            "detail": "Template T04 matches category chess_facts"
+          },
+          "proper_cta": {
+            "passed": true,
+            "detail": "CTA='Inspire curious young minds — Book a Free Trial Class at morphychessacademy.com!', no fabricated claims"
+          },
+          "image_quality": {
+            "passed": true,
+            "detail": "JPEG size=376490 bytes (<= 8MB Meta limit)"
+          }
+        },
+        "failures": []
+      },
+      "status": "ready_to_publish",
+      "generation_source": "verified_curriculum",
+      "content_hash": "326d8b3cd8cb8233ca952ce25ab4718bcfec0a12bd57992d01beeb857287889d",
+      "caption_hash": "e7fb34cd921e18fa1e6af2624fd59335e04bcc9f5beda3f3469eab9294bfd1b9",
+      "created_at_utc": "2026-12-14T16:33:02.508223+00:00",
+      "created_at_ist": "2026-12-14T22:03:02.508223+05:30",
+      "created_date_ist": "2026-12-14",
+      "ig_media_id": null,
+      "ig_permalink": null
+    },
+    {
       "post_uid": "b28ca13b1e8b",
       "category": "tactical_puzzle",
       "template_code": "T09",
