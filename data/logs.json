@@ -1,6 +1,28 @@
 {
   "entries": [
     {
+      "timestamp_utc": "2026-12-14T14:43:14.478918+00:00",
+      "level": "ERROR",
+      "stage": "content_generation",
+      "post_uid": "b28ca13b1e8b",
+      "message": "Generated T09 post 'Win Material Using a Pin!' (b28ca13b1e8b) — QA 90/100",
+      "details": {
+        "category": "tactical_puzzle",
+        "source": "verified_curriculum",
+        "failures": [
+          "Duplicate post content detected."
+        ]
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-14T14:43:00.248156+00:00",
+      "level": "WARNING",
+      "stage": "gemini_api",
+      "post_uid": null,
+      "message": "Gemini free-tier polish skipped (fallback to verified curriculum): 404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-started).', 'status': 'NOT_FOUND'}}",
+      "details": {}
+    },
+    {
       "timestamp_utc": "2026-12-13T13:56:33.117649+00:00",
       "level": "INFO",
       "stage": "instagram_publish",

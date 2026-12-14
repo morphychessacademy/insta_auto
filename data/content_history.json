@@ -1,6 +1,109 @@
 {
   "posts": [
     {
+      "post_uid": "b28ca13b1e8b",
+      "category": "tactical_puzzle",
+      "template_code": "T09",
+      "template_name": "Tactical Puzzle",
+      "topic_key": "tactic_windmill_pin_bishop",
+      "headline": "Win Material Using a Pin!",
+      "subheadline": "Notice the Bishop on the a2–g8 diagonal! What is White's cleanest win?",
+      "caption": "⚡ Tactical Puzzle (Pin & Win): Win Material Using a Pin!\n\nNotice the Bishop on the a2–g8 diagonal! What is White's cleanest win?\n\n💡 Verified Solution: Bxe6 — Bxe6 wins the Queen right away — the Black King behind it cannot prevent the capture!\n\nCan you calculate White's winning shot? Drop your move below!\n\nPractice tactical puzzles live with FIDE-certified coaches at morphychessacademy.com!\n\n#MorphyChessAcademy #CalculateAhead #DailyChess #ChessTactics #ChessPuzzle #TacticalVision",
+      "caption_parts": {
+        "hook": "⚡ Tactical Puzzle (Pin & Win): Win Material Using a Pin!",
+        "message": "Notice the Bishop on the a2–g8 diagonal! What is White's cleanest win?\n\n💡 Verified Solution: Bxe6 — Bxe6 wins the Queen right away — the Black King behind it cannot prevent the capture!",
+        "question": "Can you calculate White's winning shot? Drop your move below!",
+        "cta": "Practice tactical puzzles live with FIDE-certified coaches at morphychessacademy.com!"
+      },
+      "hashtags": [
+        "#MorphyChessAcademy",
+        "#CalculateAhead",
+        "#DailyChess",
+        "#ChessTactics",
+        "#ChessPuzzle",
+        "#TacticalVision"
+      ],
+      "hashtags_text": "#MorphyChessAcademy #CalculateAhead #DailyChess #ChessTactics #ChessPuzzle #TacticalVision",
+      "image_repo_path": "generated/posts/2026-12/20261214_b28ca13b1e8b_T09.jpg",
+      "image_public_url": null,
+      "chess_verification": {
+        "fen": "4k3/8/4q3/8/8/1B6/8/4K3 w - - 0 1",
+        "side_to_move": "White",
+        "theme": "Pin & Win",
+        "best_move_uci": "b3e6",
+        "best_move_san": "Bxe6",
+        "pv_san": [
+          "Bxe6",
+          "Ke7",
+          "Bf5",
+          "Kf6",
+          "Bh7",
+          "Kg5"
+        ],
+        "eval_cp": 0,
+        "mate_in": null,
+        "engine": "Stockfish 17.1"
+      },
+      "quality_report": {
+        "passed": false,
+        "score": 90,
+        "checks": {
+          "correct_image_dimensions": {
+            "passed": true,
+            "detail": "(1080, 1350) format=JPEG (expected 1080x1350 JPEG)"
+          },
+          "correct_brand_colors": {
+            "passed": true,
+            "detail": "Verified navy, gold/yellow, and clean white canvas presence"
+          },
+          "correct_logo": {
+            "passed": true,
+            "detail": "Logo asset verified (logo.png) and rendered in header"
+          },
+          "readable_text": {
+            "passed": true,
+            "detail": "Headline length=25 chars, clean typography"
+          },
+          "valid_chess_content": {
+            "passed": true,
+            "detail": "Verified via python-chess & Stockfish"
+          },
+          "correct_caption": {
+            "passed": true,
+            "detail": "485 chars, 6 hashtags, unique=True"
+          },
+          "no_duplicate_content": {
+            "passed": false,
+            "detail": "Duplicate content detected"
+          },
+          "correct_template": {
+            "passed": true,
+            "detail": "Template T09 matches category tactical_puzzle"
+          },
+          "proper_cta": {
+            "passed": true,
+            "detail": "CTA='Practice tactical puzzles live with FIDE-certified coaches at morphychessacademy.com!', no fabricated claims"
+          },
+          "image_quality": {
+            "passed": true,
+            "detail": "JPEG size=241442 bytes (<= 8MB Meta limit)"
+          }
+        },
+        "failures": [
+          "Duplicate post content detected."
+        ]
+      },
+      "status": "failed",
+      "generation_source": "verified_curriculum",
+      "content_hash": "e696573506a126c9965223527f0d12ff1622f489d2db8b4d891ab5d1556d3cb0",
+      "caption_hash": "3cc2f8a6b1b077e85be8f4db367cac7c5285182415b9575cbf878c3e56e355c8",
+      "created_at_utc": "2026-12-14T14:43:00.248889+00:00",
+      "created_at_ist": "2026-12-14T20:13:00.248889+05:30",
+      "created_date_ist": "2026-12-14",
+      "ig_media_id": null,
+      "ig_permalink": null
+    },
+    {
       "post_uid": "63731899d35e",
       "category": "chess_quotes",
       "template_code": "T02",
