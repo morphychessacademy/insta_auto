@@ -610,17 +610,24 @@ class ContentGenerationService:
         return None, "verified_curriculum"
 
     @staticmethod
-    def _recent_topic_keys(posts: List[Dict[str, Any]], cooldown_days: int) -> set[str]:
+    def _recent_post_values(posts: List[Dict[str, Any]], cooldown_days: int, field: str) -> set[str]:
         cutoff = datetime.now(timezone.utc) - timedelta(days=cooldown_days)
         recent: set[str] = set()
         for p in posts:
+            val = p.get(field)
+            if not val:
+                continue
             try:
                 ts = datetime.fromisoformat(p["created_at_utc"])
                 if ts >= cutoff:
-                    recent.add(p["topic_key"])
+                    recent.add(val)
             except Exception:
                 continue
         return recent
+
+    @classmethod
+    def _recent_topic_keys(cls, posts: List[Dict[str, Any]], cooldown_days: int) -> set[str]:
+        return cls._recent_post_values(posts, cooldown_days, "topic_key")
 
     def select_category(
         self,
@@ -651,6 +658,7 @@ class ContentGenerationService:
         recent_topics: set[str],
         difficulty: Optional[str] = None,
         topic_hint: Optional[str] = None,
+        all_used_topics: Optional[set[str]] = None,
     ) -> Dict[str, Any]:
         pool = list(bank)
         if difficulty:
@@ -662,6 +670,10 @@ class ContentGenerationService:
             h_match = [x for x in pool if low in json.dumps(x).lower()]
             if h_match:
                 pool = h_match
+        if all_used_topics:
+            never_used = [x for x in pool if x["topic_key"] not in all_used_topics]
+            if never_used:
+                return dict(never_used[0])
         fresh = [x for x in pool if x["topic_key"] not in recent_topics]
         return dict(fresh[0] if fresh else random.choice(pool))
 
@@ -706,7 +718,8 @@ class ContentGenerationService:
 
         cooldown = int(settings_data.get("automation", {}).get("topic_cooldown_days", 7))
         recent_topics = self._recent_topic_keys(posts, cooldown)
-        existing_hashes = {p.get("content_hash") for p in posts}
+        all_used_topics = {p.get("topic_key") for p in posts if p.get("topic_key")}
+        recent_hashes = self._recent_post_values(posts, cooldown, "content_hash")
         existing_cap_hashes = {p.get("caption_hash") for p in posts}
 
         chess_verified = True
@@ -738,7 +751,13 @@ class ContentGenerationService:
                     "explanation": "Find the strongest engine-verified continuation on the board.",
                 }]
             else:
-                first = self._pick_item(VERIFIED_PUZZLES, recent_topics, difficulty=difficulty, topic_hint=topic_hint)
+                first = self._pick_item(
+                    VERIFIED_PUZZLES,
+                    recent_topics,
+                    difficulty=difficulty,
+                    topic_hint=topic_hint,
+                    all_used_topics=all_used_topics,
+                )
                 unused_tail = [p for p in VERIFIED_PUZZLES if p["topic_key"] not in recent_topics and p["topic_key"] != first["topic_key"]]
                 candidates = [first] + unused_tail[:3]
 
@@ -778,7 +797,7 @@ class ContentGenerationService:
         # T02 — Chess Quotes
         # ------------------------------------------------------------------
         elif chosen_cat == "chess_quotes":
-            item = self._pick_item(VERIFIED_QUOTES, recent_topics, topic_hint=topic_hint)
+            item = self._pick_item(VERIFIED_QUOTES, recent_topics, topic_hint=topic_hint, all_used_topics=all_used_topics)
             topic_key = item["topic_key"]
             q_full = " ".join(p for p in (item.get("quote_before", ""), item.get("quote_highlight", ""), item.get("quote_after", "")) if p).strip()
             headline = q_full
@@ -792,7 +811,7 @@ class ContentGenerationService:
         # T03 — Chess Tips
         # ------------------------------------------------------------------
         elif chosen_cat == "chess_tips":
-            item = self._pick_item(VERIFIED_TIPS, recent_topics, topic_hint=topic_hint)
+            item = self._pick_item(VERIFIED_TIPS, recent_topics, topic_hint=topic_hint, all_used_topics=all_used_topics)
             topic_key = item["topic_key"]
             fen = custom_fen or item.get("fen")
             if fen:
@@ -809,7 +828,7 @@ class ContentGenerationService:
         # T04 — Chess Facts
         # ------------------------------------------------------------------
         elif chosen_cat == "chess_facts":
-            item = self._pick_item(VERIFIED_FACTS, recent_topics, topic_hint=topic_hint)
+            item = self._pick_item(VERIFIED_FACTS, recent_topics, topic_hint=topic_hint, all_used_topics=all_used_topics)
             topic_key = item["topic_key"]
             fen = item.get("fen")
             if fen:
@@ -825,7 +844,7 @@ class ContentGenerationService:
         # T05 — Chess Learning / Educational Content
         # ------------------------------------------------------------------
         elif chosen_cat == "chess_learning":
-            item = self._pick_item(VERIFIED_LEARNING, recent_topics, topic_hint=topic_hint)
+            item = self._pick_item(VERIFIED_LEARNING, recent_topics, topic_hint=topic_hint, all_used_topics=all_used_topics)
             val_res = self._verify_board_item(item["fen"], require_engine=True)
             chess_info = {"fen": val_res.fen, "side_to_move": val_res.side_to_move, "best_move_san": val_res.best_move_san, "engine": val_res.engine_name}
             topic_key = item["topic_key"]
@@ -840,7 +859,7 @@ class ContentGenerationService:
         # T06 — Chess Mistakes
         # ------------------------------------------------------------------
         elif chosen_cat == "chess_mistakes":
-            item = self._pick_item(VERIFIED_MISTAKES, recent_topics, topic_hint=topic_hint)
+            item = self._pick_item(VERIFIED_MISTAKES, recent_topics, topic_hint=topic_hint, all_used_topics=all_used_topics)
             val_res = self._verify_board_item(custom_fen or item["fen"], expected_best=item["better_move"], mistake_move=item["mistake_move"], require_engine=True)
             if not val_res.mistake_check or not val_res.mistake_check.get("confirmed_mistake"):
                 raise ValueError("Mistake move was not confirmed worse by Stockfish.")
@@ -894,7 +913,7 @@ class ContentGenerationService:
         # T08 — Opening Strategy
         # ------------------------------------------------------------------
         elif chosen_cat == "opening_strategy":
-            item = self._pick_item(VERIFIED_OPENINGS, recent_topics, topic_hint=topic_hint)
+            item = self._pick_item(VERIFIED_OPENINGS, recent_topics, topic_hint=topic_hint, all_used_topics=all_used_topics)
             val_res = self._verify_board_item(item["fen"], require_engine=True)
             chess_info = {"fen": val_res.fen, "side_to_move": val_res.side_to_move, "best_move_san": val_res.best_move_san, "engine": val_res.engine_name}
             topic_key = item["topic_key"]
@@ -909,7 +928,13 @@ class ContentGenerationService:
         # T09 — Tactical Puzzle
         # ------------------------------------------------------------------
         elif chosen_cat == "tactical_puzzle":
-            item = self._pick_item(VERIFIED_TACTICAL_PUZZLES, recent_topics, difficulty=difficulty, topic_hint=topic_hint)
+            item = self._pick_item(
+                VERIFIED_TACTICAL_PUZZLES,
+                recent_topics,
+                difficulty=difficulty,
+                topic_hint=topic_hint,
+                all_used_topics=all_used_topics,
+            )
             val_res = self._verify_board_item(item["fen"], expected_best=item["expected_best"], require_engine=True)
             chess_info = {
                 "fen": val_res.fen, "side_to_move": val_res.side_to_move, "theme": item["theme"],
@@ -931,7 +956,7 @@ class ContentGenerationService:
         # T10 — Chess Myth vs Fact
         # ------------------------------------------------------------------
         elif chosen_cat == "myth_vs_fact":
-            item = self._pick_item(VERIFIED_MYTH_VS_FACT, recent_topics, topic_hint=topic_hint)
+            item = self._pick_item(VERIFIED_MYTH_VS_FACT, recent_topics, topic_hint=topic_hint, all_used_topics=all_used_topics)
             topic_key = item["topic_key"]
             headline = f"Myth vs Fact: {item['fact_statement']}"
             subheadline = item["myth_statement"]
@@ -944,7 +969,7 @@ class ContentGenerationService:
         # T11 — Chess Vocabulary
         # ------------------------------------------------------------------
         elif chosen_cat == "chess_vocabulary":
-            item = self._pick_item(VERIFIED_VOCABULARY, recent_topics, topic_hint=topic_hint)
+            item = self._pick_item(VERIFIED_VOCABULARY, recent_topics, topic_hint=topic_hint, all_used_topics=all_used_topics)
             val_res = self._verify_board_item(item["fen"], expected_best=item.get("expected_best"), require_engine=True)
             chess_info = {"fen": val_res.fen, "side_to_move": val_res.side_to_move, "best_move_san": val_res.best_move_san, "engine": val_res.engine_name}
             topic_key = item["topic_key"]
@@ -959,7 +984,7 @@ class ContentGenerationService:
         # T12 — Endgame Masterclass
         # ------------------------------------------------------------------
         elif chosen_cat == "endgame_masterclass":
-            item = self._pick_item(VERIFIED_ENDGAMES, recent_topics, topic_hint=topic_hint)
+            item = self._pick_item(VERIFIED_ENDGAMES, recent_topics, topic_hint=topic_hint, all_used_topics=all_used_topics)
             val_res = self._verify_board_item(item["fen"], expected_best=item.get("expected_best"), require_engine=True)
             chess_info = {"fen": val_res.fen, "side_to_move": val_res.side_to_move, "best_move_san": val_res.best_move_san, "engine": val_res.engine_name}
             topic_key = item["topic_key"]
@@ -974,7 +999,7 @@ class ContentGenerationService:
         # T13 — Parent Education
         # ------------------------------------------------------------------
         elif chosen_cat == "parent_education":
-            item = self._pick_item(VERIFIED_PARENT_EDUCATION, recent_topics, topic_hint=topic_hint)
+            item = self._pick_item(VERIFIED_PARENT_EDUCATION, recent_topics, topic_hint=topic_hint, all_used_topics=all_used_topics)
             topic_key = item["topic_key"]
             headline = f"{item['title_prefix']} {item['title_highlight']}"
             subheadline = item["subtitle"]
@@ -987,7 +1012,7 @@ class ContentGenerationService:
         # T14 — Chess Challenge (Verified A/B/C Choice)
         # ------------------------------------------------------------------
         elif chosen_cat == "chess_challenge":
-            item = self._pick_item(VERIFIED_CHALLENGES, recent_topics, topic_hint=topic_hint)
+            item = self._pick_item(VERIFIED_CHALLENGES, recent_topics, topic_hint=topic_hint, all_used_topics=all_used_topics)
             val_res = self._verify_board_item(item["fen"], expected_best=item["expected_best"], require_engine=True)
             board = chess.Board(val_res.fen)
             legal_decoys = []
@@ -1035,7 +1060,7 @@ class ContentGenerationService:
         # T15 — Academy / Learning Journey (and 'promotional' alias)
         # ------------------------------------------------------------------
         elif chosen_cat in {"learning_journey", "promotional"}:
-            item = self._pick_item(VERIFIED_LEARNING_JOURNEYS, recent_topics, topic_hint=topic_hint)
+            item = self._pick_item(VERIFIED_LEARNING_JOURNEYS, recent_topics, topic_hint=topic_hint, all_used_topics=all_used_topics)
             topic_key = item["topic_key"]
             headline = f"{item['title_prefix']} {item['title_highlight']}"
             subheadline = item["subtitle"]
@@ -1107,7 +1132,7 @@ class ContentGenerationService:
             brand_cfg=brand_cfg,
             chess_verified=chess_verified,
             chess_errors=chess_errors,
-            is_duplicate_content=(content_hash in existing_hashes),
+            is_duplicate_content=(content_hash in recent_hashes),
             is_duplicate_caption=(cap_hash in existing_cap_hashes),
         )
 

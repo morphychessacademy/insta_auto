@@ -72,6 +72,7 @@ def main() -> int:
                 "image_repo_path": post["image_repo_path"],
                 "quality_score": post["quality_report"]["score"],
                 "quality_passed": post["quality_report"]["passed"],
+                "quality_failures": post["quality_report"]["failures"],
                 "generation_source": post["generation_source"],
             },
             indent=2,
