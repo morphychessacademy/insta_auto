@@ -1,6 +1,110 @@
 {
   "posts": [
     {
+      "post_uid": "cf4fb69c7120",
+      "category": "chess_challenge",
+      "template_code": "T14",
+      "template_name": "Chess Challenge",
+      "topic_key": "challenge_mate_in_one_queen",
+      "headline": "Can You Spot the Winning Move?",
+      "subheadline": "Mate in 1 Challenge — White to move!",
+      "caption": "🎯 Mate in 1 Challenge: White to play — A, B, or C?\n\nOptions: A) Qe5 | B) Kg3 | C) Qe8\n\n💡 Answer: C) Qe8# — Qe8# is checkmate in one! Qe5 and Kg3 miss the immediate back-rank mate.\n\nDrop A, B, or C in the comments before peeking at the answer! 👇\n\nChallenge your mind every day — Book a Free Trial Class at morphychessacademy.com!\n\n#MorphyChessAcademy #DailyChessChallenge #MateInOne #ChessPuzzle #ChessForKids #LearnChess",
+      "caption_parts": {
+        "hook": "🎯 Mate in 1 Challenge: White to play — A, B, or C?",
+        "message": "Options: A) Qe5 | B) Kg3 | C) Qe8\n\n💡 Answer: C) Qe8# — Qe8# is checkmate in one! Qe5 and Kg3 miss the immediate back-rank mate.",
+        "question": "Drop A, B, or C in the comments before peeking at the answer! 👇",
+        "cta": "Challenge your mind every day — Book a Free Trial Class at morphychessacademy.com!"
+      },
+      "hashtags": [
+        "#MorphyChessAcademy",
+        "#DailyChessChallenge",
+        "#MateInOne",
+        "#ChessPuzzle",
+        "#ChessForKids",
+        "#LearnChess"
+      ],
+      "hashtags_text": "#MorphyChessAcademy #DailyChessChallenge #MateInOne #ChessPuzzle #ChessForKids #LearnChess",
+      "image_repo_path": "generated/posts/2026-12/20261215_cf4fb69c7120_T14.jpg",
+      "image_public_url": null,
+      "chess_verification": {
+        "fen": "6k1/5ppp/8/8/8/7P/5PPK/4Q3 w - - 0 1",
+        "side_to_move": "White",
+        "best_move_san": "Qe8#",
+        "correct_option": "C",
+        "options": [
+          {
+            "label": "A",
+            "move_san": "Qe5"
+          },
+          {
+            "label": "B",
+            "move_san": "Kg3"
+          },
+          {
+            "label": "C",
+            "move_san": "Qe8"
+          }
+        ],
+        "engine": "Stockfish 17.1"
+      },
+      "quality_report": {
+        "passed": true,
+        "score": 100,
+        "checks": {
+          "correct_image_dimensions": {
+            "passed": true,
+            "detail": "(1080, 1350) format=JPEG (expected 1080x1350 JPEG)"
+          },
+          "correct_brand_colors": {
+            "passed": true,
+            "detail": "Verified navy, gold/yellow, and clean white canvas presence"
+          },
+          "correct_logo": {
+            "passed": true,
+            "detail": "Logo asset verified (logo.png) and rendered in header"
+          },
+          "readable_text": {
+            "passed": true,
+            "detail": "Headline length=30 chars, clean typography"
+          },
+          "valid_chess_content": {
+            "passed": true,
+            "detail": "Verified via python-chess & Stockfish"
+          },
+          "correct_caption": {
+            "passed": true,
+            "detail": "420 chars, 6 hashtags, unique=True"
+          },
+          "no_duplicate_content": {
+            "passed": true,
+            "detail": "Unique topic/content hash"
+          },
+          "correct_template": {
+            "passed": true,
+            "detail": "Template T14 matches category chess_challenge"
+          },
+          "proper_cta": {
+            "passed": true,
+            "detail": "CTA='Challenge your mind every day — Book a Free Trial Class at morphychessacademy.com!', no fabricated claims"
+          },
+          "image_quality": {
+            "passed": true,
+            "detail": "JPEG size=248349 bytes (<= 8MB Meta limit)"
+          }
+        },
+        "failures": []
+      },
+      "status": "ready_to_publish",
+      "generation_source": "verified_curriculum",
+      "content_hash": "276d00c6d5209c36911fb3ef414f03a1e47d7f11f8a287dd479569bf4469ea20",
+      "caption_hash": "1e274dcfc8cc9d66d7b15662157b553ac9f485e0f578768ae5083ab461304c64",
+      "created_at_utc": "2026-12-15T14:20:34.730229+00:00",
+      "created_at_ist": "2026-12-15T19:50:34.730229+05:30",
+      "created_date_ist": "2026-12-15",
+      "ig_media_id": null,
+      "ig_permalink": null
+    },
+    {
       "post_uid": "b4ad8fdd365f",
       "category": "whats_your_move",
       "template_code": "T01",
