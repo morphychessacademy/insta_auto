@@ -25,7 +25,7 @@
       ],
       "hashtags_text": "#MorphyChessAcademy #DailyChessChallenge #MateInOne #ChessPuzzle #ChessForKids #LearnChess",
       "image_repo_path": "generated/posts/2026-12/20261215_cf4fb69c7120_T14.jpg",
-      "image_public_url": null,
+      "image_public_url": "https://res.cloudinary.com/f26abjgz/image/upload/v1797344449/morphy_chess_posts/cf4fb69c7120.jpg",
       "chess_verification": {
         "fen": "6k1/5ppp/8/8/8/7P/5PPK/4Q3 w - - 0 1",
         "side_to_move": "White",
@@ -94,15 +94,15 @@
         },
         "failures": []
       },
-      "status": "ready_to_publish",
+      "status": "published",
       "generation_source": "verified_curriculum",
       "content_hash": "276d00c6d5209c36911fb3ef414f03a1e47d7f11f8a287dd479569bf4469ea20",
       "caption_hash": "1e274dcfc8cc9d66d7b15662157b553ac9f485e0f578768ae5083ab461304c64",
       "created_at_utc": "2026-12-15T14:20:34.730229+00:00",
       "created_at_ist": "2026-12-15T19:50:34.730229+05:30",
       "created_date_ist": "2026-12-15",
-      "ig_media_id": null,
-      "ig_permalink": null
+      "ig_media_id": "18461778193125620",
+      "ig_permalink": "https://www.instagram.com/p/Dg-OuMHoGDx/"
     },
     {
       "post_uid": "b4ad8fdd365f",
