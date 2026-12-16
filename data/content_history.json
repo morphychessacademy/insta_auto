@@ -25,7 +25,7 @@
       ],
       "hashtags_text": "#MorphyChessAcademy #ChessStrategy #LearnChess #ChessCoaching #ChessForKids #PawnEndgame",
       "image_repo_path": "generated/posts/2026-12/20261216_0661bc7262c7_T12.jpg",
-      "image_public_url": null,
+      "image_public_url": "https://res.cloudinary.com/f26abjgz/image/upload/v1797427830/morphy_chess_posts/0661bc7262c7.jpg",
       "chess_verification": {
         "fen": "6k1/5ppp/8/8/8/7P/5PPK/3R4 w - - 0 1",
         "side_to_move": "White",
@@ -79,15 +79,15 @@
         },
         "failures": []
       },
-      "status": "ready_to_publish",
+      "status": "published",
       "generation_source": "verified_curriculum",
       "content_hash": "9a16ac3aeea22ceb03fa795a19c6ea068673f33c53dcd0360c6c5648a4a30d28",
       "caption_hash": "d4a38d157ef5afa892a78e6e64f74ea31d8804e6b7e1d5e602ae435067ff79b1",
       "created_at_utc": "2026-12-16T13:29:54.888120+00:00",
       "created_at_ist": "2026-12-16T18:59:54.888120+05:30",
       "created_date_ist": "2026-12-16",
-      "ig_media_id": null,
-      "ig_permalink": null
+      "ig_media_id": "18657460684020864",
+      "ig_permalink": "https://www.instagram.com/p/DhAtweukSUU/"
     },
     {
       "post_uid": "cf4fb69c7120",
