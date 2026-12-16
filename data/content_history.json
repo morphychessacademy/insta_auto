@@ -1,6 +1,95 @@
 {
   "posts": [
     {
+      "post_uid": "0661bc7262c7",
+      "category": "endgame_masterclass",
+      "template_code": "T12",
+      "template_name": "Endgame Masterclass",
+      "topic_key": "endgame_back_rank_rook",
+      "headline": "Activate Your Rook in Endgames!",
+      "subheadline": "Rooks belong behind passed pawns and on open files — passive Rooks lose endgames.",
+      "caption": "🏁 Endgame Masterclass: Activate Your Rook in Endgames!\n\nGolden Rule: Rooks belong behind passed pawns and on open files — passive Rooks lose endgames.\n\nPlan:\n• Place Rooks on open files with zero pawns blocking them.\n• Create 'luft' (like h3) so your own King never gets back-rank mated.\n• Invade the 7th or 8th rank to attack enemy pawns and King.\n\nDo you enjoy calm endgame calculation or sharp middle-game attacks more?\n\nTurn small advantages into wins — Book a Free Trial Class at morphychessacademy.com!\n\n#MorphyChessAcademy #ChessStrategy #LearnChess #ChessCoaching #ChessForKids #PawnEndgame",
+      "caption_parts": {
+        "hook": "🏁 Endgame Masterclass: Activate Your Rook in Endgames!",
+        "message": "Golden Rule: Rooks belong behind passed pawns and on open files — passive Rooks lose endgames.\n\nPlan:\n• Place Rooks on open files with zero pawns blocking them.\n• Create 'luft' (like h3) so your own King never gets back-rank mated.\n• Invade the 7th or 8th rank to attack enemy pawns and King.",
+        "question": "Do you enjoy calm endgame calculation or sharp middle-game attacks more?",
+        "cta": "Turn small advantages into wins — Book a Free Trial Class at morphychessacademy.com!"
+      },
+      "hashtags": [
+        "#MorphyChessAcademy",
+        "#ChessStrategy",
+        "#LearnChess",
+        "#ChessCoaching",
+        "#ChessForKids",
+        "#PawnEndgame"
+      ],
+      "hashtags_text": "#MorphyChessAcademy #ChessStrategy #LearnChess #ChessCoaching #ChessForKids #PawnEndgame",
+      "image_repo_path": "generated/posts/2026-12/20261216_0661bc7262c7_T12.jpg",
+      "image_public_url": null,
+      "chess_verification": {
+        "fen": "6k1/5ppp/8/8/8/7P/5PPK/3R4 w - - 0 1",
+        "side_to_move": "White",
+        "best_move_san": "Rd8#",
+        "engine": "Stockfish 17.1"
+      },
+      "quality_report": {
+        "passed": true,
+        "score": 100,
+        "checks": {
+          "correct_image_dimensions": {
+            "passed": true,
+            "detail": "(1080, 1350) format=JPEG (expected 1080x1350 JPEG)"
+          },
+          "correct_brand_colors": {
+            "passed": true,
+            "detail": "Verified navy, gold/yellow, and clean white canvas presence"
+          },
+          "correct_logo": {
+            "passed": true,
+            "detail": "Logo asset verified (logo.png) and rendered in header"
+          },
+          "readable_text": {
+            "passed": true,
+            "detail": "Headline length=31 chars, clean typography"
+          },
+          "valid_chess_content": {
+            "passed": true,
+            "detail": "Verified via python-chess & Stockfish"
+          },
+          "correct_caption": {
+            "passed": true,
+            "detail": "598 chars, 6 hashtags, unique=True"
+          },
+          "no_duplicate_content": {
+            "passed": true,
+            "detail": "Unique topic/content hash"
+          },
+          "correct_template": {
+            "passed": true,
+            "detail": "Template T12 matches category endgame_masterclass"
+          },
+          "proper_cta": {
+            "passed": true,
+            "detail": "CTA='Turn small advantages into wins — Book a Free Trial Class at morphychessacademy.com!', no fabricated claims"
+          },
+          "image_quality": {
+            "passed": true,
+            "detail": "JPEG size=338871 bytes (<= 8MB Meta limit)"
+          }
+        },
+        "failures": []
+      },
+      "status": "ready_to_publish",
+      "generation_source": "verified_curriculum",
+      "content_hash": "9a16ac3aeea22ceb03fa795a19c6ea068673f33c53dcd0360c6c5648a4a30d28",
+      "caption_hash": "d4a38d157ef5afa892a78e6e64f74ea31d8804e6b7e1d5e602ae435067ff79b1",
+      "created_at_utc": "2026-12-16T13:29:54.888120+00:00",
+      "created_at_ist": "2026-12-16T18:59:54.888120+05:30",
+      "created_date_ist": "2026-12-16",
+      "ig_media_id": null,
+      "ig_permalink": null
+    },
+    {
       "post_uid": "cf4fb69c7120",
       "category": "chess_challenge",
       "template_code": "T14",
