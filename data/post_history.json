@@ -1,6 +1,22 @@
 {
   "publications": [
     {
+      "post_uid": "63425a0b3a33",
+      "category": "opening_strategy",
+      "template_code": "T08",
+      "headline": "Solid Queen's Pawn Setup!",
+      "api_mode": "facebook_login",
+      "host_mode": "cloudinary",
+      "image_public_url": "https://res.cloudinary.com/f26abjgz/image/upload/v1797514381/morphy_chess_posts/63425a0b3a33.jpg",
+      "container_id": "17981432618998070",
+      "ig_media_id": "18112712678345833",
+      "permalink": "https://www.instagram.com/p/DhDS10pIA9T/",
+      "status": "published",
+      "published_at_utc": "2026-12-17T13:33:14.689870+00:00",
+      "attempted_at_utc": "2026-12-17T13:33:14.689870+00:00",
+      "error_message": null
+    },
+    {
       "post_uid": "0661bc7262c7",
       "category": "endgame_masterclass",
       "template_code": "T12",

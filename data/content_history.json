@@ -25,7 +25,7 @@
       ],
       "hashtags_text": "#MorphyChessAcademy #LearnChess #ChessForKids #ChessCoaching #YouthChess #ChessOpenings",
       "image_repo_path": "generated/posts/2026-12/20261217_63425a0b3a33_T08.jpg",
-      "image_public_url": null,
+      "image_public_url": "https://res.cloudinary.com/f26abjgz/image/upload/v1797514381/morphy_chess_posts/63425a0b3a33.jpg",
       "chess_verification": {
         "fen": "rnbqkb1r/ppp1pppp/5n2/3p4/3P1B2/5N2/PPP1PPPP/RN1QKB1R b KQkq - 3 3",
         "side_to_move": "Black",
@@ -79,15 +79,15 @@
         },
         "failures": []
       },
-      "status": "ready_to_publish",
+      "status": "published",
       "generation_source": "verified_curriculum",
       "content_hash": "383cec348da3ffab2e94f05302ef28c368a76a51ccf4492c4070919305fcd929",
       "caption_hash": "3bcf0f23e7a4697576463fc85f8a722df0c0d4500cb17921afabbf8998cc5c11",
       "created_at_utc": "2026-12-17T13:32:33.766095+00:00",
       "created_at_ist": "2026-12-17T19:02:33.766095+05:30",
       "created_date_ist": "2026-12-17",
-      "ig_media_id": null,
-      "ig_permalink": null
+      "ig_media_id": "18112712678345833",
+      "ig_permalink": "https://www.instagram.com/p/DhDS10pIA9T/"
     },
     {
       "post_uid": "0661bc7262c7",
