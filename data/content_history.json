@@ -1,6 +1,95 @@
 {
   "posts": [
     {
+      "post_uid": "63425a0b3a33",
+      "category": "opening_strategy",
+      "template_code": "T08",
+      "template_name": "Opening Strategy",
+      "topic_key": "opening_london_setup",
+      "headline": "Solid Queen's Pawn Setup!",
+      "subheadline": "1. d4 d5  2. Nf3 Nf6  3. Bf4",
+      "caption": "♟️ Opening Strategy (1. d4 d5  2. Nf3 Nf6  3. Bf4): Solid Queen's Pawn Setup!\n\nMain Idea: Develop the dark-squared Bishop to f4 BEFORE playing e3 so it never gets trapped behind your own pawns, forming a sturdy pyramid on c3–d4–e3.\nCoach Watch-Out: Keep an eye on c2 if Black plays Qb6 — defend calmly with c3 or Qc1!\n\nWhich chess opening does your child enjoy playing most as White?\n\nBuild rock-solid openings with live coaches — Book a Free Trial Class at morphychessacademy.com!\n\n#MorphyChessAcademy #LearnChess #ChessForKids #ChessCoaching #YouthChess #ChessOpenings",
+      "caption_parts": {
+        "hook": "♟️ Opening Strategy (1. d4 d5  2. Nf3 Nf6  3. Bf4): Solid Queen's Pawn Setup!",
+        "message": "Main Idea: Develop the dark-squared Bishop to f4 BEFORE playing e3 so it never gets trapped behind your own pawns, forming a sturdy pyramid on c3–d4–e3.\nCoach Watch-Out: Keep an eye on c2 if Black plays Qb6 — defend calmly with c3 or Qc1!",
+        "question": "Which chess opening does your child enjoy playing most as White?",
+        "cta": "Build rock-solid openings with live coaches — Book a Free Trial Class at morphychessacademy.com!"
+      },
+      "hashtags": [
+        "#MorphyChessAcademy",
+        "#LearnChess",
+        "#ChessForKids",
+        "#ChessCoaching",
+        "#YouthChess",
+        "#ChessOpenings"
+      ],
+      "hashtags_text": "#MorphyChessAcademy #LearnChess #ChessForKids #ChessCoaching #YouthChess #ChessOpenings",
+      "image_repo_path": "generated/posts/2026-12/20261217_63425a0b3a33_T08.jpg",
+      "image_public_url": null,
+      "chess_verification": {
+        "fen": "rnbqkb1r/ppp1pppp/5n2/3p4/3P1B2/5N2/PPP1PPPP/RN1QKB1R b KQkq - 3 3",
+        "side_to_move": "Black",
+        "best_move_san": "c5",
+        "engine": "Stockfish 17.1"
+      },
+      "quality_report": {
+        "passed": true,
+        "score": 100,
+        "checks": {
+          "correct_image_dimensions": {
+            "passed": true,
+            "detail": "(1080, 1350) format=JPEG (expected 1080x1350 JPEG)"
+          },
+          "correct_brand_colors": {
+            "passed": true,
+            "detail": "Verified navy, gold/yellow, and clean white canvas presence"
+          },
+          "correct_logo": {
+            "passed": true,
+            "detail": "Logo asset verified (logo.png) and rendered in header"
+          },
+          "readable_text": {
+            "passed": true,
+            "detail": "Headline length=25 chars, clean typography"
+          },
+          "valid_chess_content": {
+            "passed": true,
+            "detail": "Verified via python-chess & Stockfish"
+          },
+          "correct_caption": {
+            "passed": true,
+            "detail": "570 chars, 6 hashtags, unique=True"
+          },
+          "no_duplicate_content": {
+            "passed": true,
+            "detail": "Unique topic/content hash"
+          },
+          "correct_template": {
+            "passed": true,
+            "detail": "Template T08 matches category opening_strategy"
+          },
+          "proper_cta": {
+            "passed": true,
+            "detail": "CTA='Build rock-solid openings with live coaches — Book a Free Trial Class at morphychessacademy.com!', no fabricated claims"
+          },
+          "image_quality": {
+            "passed": true,
+            "detail": "JPEG size=340351 bytes (<= 8MB Meta limit)"
+          }
+        },
+        "failures": []
+      },
+      "status": "ready_to_publish",
+      "generation_source": "verified_curriculum",
+      "content_hash": "383cec348da3ffab2e94f05302ef28c368a76a51ccf4492c4070919305fcd929",
+      "caption_hash": "3bcf0f23e7a4697576463fc85f8a722df0c0d4500cb17921afabbf8998cc5c11",
+      "created_at_utc": "2026-12-17T13:32:33.766095+00:00",
+      "created_at_ist": "2026-12-17T19:02:33.766095+05:30",
+      "created_date_ist": "2026-12-17",
+      "ig_media_id": null,
+      "ig_permalink": null
+    },
+    {
       "post_uid": "0661bc7262c7",
       "category": "endgame_masterclass",
       "template_code": "T12",
