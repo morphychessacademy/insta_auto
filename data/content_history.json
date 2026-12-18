@@ -1,6 +1,90 @@
 {
   "posts": [
     {
+      "post_uid": "de696ab136f3",
+      "category": "chess_facts",
+      "template_code": "T04",
+      "template_name": "Chess Facts",
+      "topic_key": "fact_chaturanga_origin",
+      "headline": "Chess Began in Ancient India!",
+      "subheadline": "Chess evolved from an ancient Indian strategy game called Chaturanga around the 6th century CE — meaning 'four divisions' of the army.",
+      "caption": "🧠 Chess Fact: Chess Began in Ancient India!\n\nChess evolved from an ancient Indian strategy game called Chaturanga around the 6th century CE — meaning 'four divisions' of the army.\n\n• Infantry became today's Pawns.\n• Cavalry became the leaping Knights.\n• Chariots evolved into Rooks, and Elephants became Bishops.\n\nDid you already know this chess fact, or was it something new today?\n\nInspire curious young minds — Book a Free Trial Class at morphychessacademy.com!\n\n#MorphyChessAcademy #ChessForKids #LearnChess #ChessEducation #ChessFacts #ChessHistory",
+      "caption_parts": {
+        "hook": "🧠 Chess Fact: Chess Began in Ancient India!",
+        "message": "Chess evolved from an ancient Indian strategy game called Chaturanga around the 6th century CE — meaning 'four divisions' of the army.\n\n• Infantry became today's Pawns.\n• Cavalry became the leaping Knights.\n• Chariots evolved into Rooks, and Elephants became Bishops.",
+        "question": "Did you already know this chess fact, or was it something new today?",
+        "cta": "Inspire curious young minds — Book a Free Trial Class at morphychessacademy.com!"
+      },
+      "hashtags": [
+        "#MorphyChessAcademy",
+        "#ChessForKids",
+        "#LearnChess",
+        "#ChessEducation",
+        "#ChessFacts",
+        "#ChessHistory"
+      ],
+      "hashtags_text": "#MorphyChessAcademy #ChessForKids #LearnChess #ChessEducation #ChessFacts #ChessHistory",
+      "image_repo_path": "generated/posts/2026-12/20261218_de696ab136f3_T04.jpg",
+      "image_public_url": null,
+      "chess_verification": null,
+      "quality_report": {
+        "passed": true,
+        "score": 100,
+        "checks": {
+          "correct_image_dimensions": {
+            "passed": true,
+            "detail": "(1080, 1350) format=JPEG (expected 1080x1350 JPEG)"
+          },
+          "correct_brand_colors": {
+            "passed": true,
+            "detail": "Verified navy, gold/yellow, and clean white canvas presence"
+          },
+          "correct_logo": {
+            "passed": true,
+            "detail": "Logo asset verified (logo.png) and rendered in header"
+          },
+          "readable_text": {
+            "passed": true,
+            "detail": "Headline length=29 chars, clean typography"
+          },
+          "valid_chess_content": {
+            "passed": true,
+            "detail": "Verified via python-chess & Stockfish"
+          },
+          "correct_caption": {
+            "passed": true,
+            "detail": "553 chars, 6 hashtags, unique=True"
+          },
+          "no_duplicate_content": {
+            "passed": true,
+            "detail": "Unique topic/content hash"
+          },
+          "correct_template": {
+            "passed": true,
+            "detail": "Template T04 matches category chess_facts"
+          },
+          "proper_cta": {
+            "passed": true,
+            "detail": "CTA='Inspire curious young minds — Book a Free Trial Class at morphychessacademy.com!', no fabricated claims"
+          },
+          "image_quality": {
+            "passed": true,
+            "detail": "JPEG size=391185 bytes (<= 8MB Meta limit)"
+          }
+        },
+        "failures": []
+      },
+      "status": "ready_to_publish",
+      "generation_source": "verified_curriculum",
+      "content_hash": "c2cd6b33f1ca3bf0098a37d947423cd0a15fc0318c9412408a6aa3f76982fa01",
+      "caption_hash": "dcc702f822d2853c21c4dcbca62344d1fa34d59c755f83aa1485b10f7046d4b3",
+      "created_at_utc": "2026-12-18T13:28:49.859170+00:00",
+      "created_at_ist": "2026-12-18T18:58:49.859170+05:30",
+      "created_date_ist": "2026-12-18",
+      "ig_media_id": null,
+      "ig_permalink": null
+    },
+    {
       "post_uid": "63425a0b3a33",
       "category": "opening_strategy",
       "template_code": "T08",
