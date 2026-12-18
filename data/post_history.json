@@ -1,6 +1,22 @@
 {
   "publications": [
     {
+      "post_uid": "de696ab136f3",
+      "category": "chess_facts",
+      "template_code": "T04",
+      "headline": "Chess Began in Ancient India!",
+      "api_mode": "facebook_login",
+      "host_mode": "cloudinary",
+      "image_public_url": "https://res.cloudinary.com/f26abjgz/image/upload/v1797600549/morphy_chess_posts/de696ab136f3.jpg",
+      "container_id": "17981609750998070",
+      "ig_media_id": "18124140476083118",
+      "permalink": "https://www.instagram.com/p/DhF3Mk5m5V5/",
+      "status": "published",
+      "published_at_utc": "2026-12-18T13:29:24.391785+00:00",
+      "attempted_at_utc": "2026-12-18T13:29:24.391785+00:00",
+      "error_message": null
+    },
+    {
       "post_uid": "63425a0b3a33",
       "category": "opening_strategy",
       "template_code": "T08",
