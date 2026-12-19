@@ -1,6 +1,102 @@
 {
   "posts": [
     {
+      "post_uid": "7f13d92efd82",
+      "category": "tactical_puzzle",
+      "template_code": "T09",
+      "template_name": "Tactical Puzzle",
+      "topic_key": "tactic_back_rank_smother",
+      "headline": "Strike on the Back Rank!",
+      "subheadline": "Black's King has no escape squares forward. Deliver the finishing blow!",
+      "caption": "⚡ Tactical Puzzle (Checkmate): Strike on the Back Rank!\n\nBlack's King has no escape squares forward. Deliver the finishing blow!\n\n💡 Verified Solution: Rd8# — Rd8# is instant checkmate because Black's f7, g7, and h7 pawns block any escape.\n\nCan you calculate White's winning shot? Drop your move below!\n\nPractice tactical puzzles live with FIDE-certified coaches at morphychessacademy.com!\n\n#MorphyChessAcademy #CalculateAhead #DailyChess #ChessTactics #ChessPuzzle #TacticalVision",
+      "caption_parts": {
+        "hook": "⚡ Tactical Puzzle (Checkmate): Strike on the Back Rank!",
+        "message": "Black's King has no escape squares forward. Deliver the finishing blow!\n\n💡 Verified Solution: Rd8# — Rd8# is instant checkmate because Black's f7, g7, and h7 pawns block any escape.",
+        "question": "Can you calculate White's winning shot? Drop your move below!",
+        "cta": "Practice tactical puzzles live with FIDE-certified coaches at morphychessacademy.com!"
+      },
+      "hashtags": [
+        "#MorphyChessAcademy",
+        "#CalculateAhead",
+        "#DailyChess",
+        "#ChessTactics",
+        "#ChessPuzzle",
+        "#TacticalVision"
+      ],
+      "hashtags_text": "#MorphyChessAcademy #CalculateAhead #DailyChess #ChessTactics #ChessPuzzle #TacticalVision",
+      "image_repo_path": "generated/posts/2026-12/20261219_7f13d92efd82_T09.jpg",
+      "image_public_url": null,
+      "chess_verification": {
+        "fen": "6k1/5ppp/8/8/8/8/5PPP/3R2K1 w - - 0 1",
+        "side_to_move": "White",
+        "theme": "Checkmate",
+        "best_move_uci": "d1d8",
+        "best_move_san": "Rd8#",
+        "pv_san": [
+          "Rd8#"
+        ],
+        "eval_cp": null,
+        "mate_in": 1,
+        "engine": "Stockfish 17.1"
+      },
+      "quality_report": {
+        "passed": true,
+        "score": 100,
+        "checks": {
+          "correct_image_dimensions": {
+            "passed": true,
+            "detail": "(1080, 1350) format=JPEG (expected 1080x1350 JPEG)"
+          },
+          "correct_brand_colors": {
+            "passed": true,
+            "detail": "Verified navy, gold/yellow, and clean white canvas presence"
+          },
+          "correct_logo": {
+            "passed": true,
+            "detail": "Logo asset verified (logo.png) and rendered in header"
+          },
+          "readable_text": {
+            "passed": true,
+            "detail": "Headline length=24 chars, clean typography"
+          },
+          "valid_chess_content": {
+            "passed": true,
+            "detail": "Verified via python-chess & Stockfish"
+          },
+          "correct_caption": {
+            "passed": true,
+            "detail": "480 chars, 6 hashtags, unique=True"
+          },
+          "no_duplicate_content": {
+            "passed": true,
+            "detail": "Unique topic/content hash"
+          },
+          "correct_template": {
+            "passed": true,
+            "detail": "Template T09 matches category tactical_puzzle"
+          },
+          "proper_cta": {
+            "passed": true,
+            "detail": "CTA='Practice tactical puzzles live with FIDE-certified coaches at morphychessacademy.com!', no fabricated claims"
+          },
+          "image_quality": {
+            "passed": true,
+            "detail": "JPEG size=247587 bytes (<= 8MB Meta limit)"
+          }
+        },
+        "failures": []
+      },
+      "status": "ready_to_publish",
+      "generation_source": "verified_curriculum",
+      "content_hash": "91ff908bb0bbf084bea4bccc748259ce8225ff01d91ca647d81b00913178b9fc",
+      "caption_hash": "f8a7161644f1982db86270f8522cd9d74b22a954280cadea35aaa27c98f8d4d9",
+      "created_at_utc": "2026-12-19T13:17:06.193718+00:00",
+      "created_at_ist": "2026-12-19T18:47:06.193718+05:30",
+      "created_date_ist": "2026-12-19",
+      "ig_media_id": null,
+      "ig_permalink": null
+    },
+    {
       "post_uid": "de696ab136f3",
       "category": "chess_facts",
       "template_code": "T04",
