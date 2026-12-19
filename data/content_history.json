@@ -25,7 +25,7 @@
       ],
       "hashtags_text": "#MorphyChessAcademy #CalculateAhead #DailyChess #ChessTactics #ChessPuzzle #TacticalVision",
       "image_repo_path": "generated/posts/2026-12/20261219_7f13d92efd82_T09.jpg",
-      "image_public_url": null,
+      "image_public_url": "https://res.cloudinary.com/f26abjgz/image/upload/v1797686240/morphy_chess_posts/7f13d92efd82.jpg",
       "chess_verification": {
         "fen": "6k1/5ppp/8/8/8/8/5PPP/3R2K1 w - - 0 1",
         "side_to_move": "White",
@@ -86,15 +86,15 @@
         },
         "failures": []
       },
-      "status": "ready_to_publish",
+      "status": "published",
       "generation_source": "verified_curriculum",
       "content_hash": "91ff908bb0bbf084bea4bccc748259ce8225ff01d91ca647d81b00913178b9fc",
       "caption_hash": "f8a7161644f1982db86270f8522cd9d74b22a954280cadea35aaa27c98f8d4d9",
       "created_at_utc": "2026-12-19T13:17:06.193718+00:00",
       "created_at_ist": "2026-12-19T18:47:06.193718+05:30",
       "created_date_ist": "2026-12-19",
-      "ig_media_id": null,
-      "ig_permalink": null
+      "ig_media_id": "17885332923546917",
+      "ig_permalink": "https://www.instagram.com/p/DhIaosnjZd4/"
     },
     {
       "post_uid": "de696ab136f3",

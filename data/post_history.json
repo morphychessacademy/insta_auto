@@ -1,6 +1,22 @@
 {
   "publications": [
     {
+      "post_uid": "7f13d92efd82",
+      "category": "tactical_puzzle",
+      "template_code": "T09",
+      "headline": "Strike on the Back Rank!",
+      "api_mode": "facebook_login",
+      "host_mode": "cloudinary",
+      "image_public_url": "https://res.cloudinary.com/f26abjgz/image/upload/v1797686240/morphy_chess_posts/7f13d92efd82.jpg",
+      "container_id": "17981793674998070",
+      "ig_media_id": "17885332923546917",
+      "permalink": "https://www.instagram.com/p/DhIaosnjZd4/",
+      "status": "published",
+      "published_at_utc": "2026-12-19T13:17:31.805191+00:00",
+      "attempted_at_utc": "2026-12-19T13:17:31.805191+00:00",
+      "error_message": null
+    },
+    {
       "post_uid": "de696ab136f3",
       "category": "chess_facts",
       "template_code": "T04",
