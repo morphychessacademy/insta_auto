@@ -1,6 +1,22 @@
 {
   "publications": [
     {
+      "post_uid": "a52adbfbdea8",
+      "category": "chess_facts",
+      "template_code": "T04",
+      "headline": "What Does Checkmate Mean?",
+      "api_mode": "facebook_login",
+      "host_mode": "cloudinary",
+      "image_public_url": "https://res.cloudinary.com/f26abjgz/image/upload/v1797772881/morphy_chess_posts/a52adbfbdea8.jpg",
+      "container_id": "17982018413998070",
+      "ig_media_id": "17917323252477751",
+      "permalink": "https://www.instagram.com/p/DhK_5A4jfeB/",
+      "status": "published",
+      "published_at_utc": "2026-12-20T13:21:31.349677+00:00",
+      "attempted_at_utc": "2026-12-20T13:21:31.349677+00:00",
+      "error_message": null
+    },
+    {
       "post_uid": "7f13d92efd82",
       "category": "tactical_puzzle",
       "template_code": "T09",

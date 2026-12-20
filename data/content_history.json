@@ -25,7 +25,7 @@
       ],
       "hashtags_text": "#MorphyChessAcademy #ChessEducation #ChessFacts #ChessHistory #DidYouKnow #ChessKnowledge",
       "image_repo_path": "generated/posts/2026-12/20261220_a52adbfbdea8_T04.jpg",
-      "image_public_url": null,
+      "image_public_url": "https://res.cloudinary.com/f26abjgz/image/upload/v1797772881/morphy_chess_posts/a52adbfbdea8.jpg",
       "chess_verification": null,
       "quality_report": {
         "passed": true,
@@ -74,15 +74,15 @@
         },
         "failures": []
       },
-      "status": "ready_to_publish",
+      "status": "published",
       "generation_source": "verified_curriculum",
       "content_hash": "826e803683312a988cdcaa299be4513d7d6a484c721cec3bd817189a458e8c28",
       "caption_hash": "44cae7d3fefcae86b1becb3aca837cb83060cb72a95d9772444058842319e66d",
       "created_at_utc": "2026-12-20T13:21:16.598415+00:00",
       "created_at_ist": "2026-12-20T18:51:16.598415+05:30",
       "created_date_ist": "2026-12-20",
-      "ig_media_id": null,
-      "ig_permalink": null
+      "ig_media_id": "17917323252477751",
+      "ig_permalink": "https://www.instagram.com/p/DhK_5A4jfeB/"
     },
     {
       "post_uid": "7f13d92efd82",
