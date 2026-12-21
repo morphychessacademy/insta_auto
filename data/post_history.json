@@ -1,6 +1,22 @@
 {
   "publications": [
     {
+      "post_uid": "db7a6ac8b8ca",
+      "category": "chess_tips",
+      "template_code": "T03",
+      "headline": "Castle Early for King Safety!",
+      "api_mode": "facebook_login",
+      "host_mode": "cloudinary",
+      "image_public_url": "https://res.cloudinary.com/f26abjgz/image/upload/v1797860158/morphy_chess_posts/db7a6ac8b8ca.jpg",
+      "container_id": "17982198377998070",
+      "ig_media_id": "18018795368758955",
+      "permalink": "https://www.instagram.com/p/DhNmW4PEbdR/",
+      "status": "published",
+      "published_at_utc": "2026-12-21T13:36:10.658019+00:00",
+      "attempted_at_utc": "2026-12-21T13:36:10.658019+00:00",
+      "error_message": null
+    },
+    {
       "post_uid": "a52adbfbdea8",
       "category": "chess_facts",
       "template_code": "T04",
