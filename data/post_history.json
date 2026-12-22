@@ -1,6 +1,22 @@
 {
   "publications": [
     {
+      "post_uid": "ae7effe6f5d7",
+      "category": "chess_quotes",
+      "template_code": "T02",
+      "headline": "Every chess master was once a beginner.",
+      "api_mode": "facebook_login",
+      "host_mode": "cloudinary",
+      "image_public_url": "https://res.cloudinary.com/f26abjgz/image/upload/v1797946396/morphy_chess_posts/ae7effe6f5d7.jpg",
+      "container_id": "17982376733998070",
+      "ig_media_id": "18423849334090040",
+      "permalink": "https://www.instagram.com/p/DhQK2HxGtaL/",
+      "status": "published",
+      "published_at_utc": "2026-12-22T13:33:30.055853+00:00",
+      "attempted_at_utc": "2026-12-22T13:33:30.055853+00:00",
+      "error_message": null
+    },
+    {
       "post_uid": "db7a6ac8b8ca",
       "category": "chess_tips",
       "template_code": "T03",
