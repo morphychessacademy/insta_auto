@@ -1,6 +1,26 @@
 {
   "entries": [
     {
+      "timestamp_utc": "2026-12-22T13:33:13.270371+00:00",
+      "level": "INFO",
+      "stage": "content_generation",
+      "post_uid": "ae7effe6f5d7",
+      "message": "Generated T02 post 'Every chess master was once a beginner.' (ae7effe6f5d7) — QA 100/100",
+      "details": {
+        "category": "chess_quotes",
+        "source": "verified_curriculum",
+        "failures": []
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-22T13:33:03.798963+00:00",
+      "level": "WARNING",
+      "stage": "gemini_api",
+      "post_uid": null,
+      "message": "Gemini free-tier polish skipped (fallback to verified curriculum): 404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-started).', 'status': 'NOT_FOUND'}}",
+      "details": {}
+    },
+    {
       "timestamp_utc": "2026-12-21T13:36:10.662225+00:00",
       "level": "INFO",
       "stage": "instagram_publish",

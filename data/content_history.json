@@ -1,6 +1,90 @@
 {
   "posts": [
     {
+      "post_uid": "ae7effe6f5d7",
+      "category": "chess_quotes",
+      "template_code": "T02",
+      "template_name": "Chess Quotes",
+      "topic_key": "quote_chernev_beginner",
+      "headline": "Every chess master was once a beginner.",
+      "subheadline": "— Irving Chernev",
+      "caption": "✨ \"Every chess master was once a beginner.\" — Irving Chernev\n\nConfidence grows one lesson at a time. Structured coaching helps every child progress with joy.\n\nWhich chess habit has helped your child most — patience, focus, or resilience?\n\nStart your child's chess journey — Book a Free Trial Class at morphychessacademy.com!\n\n#MorphyChessAcademy #ChessWisdom #ChessMindset #ChessForKids #GrowthMindset #StrategicThinking",
+      "caption_parts": {
+        "hook": "✨ \"Every chess master was once a beginner.\" — Irving Chernev",
+        "message": "Confidence grows one lesson at a time. Structured coaching helps every child progress with joy.",
+        "question": "Which chess habit has helped your child most — patience, focus, or resilience?",
+        "cta": "Start your child's chess journey — Book a Free Trial Class at morphychessacademy.com!"
+      },
+      "hashtags": [
+        "#MorphyChessAcademy",
+        "#ChessWisdom",
+        "#ChessMindset",
+        "#ChessForKids",
+        "#GrowthMindset",
+        "#StrategicThinking"
+      ],
+      "hashtags_text": "#MorphyChessAcademy #ChessWisdom #ChessMindset #ChessForKids #GrowthMindset #StrategicThinking",
+      "image_repo_path": "generated/posts/2026-12/20261222_ae7effe6f5d7_T02.jpg",
+      "image_public_url": null,
+      "chess_verification": null,
+      "quality_report": {
+        "passed": true,
+        "score": 100,
+        "checks": {
+          "correct_image_dimensions": {
+            "passed": true,
+            "detail": "(1080, 1350) format=JPEG (expected 1080x1350 JPEG)"
+          },
+          "correct_brand_colors": {
+            "passed": true,
+            "detail": "Verified navy, gold/yellow, and clean white canvas presence"
+          },
+          "correct_logo": {
+            "passed": true,
+            "detail": "Logo asset verified (logo.png) and rendered in header"
+          },
+          "readable_text": {
+            "passed": true,
+            "detail": "Headline length=39 chars, clean typography"
+          },
+          "valid_chess_content": {
+            "passed": true,
+            "detail": "Verified via python-chess & Stockfish"
+          },
+          "correct_caption": {
+            "passed": true,
+            "detail": "420 chars, 6 hashtags, unique=True"
+          },
+          "no_duplicate_content": {
+            "passed": true,
+            "detail": "Unique topic/content hash"
+          },
+          "correct_template": {
+            "passed": true,
+            "detail": "Template T02 matches category chess_quotes"
+          },
+          "proper_cta": {
+            "passed": true,
+            "detail": "CTA='Start your child's chess journey — Book a Free Trial Class at morphychessacademy.com!', no fabricated claims"
+          },
+          "image_quality": {
+            "passed": true,
+            "detail": "JPEG size=305327 bytes (<= 8MB Meta limit)"
+          }
+        },
+        "failures": []
+      },
+      "status": "ready_to_publish",
+      "generation_source": "verified_curriculum",
+      "content_hash": "8171b1ebd4b0ce6fe5aa24f1da5521f8a642512c5630631829d54c4d0bbda36e",
+      "caption_hash": "97bcf117c960cdb56c7481bafd2ca73b6acbaac3a5e690787d630b5639585010",
+      "created_at_utc": "2026-12-22T13:33:03.800069+00:00",
+      "created_at_ist": "2026-12-22T19:03:03.800069+05:30",
+      "created_date_ist": "2026-12-22",
+      "ig_media_id": null,
+      "ig_permalink": null
+    },
+    {
       "post_uid": "db7a6ac8b8ca",
       "category": "chess_tips",
       "template_code": "T03",
