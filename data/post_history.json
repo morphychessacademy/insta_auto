@@ -1,6 +1,22 @@
 {
   "publications": [
     {
+      "post_uid": "b05c40b181d7",
+      "category": "opening_strategy",
+      "template_code": "T08",
+      "headline": "Master the Italian Game!",
+      "api_mode": "facebook_login",
+      "host_mode": "cloudinary",
+      "image_public_url": "https://res.cloudinary.com/f26abjgz/image/upload/v1798119072/morphy_chess_posts/b05c40b181d7.jpg",
+      "container_id": "17982784298998070",
+      "ig_media_id": "18121618948816399",
+      "permalink": "https://www.instagram.com/p/DhVUMqEDRWr/",
+      "status": "published",
+      "published_at_utc": "2026-12-24T13:31:25.150313+00:00",
+      "attempted_at_utc": "2026-12-24T13:31:25.150313+00:00",
+      "error_message": null
+    },
+    {
       "post_uid": "1b61ff914b69",
       "category": "endgame_masterclass",
       "template_code": "T12",
