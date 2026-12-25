@@ -1,6 +1,90 @@
 {
   "posts": [
     {
+      "post_uid": "8a3a2871f51f",
+      "category": "chess_tips",
+      "template_code": "T03",
+      "template_name": "Chess Tips",
+      "topic_key": "tip_control_centre",
+      "headline": "Control the Centre!",
+      "subheadline": "A strong centre (d4, d5, e4, e5) helps you develop pieces, control the board and create plans.",
+      "caption": "♟️ Chess Tip for Young Players: Control the Centre!\n\nA strong centre (d4, d5, e4, e5) helps you develop pieces, control the board and create plans.\n\nQuick checklist:\n• Try to occupy d4 and e4 (or d5 and e5).\n• Use your pieces to support the centre.\n• Avoid moving the same piece too many times.\n\nWhich of these opening habits does your child remember in every game?\n\nHelp your child master the fundamentals — Book a Free Trial Class at morphychessacademy.com!\n\n#MorphyChessAcademy #ChessStrategy #ChessCoaching #KidsChess #ChessTips #LearnChess",
+      "caption_parts": {
+        "hook": "♟️ Chess Tip for Young Players: Control the Centre!",
+        "message": "A strong centre (d4, d5, e4, e5) helps you develop pieces, control the board and create plans.\n\nQuick checklist:\n• Try to occupy d4 and e4 (or d5 and e5).\n• Use your pieces to support the centre.\n• Avoid moving the same piece too many times.",
+        "question": "Which of these opening habits does your child remember in every game?",
+        "cta": "Help your child master the fundamentals — Book a Free Trial Class at morphychessacademy.com!"
+      },
+      "hashtags": [
+        "#MorphyChessAcademy",
+        "#ChessStrategy",
+        "#ChessCoaching",
+        "#KidsChess",
+        "#ChessTips",
+        "#LearnChess"
+      ],
+      "hashtags_text": "#MorphyChessAcademy #ChessStrategy #ChessCoaching #KidsChess #ChessTips #LearnChess",
+      "image_repo_path": "generated/posts/2026-12/20261225_8a3a2871f51f_T03.jpg",
+      "image_public_url": null,
+      "chess_verification": null,
+      "quality_report": {
+        "passed": true,
+        "score": 100,
+        "checks": {
+          "correct_image_dimensions": {
+            "passed": true,
+            "detail": "(1080, 1350) format=JPEG (expected 1080x1350 JPEG)"
+          },
+          "correct_brand_colors": {
+            "passed": true,
+            "detail": "Verified navy, gold/yellow, and clean white canvas presence"
+          },
+          "correct_logo": {
+            "passed": true,
+            "detail": "Logo asset verified (logo.png) and rendered in header"
+          },
+          "readable_text": {
+            "passed": true,
+            "detail": "Headline length=19 chars, clean typography"
+          },
+          "valid_chess_content": {
+            "passed": true,
+            "detail": "Verified via python-chess & Stockfish"
+          },
+          "correct_caption": {
+            "passed": true,
+            "detail": "544 chars, 6 hashtags, unique=True"
+          },
+          "no_duplicate_content": {
+            "passed": true,
+            "detail": "Unique topic/content hash"
+          },
+          "correct_template": {
+            "passed": true,
+            "detail": "Template T03 matches category chess_tips"
+          },
+          "proper_cta": {
+            "passed": true,
+            "detail": "CTA='Help your child master the fundamentals — Book a Free Trial Class at morphychessacademy.com!', no fabricated claims"
+          },
+          "image_quality": {
+            "passed": true,
+            "detail": "JPEG size=333558 bytes (<= 8MB Meta limit)"
+          }
+        },
+        "failures": []
+      },
+      "status": "ready_to_publish",
+      "generation_source": "verified_curriculum",
+      "content_hash": "c82b5d049ccb2137bbea4ac10a0e0d3f68d9fbdfc59841e22ce9c1626ee6dc64",
+      "caption_hash": "0ea6b26cd00aa8c3e5fca50a240b81313b58270c2ba4ea144d5b68dddda07d69",
+      "created_at_utc": "2026-12-25T13:26:07.103385+00:00",
+      "created_at_ist": "2026-12-25T18:56:07.103385+05:30",
+      "created_date_ist": "2026-12-25",
+      "ig_media_id": null,
+      "ig_permalink": null
+    },
+    {
       "post_uid": "b05c40b181d7",
       "category": "opening_strategy",
       "template_code": "T08",
