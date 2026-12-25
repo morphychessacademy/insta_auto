@@ -1,6 +1,22 @@
 {
   "publications": [
     {
+      "post_uid": "8a3a2871f51f",
+      "category": "chess_tips",
+      "template_code": "T03",
+      "headline": "Control the Centre!",
+      "api_mode": "facebook_login",
+      "host_mode": "cloudinary",
+      "image_public_url": "https://res.cloudinary.com/f26abjgz/image/upload/v1798205172/morphy_chess_posts/8a3a2871f51f.jpg",
+      "container_id": "17983000358998070",
+      "ig_media_id": "18219439354364685",
+      "permalink": "https://www.instagram.com/p/DhX4a6tJTMm/",
+      "status": "published",
+      "published_at_utc": "2026-12-25T13:26:24.630207+00:00",
+      "attempted_at_utc": "2026-12-25T13:26:24.630207+00:00",
+      "error_message": null
+    },
+    {
       "post_uid": "b05c40b181d7",
       "category": "opening_strategy",
       "template_code": "T08",
