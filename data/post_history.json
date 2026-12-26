@@ -1,6 +1,22 @@
 {
   "publications": [
     {
+      "post_uid": "fc167c95f11c",
+      "category": "chess_challenge",
+      "template_code": "T14",
+      "headline": "Can You Spot the Winning Move?",
+      "api_mode": "facebook_login",
+      "host_mode": "cloudinary",
+      "image_public_url": "https://res.cloudinary.com/f26abjgz/image/upload/v1798291192/morphy_chess_posts/fc167c95f11c.jpg",
+      "container_id": "17983208486998070",
+      "ig_media_id": "18181516576495655",
+      "permalink": "https://www.instagram.com/p/DhacfSsDKky/",
+      "status": "published",
+      "published_at_utc": "2026-12-26T13:20:03.413893+00:00",
+      "attempted_at_utc": "2026-12-26T13:20:03.413893+00:00",
+      "error_message": null
+    },
+    {
       "post_uid": "8a3a2871f51f",
       "category": "chess_tips",
       "template_code": "T03",

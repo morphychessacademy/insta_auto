@@ -1,6 +1,17 @@
 {
   "entries": [
     {
+      "timestamp_utc": "2026-12-26T13:20:03.419115+00:00",
+      "level": "INFO",
+      "stage": "instagram_publish",
+      "post_uid": "fc167c95f11c",
+      "message": "Published fc167c95f11c to Instagram (ig_media_id=18181516576495655)",
+      "details": {
+        "permalink": "https://www.instagram.com/p/DhacfSsDKky/",
+        "host_mode": "cloudinary"
+      }
+    },
+    {
       "timestamp_utc": "2026-12-26T13:19:49.088630+00:00",
       "level": "INFO",
       "stage": "content_generation",
