@@ -1,6 +1,110 @@
 {
   "posts": [
     {
+      "post_uid": "fc167c95f11c",
+      "category": "chess_challenge",
+      "template_code": "T14",
+      "template_name": "Chess Challenge",
+      "topic_key": "challenge_mate_in_one_queen",
+      "headline": "Can You Spot the Winning Move?",
+      "subheadline": "Mate in 1 Challenge — White to move!",
+      "caption": "🎯 Mate in 1 Challenge: White to play — A, B, or C?\n\nOptions: A) Qe8 | B) Qe5 | C) Kg3\n\n💡 Answer: A) Qe8# — Qe8# is checkmate in one! Qe5 and Kg3 miss the immediate back-rank mate.\n\nDrop A, B, or C in the comments before peeking at the answer! 👇\n\nChallenge your mind every day — Book a Free Trial Class at morphychessacademy.com!\n\n#MorphyChessAcademy #LearnChess #ThinkPlanMove #ChessChallenge #DailyChessChallenge #MateInOne",
+      "caption_parts": {
+        "hook": "🎯 Mate in 1 Challenge: White to play — A, B, or C?",
+        "message": "Options: A) Qe8 | B) Qe5 | C) Kg3\n\n💡 Answer: A) Qe8# — Qe8# is checkmate in one! Qe5 and Kg3 miss the immediate back-rank mate.",
+        "question": "Drop A, B, or C in the comments before peeking at the answer! 👇",
+        "cta": "Challenge your mind every day — Book a Free Trial Class at morphychessacademy.com!"
+      },
+      "hashtags": [
+        "#MorphyChessAcademy",
+        "#LearnChess",
+        "#ThinkPlanMove",
+        "#ChessChallenge",
+        "#DailyChessChallenge",
+        "#MateInOne"
+      ],
+      "hashtags_text": "#MorphyChessAcademy #LearnChess #ThinkPlanMove #ChessChallenge #DailyChessChallenge #MateInOne",
+      "image_repo_path": "generated/posts/2026-12/20261226_fc167c95f11c_T14.jpg",
+      "image_public_url": null,
+      "chess_verification": {
+        "fen": "6k1/5ppp/8/8/8/7P/5PPK/4Q3 w - - 0 1",
+        "side_to_move": "White",
+        "best_move_san": "Qe8#",
+        "correct_option": "A",
+        "options": [
+          {
+            "label": "A",
+            "move_san": "Qe8"
+          },
+          {
+            "label": "B",
+            "move_san": "Qe5"
+          },
+          {
+            "label": "C",
+            "move_san": "Kg3"
+          }
+        ],
+        "engine": "Stockfish 17.1"
+      },
+      "quality_report": {
+        "passed": true,
+        "score": 100,
+        "checks": {
+          "correct_image_dimensions": {
+            "passed": true,
+            "detail": "(1080, 1350) format=JPEG (expected 1080x1350 JPEG)"
+          },
+          "correct_brand_colors": {
+            "passed": true,
+            "detail": "Verified navy, gold/yellow, and clean white canvas presence"
+          },
+          "correct_logo": {
+            "passed": true,
+            "detail": "Logo asset verified (logo.png) and rendered in header"
+          },
+          "readable_text": {
+            "passed": true,
+            "detail": "Headline length=30 chars, clean typography"
+          },
+          "valid_chess_content": {
+            "passed": true,
+            "detail": "Verified via python-chess & Stockfish"
+          },
+          "correct_caption": {
+            "passed": true,
+            "detail": "424 chars, 6 hashtags, unique=True"
+          },
+          "no_duplicate_content": {
+            "passed": true,
+            "detail": "Unique topic/content hash"
+          },
+          "correct_template": {
+            "passed": true,
+            "detail": "Template T14 matches category chess_challenge"
+          },
+          "proper_cta": {
+            "passed": true,
+            "detail": "CTA='Challenge your mind every day — Book a Free Trial Class at morphychessacademy.com!', no fabricated claims"
+          },
+          "image_quality": {
+            "passed": true,
+            "detail": "JPEG size=247889 bytes (<= 8MB Meta limit)"
+          }
+        },
+        "failures": []
+      },
+      "status": "ready_to_publish",
+      "generation_source": "verified_curriculum",
+      "content_hash": "276d00c6d5209c36911fb3ef414f03a1e47d7f11f8a287dd479569bf4469ea20",
+      "caption_hash": "ea3e80ce7f42225161bce82e6f5f54e0be8476a2be1dc80428958df690cc0aa9",
+      "created_at_utc": "2026-12-26T13:19:26.073746+00:00",
+      "created_at_ist": "2026-12-26T18:49:26.073746+05:30",
+      "created_date_ist": "2026-12-26",
+      "ig_media_id": null,
+      "ig_permalink": null
+    },
+    {
       "post_uid": "8a3a2871f51f",
       "category": "chess_tips",
       "template_code": "T03",
